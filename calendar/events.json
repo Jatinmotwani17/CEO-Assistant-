@@ -1,0 +1,546 @@
+[
+  {
+    "event_id": "C001",
+    "title": "Weekly Operations Review",
+    "start": "2026-11-16T09:30:00+05:30",
+    "end": "2026-11-16T10:30:00+05:30",
+    "location": "Boardroom, Chakan + Teams",
+    "attendees": [
+      "Prakash Kulkarni",
+      "Sanjay Deshmukh",
+      "Hitesh Vaghela",
+      "Dr. Anjali Menon",
+      "Rohit Bhatia",
+      "Imran Qureshi",
+      "Sunita Raghavan",
+      "Meenakshi Iyer",
+      "Ganesh Pawar"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M1",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C002",
+    "title": "Vajra Motors - call on QPR 1187",
+    "start": "2026-11-16T16:00:00+05:30",
+    "end": "2026-11-16T16:30:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Arvind Saxena",
+      "Pradeep Nambiar",
+      "Dr. Anjali Menon",
+      "Rohit Bhatia",
+      "Sanjay Deshmukh"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M2",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C003",
+    "title": "FL-2 breakdown - status call",
+    "start": "2026-11-17T12:00:00+05:30",
+    "end": "2026-11-17T12:30:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Prakash Kulkarni",
+      "Sanjay Deshmukh",
+      "Ganesh Pawar"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C004",
+    "title": "Suryadeep Alloys - price revision",
+    "start": "2026-11-18T11:00:00+05:30",
+    "end": "2026-11-18T11:45:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Naresh Bansal",
+      "Imran Qureshi",
+      "Sunita Raghavan"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M3",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C005",
+    "title": "Review interim findings deck for Vajra visit",
+    "start": "2026-11-18T15:00:00+05:30",
+    "end": "2026-11-18T16:00:00+05:30",
+    "location": "MD office, Chakan",
+    "attendees": [
+      "Dr. Anjali Menon",
+      "Rohit Bhatia"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C006",
+    "title": "Flight 6E 6291 Pune - Indore",
+    "start": "2026-11-19T07:10:00+05:30",
+    "end": "2026-11-19T08:25:00+05:30",
+    "location": "PNR ZK4T9Q",
+    "attendees": [],
+    "status": "confirmed",
+    "category": "travel",
+    "notes": "Car from home 05:45",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C007",
+    "title": "ERP Steering Committee",
+    "start": "2026-11-19T10:00:00+05:30",
+    "end": "2026-11-19T11:00:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Karthik Subramanian",
+      "Sunita Raghavan",
+      "Prakash Kulkarni"
+    ],
+    "status": "rescheduled",
+    "category": "work",
+    "notes": "Moved to 1 Dec 10:00 due to Indore travel",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C008",
+    "title": "Meeting with Arvind Saxena and Pradeep Nambiar",
+    "start": "2026-11-19T11:30:00+05:30",
+    "end": "2026-11-19T13:30:00+05:30",
+    "location": "Vajra Motors, Pithampur plant, Gate 2",
+    "attendees": [
+      "Arvind Saxena",
+      "Pradeep Nambiar"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Carry safety shoes",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C009",
+    "title": "WIFA Managing Committee call",
+    "start": "2026-11-19T15:00:00+05:30",
+    "end": "2026-11-19T16:00:00+05:30",
+    "location": "Zoom",
+    "attendees": [],
+    "status": "declined",
+    "category": "industry",
+    "notes": "Regrets sent",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C010",
+    "title": "Flight 6E 6294 Indore - Pune",
+    "start": "2026-11-19T19:55:00+05:30",
+    "end": "2026-11-19T21:15:00+05:30",
+    "location": "PNR ZK4T9Q",
+    "attendees": [],
+    "status": "confirmed",
+    "category": "travel",
+    "notes": "Rescheduled by airline from 18:40",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C011",
+    "title": "Hospital visit - Ramesh Yadav",
+    "start": "2026-11-19T22:00:00+05:30",
+    "end": "2026-11-19T22:45:00+05:30",
+    "location": "Chakan Lifecare Hospital",
+    "attendees": [
+      "Meenakshi Iyer"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C012",
+    "title": "Q2 numbers walkthrough",
+    "start": "2026-11-20T11:30:00+05:30",
+    "end": "2026-11-20T12:30:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Sunita Raghavan"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C013",
+    "title": "Union meeting - wage settlement round 2",
+    "start": "2026-11-20T15:00:00+05:30",
+    "end": "2026-11-20T16:30:00+05:30",
+    "location": "Conference Room 2, Chakan",
+    "attendees": [
+      "Meenakshi Iyer",
+      "Prakash Kulkarni",
+      "Sanjay Deshmukh",
+      "Dattatray Shinde",
+      "Santosh Gaikwad"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M4. MD to leave by 16:00 latest",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C014",
+    "title": "Kiara's Annual Day",
+    "start": "2026-11-20T17:30:00+05:30",
+    "end": "2026-11-20T19:00:00+05:30",
+    "location": "Greenfield Heights School auditorium",
+    "attendees": [
+      "Ananya Shekhawat"
+    ],
+    "status": "confirmed",
+    "category": "personal",
+    "notes": "Gates close 17:15",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C015",
+    "title": "Call - Arvind Saxena (field vehicles)",
+    "start": "2026-11-20T19:45:00+05:30",
+    "end": "2026-11-20T20:15:00+05:30",
+    "location": "Phone",
+    "attendees": [
+      "Arvind Saxena"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "He had asked for 17:00",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C016",
+    "title": "Deccan Commercial Bank - term loan",
+    "start": "2026-11-21T10:30:00+05:30",
+    "end": "2026-11-21T11:30:00+05:30",
+    "location": "MD office, Baner",
+    "attendees": [
+      "Abhishek Rao",
+      "Sunita Raghavan"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M5",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C017",
+    "title": "FL-2 clutch-brake PM shutdown (16 hrs)",
+    "start": "2026-11-22T06:00:00+05:30",
+    "end": "2026-11-22T22:00:00+05:30",
+    "location": "Chakan",
+    "attendees": [
+      "Ganesh Pawar",
+      "Sanjay Deshmukh"
+    ],
+    "status": "cancelled",
+    "category": "work",
+    "notes": "Planned in ops review of 16 Nov; overtaken by breakdown of 17 Nov",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C018",
+    "title": "Anniversary dinner",
+    "start": "2026-11-22T20:30:00+05:30",
+    "end": "2026-11-22T22:30:00+05:30",
+    "location": "Saffron Terrace, Koregaon Park",
+    "attendees": [
+      "Ananya Shekhawat"
+    ],
+    "status": "confirmed",
+    "category": "personal",
+    "notes": "Table for 2",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C019",
+    "title": "Weekly Operations Review",
+    "start": "2026-11-23T09:30:00+05:30",
+    "end": "2026-11-23T10:30:00+05:30",
+    "location": "Boardroom, Chakan",
+    "attendees": [
+      "Prakash Kulkarni",
+      "Sanjay Deshmukh",
+      "Ganesh Pawar",
+      "Rohit Bhatia",
+      "Dr. Anjali Menon",
+      "Sunita Raghavan",
+      "Meenakshi Iyer",
+      "Karthik Subramanian"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M6",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C020",
+    "title": "Hartmann pricing - align Sales and Finance",
+    "start": "2026-11-23T17:00:00+05:30",
+    "end": "2026-11-23T18:00:00+05:30",
+    "location": "MD office, Chakan",
+    "attendees": [
+      "Rohit Bhatia",
+      "Sunita Raghavan"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C021",
+    "title": "Board pack review",
+    "start": "2026-11-24T15:00:00+05:30",
+    "end": "2026-11-24T18:00:00+05:30",
+    "location": "Corporate Office, Baner",
+    "attendees": [
+      "Sunita Raghavan",
+      "Nidhi Agarwal"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C022",
+    "title": "Tattva Labs demo - die life prediction",
+    "start": "2026-11-24T16:00:00+05:30",
+    "end": "2026-11-24T17:00:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Karthik Subramanian",
+      "Sanjay Deshmukh",
+      "Priya Desai"
+    ],
+    "status": "delegated",
+    "category": "work",
+    "notes": "Clashes with board pack review; Karthik and Sanjay to attend",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C023",
+    "title": "Welcome dinner - Hartmann",
+    "start": "2026-11-24T20:00:00+05:30",
+    "end": "2026-11-24T22:00:00+05:30",
+    "location": "Pune",
+    "attendees": [
+      "Klaus Brenner",
+      "Lena Vogt",
+      "Rohit Bhatia"
+    ],
+    "status": "cancelled",
+    "category": "work",
+    "notes": "Guests land 21:40; moved to Wed 19:30",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C024",
+    "title": "Welcome Hartmann visitors",
+    "start": "2026-11-25T09:30:00+05:30",
+    "end": "2026-11-25T10:00:00+05:30",
+    "location": "Chakan plant",
+    "attendees": [
+      "Klaus Brenner",
+      "Lena Vogt",
+      "Rohit Bhatia",
+      "Tanvi Joshi"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Plant tour continues till 13:00",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C025",
+    "title": "Hartmann - technical and commercial discussion",
+    "start": "2026-11-25T14:00:00+05:30",
+    "end": "2026-11-25T16:30:00+05:30",
+    "location": "Boardroom, Chakan",
+    "attendees": [
+      "Klaus Brenner",
+      "Lena Vogt",
+      "Rohit Bhatia",
+      "Tanvi Joshi",
+      "Dr. Anjali Menon",
+      "Sunita Raghavan"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Recorded: M7",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C026",
+    "title": "Dinner with Klaus Brenner and Lena Vogt",
+    "start": "2026-11-25T19:30:00+05:30",
+    "end": "2026-11-25T21:30:00+05:30",
+    "location": "Blue Lotus (their hotel), Pune",
+    "attendees": [
+      "Klaus Brenner",
+      "Lena Vogt",
+      "Rohit Bhatia"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Lena is vegetarian",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C027",
+    "title": "Vajra Motors process audit",
+    "start": "2026-11-26T09:00:00+05:30",
+    "end": "2026-11-26T18:00:00+05:30",
+    "location": "Chakan plant",
+    "attendees": [
+      "Pradeep Nambiar",
+      "Dr. Anjali Menon",
+      "Sanjay Deshmukh",
+      "Prakash Kulkarni"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Opening 09:00, closing meeting 17:30",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C028",
+    "title": "Pre-board discussion with Mr. Venkataraman",
+    "start": "2026-11-27T10:00:00+05:30",
+    "end": "2026-11-27T10:30:00+05:30",
+    "location": "Corporate Office, Baner",
+    "attendees": [
+      "R. Venkataraman"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C029",
+    "title": "Board Meeting",
+    "start": "2026-11-27T11:00:00+05:30",
+    "end": "2026-11-27T14:00:00+05:30",
+    "location": "Corporate Office, Baner",
+    "attendees": [
+      "Mahendra Shekhawat",
+      "R. Venkataraman",
+      "Sunita Raghavan",
+      "Nidhi Agarwal"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C030",
+    "title": "Satyanarayan puja",
+    "start": "2026-11-28T09:30:00+05:30",
+    "end": "2026-11-28T10:30:00+05:30",
+    "location": "FL-2 bay, Chakan plant",
+    "attendees": [
+      "Mahendra Shekhawat",
+      "Ananya Shekhawat",
+      "Prakash Kulkarni"
+    ],
+    "status": "confirmed",
+    "category": "personal",
+    "notes": "Arranged at Chairman's request; all HODs",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C031",
+    "title": "Call with Ritu - parents' 50th anniversary (14 Feb)",
+    "start": "2026-11-29T11:00:00+05:30",
+    "end": "2026-11-29T11:30:00+05:30",
+    "location": "Phone",
+    "attendees": [
+      "Ritu Shekhawat Rathore"
+    ],
+    "status": "confirmed",
+    "category": "personal",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C032",
+    "title": "DEADLINE: Hartmann quotation HA-RFQ-2026-088",
+    "start": "2026-11-30T09:00:00+05:30",
+    "end": "2026-11-30T09:15:00+05:30",
+    "location": "",
+    "attendees": [
+      "Rohit Bhatia"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "To go 08:00 CET",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C033",
+    "title": "ERP Steering Committee",
+    "start": "2026-12-01T10:00:00+05:30",
+    "end": "2026-12-01T11:00:00+05:30",
+    "location": "Teams",
+    "attendees": [
+      "Karthik Subramanian",
+      "Sunita Raghavan",
+      "Prakash Kulkarni"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "Rescheduled from 19 Nov",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C034",
+    "title": "Union meeting - wage settlement round 3",
+    "start": "2026-12-04T15:00:00+05:30",
+    "end": "2026-12-04T16:30:00+05:30",
+    "location": "Conference Room 2, Chakan",
+    "attendees": [
+      "Meenakshi Iyer",
+      "Prakash Kulkarni",
+      "Dattatray Shinde",
+      "Santosh Gaikwad"
+    ],
+    "status": "confirmed",
+    "category": "work",
+    "notes": "",
+    "organiser": "Deepa Nair"
+  },
+  {
+    "event_id": "C035",
+    "title": "WIFA Conclave panel: AI on the shop floor - hype vs reality",
+    "start": "2026-12-11T15:00:00+05:30",
+    "end": "2026-12-11T16:00:00+05:30",
+    "location": "Pune",
+    "attendees": [],
+    "status": "confirmed",
+    "category": "industry",
+    "notes": "Accepted 27 Nov",
+    "organiser": "Deepa Nair"
+  }
+]

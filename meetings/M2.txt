@@ -1,0 +1,28 @@
+Vajra Motors - Quality Escalation Call (QPR/PTP/26/1187)
+2026-11-16 16:00 IST | Teams
+Attendees: Vikram Shekhawat, Dr. Anjali Menon, Rohit Bhatia, Sanjay Deshmukh, Arvind Saxena, Pradeep Nambiar
+
+[00:04] Arvind Saxena: Vikram, good afternoon. I'll be direct because I have ten minutes before my own review. This is a safety part. A knuckle crack is not a dimension issue, it's not a rust issue. I had to explain a line stoppage to my plant head on a Saturday night.
+[00:24] Vikram Shekhawat: Arvind, I understand completely, and first of all I'm sorry for the trouble this has caused your team. We are treating it at the highest level. I'm on this personally.
+[00:37] Arvind Saxena: Pradeep, give them the facts.
+[00:40] Pradeep Nambiar: So, Saturday 14th, B shift, our knuckle sub-assembly MPI audit found three pieces with linear indication at the steering arm radius. All three heat code H2610-417. Line was stopped at 6:40 PM and restarted at 10:10 PM with an older lot. Three and a half hours, 46 vehicles lost. Now the stock position. From that lot of 1,840, we have 1,100 in stores and 310 at line-side. All quarantined. 430 pieces are already consumed.
+[01:11] Dr. Anjali Menon: Pradeep, 430 consumed means 215 vehicles?
+[01:15] Pradeep Nambiar: Correct. 62 vehicles are still in our yard, we are holding them. 153 have already been dispatched to dealers.
+[01:23] Vikram Shekhawat: Okay. That's... okay. What do you need from us for the yard vehicles?
+[01:30] Pradeep Nambiar: Your team does MPI on the 62 vehicles in fitted condition, with our quality engineer. For the 153 in the field, our product safety committee will decide. Could be nothing, could be a service campaign. I can't tell you today.
+[01:47] Arvind Saxena: And Vikram, if it becomes a campaign, the cost is a different conversation altogether. I'm telling you now so there is no surprise later.
+[01:58] Vikram Shekhawat: Understood.
+[02:01] Pradeep Nambiar: Requirements from our side. One, sorting team at Pithampur tomorrow first shift. Two, every OK piece gets a green paint dot and a signed MPI certificate, lot-wise. Three, all fresh supplies 100 percent MPI certified until further notice. Four, containment report tomorrow 10 AM. Five, full 8D by 24th November. Six, we will do a process audit at your Chakan plant on 26th November. Forging, heat treatment, MPI, die management. My team of three.
+[02:31] Dr. Anjali Menon: All noted. The sorting team of six has already left, they reach by 7 AM. Preliminary finding from our side, it appears to be a forging lap from the blocker stage. I'll share the metallurgical report with the containment.
+[02:48] Pradeep Nambiar: A lap means a die problem and an inspection problem both. I'll wait for your 8D, but don't give me operator retraining as the root cause. I will reject it.
+[03:01] Sanjay Deshmukh: No sir, we are looking at die life control. We are putting a hard interlock.
+[03:09] Arvind Saxena: On commercials. Line stoppage debit as per the supply agreement is 38.6 lakh. Sorting and rework at our end will be at actuals. Rohit, you'll get the debit note this week.
+[03:22] Rohit Bhatia: Arvind sir, can we request that the debit be kept on hold till the 8D is closed? We'd like to discuss...
+[03:32] Arvind Saxena: Rohit, not today. Send me whatever you want in writing. Vikram, one last thing, and I'm saying this as someone who has backed Aravali for many years. The Prahar 2825 knuckle goes to our sourcing committee on 10th December. Two months ago you were the obvious choice. Today I cannot say that in the room. What happens between now and the audit will decide it.
+[03:59] Vikram Shekhawat: I hear you. I'm coming to Pithampur on Thursday, I'd like half an hour with you and Pradeep. I'll bring the interim findings myself.
+[04:10] Arvind Saxena: Thursday 11:30 works. Come to the plant, not the Indore office. Okay, I have to drop.
+[04:17] Pradeep Nambiar: I'll send the minutes. Thank you.
+[04:21] Vikram Shekhawat: Thank you, Pradeep. [external participants left the call] Okay, stay on. Anjali, 153 vehicles in the field. What's our exposure if they do a campaign?
+[04:32] Dr. Anjali Menon: If they call the vehicles to dealers for an MPI check and replace suspect parts, I'd guess 8 to 10 thousand rupees a vehicle all-in. So 12 to 15 lakh. If a knuckle actually fails in the field, it's a different order of magnitude.
+[04:51] Vikram Shekhawat: Rohit, check what our product liability and recall cover says. Talk to Nidhi today. Sanjay, nothing leaves the plant on that part number without Anjali's signature.
+[05:03] Sanjay Deshmukh: Yes sir.

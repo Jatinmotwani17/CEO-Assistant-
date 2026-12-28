@@ -1,0 +1,25 @@
+Hartmann Antriebstechnik - Technical and Commercial Discussion (HA-RFQ-2026-088)
+2026-11-25 14:00 IST | Boardroom, Chakan Plant
+Attendees: Vikram Shekhawat, Rohit Bhatia, Tanvi Joshi, Dr. Anjali Menon, Sunita Raghavan, Klaus Brenner, Lena Vogt
+
+[00:04] Klaus Brenner: First, thank you for the hospitality. Rajkot yesterday and the plant tour this morning. And the lunch, I must say, was dangerous for the afternoon meeting.
+[00:15] Vikram Shekhawat: [laughs] That was the plan, Klaus. We negotiate better after a Maharashtrian thali.
+[00:22] Klaus Brenner: Lena, maybe you start with the technical impressions.
+[00:26] Lena Vogt: Yes. Rajkot, very positive. Heat treatment is well controlled, the furnace charts and hardness traceability were good. The 5S was, I think, quite fresh, but good. Chakan, the 4,000 tonne line is impressive. Two observations. Die storage near FL-2 was not organized, dies on the floor without identification. And I saw a quarantine cage with many red-tagged steering knuckles. May I ask what happened?
+[00:53] Dr. Anjali Menon: Of course. We had a forging lap escape on one lot to a domestic commercial vehicle customer two weeks ago. Root cause was die life overrun combined with low billet temperature, and a detection gap at MPI on two night shifts. The 8D was submitted yesterday. The stroke-counter interlock you saw on FL-2 is one of the corrective actions.
+[01:18] Lena Vogt: Thank you for the direct answer. Could you share the 8D summary with us? Not to judge the defect. I want to see how you solve problems.
+[01:30] Dr. Anjali Menon: Yes, I'll send a customer-neutral version this week.
+[01:34] Klaus Brenner: Good. Commercial. The package is six part numbers, 310,000 pieces per year, start of production July 2027. PPAP samples we need by end of March. Our target price is 12.90 euros average per piece, FCA Mundra.
+[01:50] Rohit Bhatia: Klaus, 12.90 is a tough number for 20MnCr5 with isothermal annealing and your UT requirement. Our working is closer to mid-13s.
+[01:59] Klaus Brenner: I know. But I have a Turkish supplier at 13.05 with ten days' sea freight instead of thirty-five. To justify India to my board, I need a clear gap.
+[02:12] Vikram Shekhawat: Klaus, let me be open. We will not be at 12.90. But we will give you a number on Monday that makes the decision easy, along with a raw material index formula so neither of us gambles on steel.
+[02:29] Klaus Brenner: An index formula is welcome. We also expect productivity, 3 percent per year in years two and three. Payment 90 days net. And tooling, about 186,000 euros in your estimate, we prefer amortized in piece price.
+[02:44] Sunita Raghavan: On tooling, we'd request at least 50 percent upfront on PPAP approval. And on currency, we'd like a band, plus or minus 3 percent around the reference rate, beyond which we share.
+[02:58] Klaus Brenner: Currency band, possible. Tooling, 50 percent at PPAP, let me check. 90 days is group policy, I cannot move.
+[03:07] Lena Vogt: On sustainability. We need the product carbon footprint per part number, cradle to gate, by 11th December. And EcoVadis, you are Bronze today. We require Silver by end of 2027 for strategic suppliers.
+[03:22] Tanvi Joshi: PCF we've started with a consultant, the 11th is achievable for all six parts. For renewable share, Chakan is at 38 percent solar through open access today.
+[03:34] Lena Vogt: Good. One more important point. Steel must come from our approved mill list. I checked, your main supplier Suryadeep is not on it. Kalinga Special Steels is approved.
+[03:46] Vikram Shekhawat: That's useful. We are already starting trials with Kalinga on this grade.
+[03:52] Klaus Brenner: Then timing. Your quotation by Monday 30th. We decide before Christmas, nomination letter by 18th December if all goes well. Vikram, honestly, technically you are in the top two. It is now price and my confidence in your problem solving.
+[04:09] Vikram Shekhawat: Fair. You'll have the quote Monday, the 8D summary this week, PCF by the 11th. And Klaus, come back in March for the PPAP run. Lunch will be lighter.
+[04:22] Klaus Brenner: [laughs] No, keep the lunch.

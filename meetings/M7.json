@@ -1,0 +1,216 @@
+{
+  "meeting_id": "M7",
+  "title": "Hartmann Antriebstechnik - Technical and Commercial Discussion (HA-RFQ-2026-088)",
+  "start": "2026-11-25T14:00:00+05:30",
+  "transcript_duration_min": 4.4,
+  "location": "Boardroom, Chakan Plant",
+  "source": "Teams Rooms recording, auto-transcribed",
+  "language": "en",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Rohit Bhatia",
+      "title": "Head - Sales & Marketing",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Tanvi Joshi",
+      "title": "Manager - Exports",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Dr. Anjali Menon",
+      "title": "Head - Quality",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sunita Raghavan",
+      "title": "Chief Financial Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Klaus Brenner",
+      "title": "Head of Global Sourcing",
+      "organisation": "Hartmann Antriebstechnik GmbH"
+    },
+    {
+      "name": "Lena Vogt",
+      "title": "Supplier Quality Engineer",
+      "organisation": "Hartmann Antriebstechnik GmbH"
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M7-001",
+      "start_sec": 4.0,
+      "end_sec": 14.4,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "First, thank you for the hospitality. Rajkot yesterday and the plant tour this morning. And the lunch, I must say, was dangerous for the afternoon meeting."
+    },
+    {
+      "seg_id": "M7-002",
+      "start_sec": 15.6,
+      "end_sec": 20.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "[laughs] That was the plan, Klaus. We negotiate better after a Maharashtrian thali."
+    },
+    {
+      "seg_id": "M7-003",
+      "start_sec": 22.0,
+      "end_sec": 25.2,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Lena, maybe you start with the technical impressions."
+    },
+    {
+      "seg_id": "M7-004",
+      "start_sec": 26.4,
+      "end_sec": 52.0,
+      "speaker": "Lena Vogt",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Yes. Rajkot, very positive. Heat treatment is well controlled, the furnace charts and hardness traceability were good. The 5S was, I think, quite fresh, but good. Chakan, the 4,000 tonne line is impressive. Two observations. Die storage near FL-2 was not organized, dies on the floor without identification. And I saw a quarantine cage with many red-tagged steering knuckles. May I ask what happened?"
+    },
+    {
+      "seg_id": "M7-005",
+      "start_sec": 53.2,
+      "end_sec": 76.8,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Of course. We had a forging lap escape on one lot to a domestic commercial vehicle customer two weeks ago. Root cause was die life overrun combined with low billet temperature, and a detection gap at MPI on two night shifts. The 8D was submitted yesterday. The stroke-counter interlock you saw on FL-2 is one of the corrective actions."
+    },
+    {
+      "seg_id": "M7-006",
+      "start_sec": 78.0,
+      "end_sec": 88.8,
+      "speaker": "Lena Vogt",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Thank you for the direct answer. Could you share the 8D summary with us? Not to judge the defect. I want to see how you solve problems."
+    },
+    {
+      "seg_id": "M7-007",
+      "start_sec": 90.0,
+      "end_sec": 93.2,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Yes, I'll send a customer-neutral version this week."
+    },
+    {
+      "seg_id": "M7-008",
+      "start_sec": 94.4,
+      "end_sec": 108.8,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Good. Commercial. The package is six part numbers, 310,000 pieces per year, start of production July 2027. PPAP samples we need by end of March. Our target price is 12.90 euros average per piece, FCA Mundra."
+    },
+    {
+      "seg_id": "M7-009",
+      "start_sec": 110.0,
+      "end_sec": 118.4,
+      "speaker": "Rohit Bhatia",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Klaus, 12.90 is a tough number for 20MnCr5 with isothermal annealing and your UT requirement. Our working is closer to mid-13s."
+    },
+    {
+      "seg_id": "M7-010",
+      "start_sec": 119.6,
+      "end_sec": 131.2,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "I know. But I have a Turkish supplier at 13.05 with ten days' sea freight instead of thirty-five. To justify India to my board, I need a clear gap."
+    },
+    {
+      "seg_id": "M7-011",
+      "start_sec": 132.4,
+      "end_sec": 148.0,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Klaus, let me be open. We will not be at 12.90. But we will give you a number on Monday that makes the decision easy, along with a raw material index formula so neither of us gambles on steel."
+    },
+    {
+      "seg_id": "M7-012",
+      "start_sec": 149.2,
+      "end_sec": 163.6,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "An index formula is welcome. We also expect productivity, 3 percent per year in years two and three. Payment 90 days net. And tooling, about 186,000 euros in your estimate, we prefer amortized in piece price."
+    },
+    {
+      "seg_id": "M7-013",
+      "start_sec": 164.8,
+      "end_sec": 177.6,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "On tooling, we'd request at least 50 percent upfront on PPAP approval. And on currency, we'd like a band, plus or minus 3 percent around the reference rate, beyond which we share."
+    },
+    {
+      "seg_id": "M7-014",
+      "start_sec": 178.8,
+      "end_sec": 186.4,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Currency band, possible. Tooling, 50 percent at PPAP, let me check. 90 days is group policy, I cannot move."
+    },
+    {
+      "seg_id": "M7-015",
+      "start_sec": 187.6,
+      "end_sec": 200.8,
+      "speaker": "Lena Vogt",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "On sustainability. We need the product carbon footprint per part number, cradle to gate, by 11th December. And EcoVadis, you are Bronze today. We require Silver by end of 2027 for strategic suppliers."
+    },
+    {
+      "seg_id": "M7-016",
+      "start_sec": 202.0,
+      "end_sec": 212.8,
+      "speaker": "Tanvi Joshi",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "PCF we've started with a consultant, the 11th is achievable for all six parts. For renewable share, Chakan is at 38 percent solar through open access today."
+    },
+    {
+      "seg_id": "M7-017",
+      "start_sec": 214.0,
+      "end_sec": 225.2,
+      "speaker": "Lena Vogt",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Good. One more important point. Steel must come from our approved mill list. I checked, your main supplier Suryadeep is not on it. Kalinga Special Steels is approved."
+    },
+    {
+      "seg_id": "M7-018",
+      "start_sec": 226.4,
+      "end_sec": 231.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "That's useful. We are already starting trials with Kalinga on this grade."
+    },
+    {
+      "seg_id": "M7-019",
+      "start_sec": 232.4,
+      "end_sec": 248.4,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "Then timing. Your quotation by Monday 30th. We decide before Christmas, nomination letter by 18th December if all goes well. Vikram, honestly, technically you are in the top two. It is now price and my confidence in your problem solving."
+    },
+    {
+      "seg_id": "M7-020",
+      "start_sec": 249.6,
+      "end_sec": 261.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Fair. You'll have the quote Monday, the 8D summary this week, PCF by the 11th. And Klaus, come back in March for the PPAP run. Lunch will be lighter."
+    },
+    {
+      "seg_id": "M7-021",
+      "start_sec": 262.4,
+      "end_sec": 264.4,
+      "speaker": "Klaus Brenner",
+      "speaker_org": "Hartmann Antriebstechnik GmbH",
+      "text": "[laughs] No, keep the lunch."
+    }
+  ]
+}

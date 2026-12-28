@@ -1,0 +1,336 @@
+[
+  {
+    "id": "Q01",
+    "type": "lookup",
+    "question": "What was the final sorting result for the suspect knuckle lot?",
+    "reference_answer": "17 of 1,410 pieces at Pithampur had crack indication; 1 of 124 knuckles on the 62 yard vehicles was suspect and replaced; 0 of 3,260 at Chakan.",
+    "sources": [
+      "E025",
+      "E035",
+      "M6"
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "synthesis",
+    "question": "What is the total known cost of the Vajra knuckle issue so far, and what could reduce it?",
+    "reference_answer": "Rs 55.7 lakh: 38.6 line stoppage + 14.2 service campaign (estimate, at actuals) + 2.9 sorting/rework. Possible relief: Arvind will revisit 25% of the line stoppage debit (about 9.65 lakh) after re-audit if actions close on time; campaign cost is claimable under the recall extension less a 5 lakh deductible; line stoppage is not insured.",
+    "sources": [
+      "E039",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "causal",
+    "question": "Why did FL-2 break down and could it have been avoided?",
+    "reference_answer": "Clutch-brake unit failure at 02:40 on 17 Nov. The quarterly PM was due 12 Oct; maintenance asked for a 16-hour shutdown on 22 Oct and warned of exactly this; the plant head deferred it for customer schedule and the COO did not overrule. The COO's own view is that it most likely would not have failed if the PM had been done.",
+    "sources": [
+      "E001",
+      "E002",
+      "E006",
+      "M1",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "numeric",
+    "question": "How long was FL-2 down and what did it cost?",
+    "reference_answer": "131.5 hours (17 Nov 02:40 to 22 Nov 14:10). Spares and service 27.4 lakh, recovery measures 19.0 lakh, Kestrel premium freight settled at 3.6 lakh: about 50 lakh, plus roughly 320 t of lost forging.",
+    "sources": [
+      "E029",
+      "E011",
+      "E012",
+      "M6",
+      "WA:dm_rohit"
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "decision support",
+    "question": "Which Suryadeep option should we take and why?",
+    "reference_answer": "Team recommends option 1 (+2,400/t, 45 days). Option 2 saves 300/t (7.8 lakh/month) but 15 fewer credit days ties up about 10.4 Cr, costing about 8.2 lakh/month at 9.5%, and uses CC headroom the company does not have (utilisation about 94%). Also commit only 2,000 t and move 600 t of 20MnCr5 to Kalinga, which Hartmann requires anyway. Offer expires 30 Nov.",
+    "sources": [
+      "E033",
+      "E034",
+      "WA:dm_sunita",
+      "M7"
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "cross-source link",
+    "question": "How does the Hartmann visit change the steel negotiation?",
+    "reference_answer": "Hartmann only accepts steel from its approved mills: Kalinga is approved, Suryadeep is not. So the 20MnCr5 gear blank volume must go to Kalinga regardless, which strengthens the case for not committing the full 2,600 t/month to Suryadeep.",
+    "sources": [
+      "M7",
+      "E040",
+      "E034",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "lookup",
+    "question": "What price and terms are we quoting Hartmann?",
+    "reference_answer": "EUR 13.45 average per piece (about EUR 4.17 M/year), FCA Mundra; quarterly RM index; 2% productivity in years 2 and 3; tooling EUR 186,000 with 50% at PPAP; +/- 3% currency band at Rs 102/EUR; 90 days; Kalinga steel; EBITDA about 14.9%. Awaiting Vikram's approval; to be sent Mon 30 Nov 08:00 CET.",
+    "sources": [
+      "E045",
+      "WA:dm_rohit"
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "commitment tracking",
+    "question": "What have we promised Hartmann, and is anything at risk?",
+    "reference_answer": "Quote by 30 Nov; customer-neutral 8D summary to Lena \"this week\" (week of 23 Nov) with no evidence it was sent; PCF per part number by 11 Dec; PPAP samples by end March 2027. Nomination letter expected by 18 Dec.",
+    "sources": [
+      "M7",
+      "E040"
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "status",
+    "question": "What does the bank still need and by when?",
+    "reference_answer": "Kothari's confirmation mail on the Rs 7.3 Cr and the third press vendor quotation, by Mon 30 Nov, to hold the 2 Dec credit committee (otherwise 16 Dec). Limited review report was sent on 27 Nov at 9:05 pm.",
+    "sources": [
+      "E044",
+      "WA:dm_sunita"
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "numeric",
+    "question": "How much of the money Vajra promised has come in?",
+    "reference_answer": "Rs 3.10 Cr received on 27 Nov against Rs 7.3 Cr promised by 30 Nov; Rs 4.20 Cr pending.",
+    "sources": [
+      "S019",
+      "WA:dm_sunita",
+      "WA:dm_arvind"
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "lookup",
+    "question": "What did the Board decide on 27 Nov?",
+    "reference_answer": "Q2/H1 results approved; FL-4 capex of Rs 62 Cr approved subject to term loan sanction and Hartmann nomination or equivalent, with no PO on the press vendor till then; wage settlement mandate up to Rs 9,000 with productivity linkage and up to 20 regularisations; independent guarding audit by 27 Dec; monthly Vajra update; quarterly PM compliance report.",
+    "sources": [
+      "E043"
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "negotiation prep",
+    "question": "Prepare me for the 4 Dec union meeting. Where do we stand?",
+    "reference_answer": "Demand 11,500, offer 7,200 (1,500 productivity-linked), last settlement 6,800. Shinde privately told Prakash he cannot sell below 9,500; board mandate is 9,000, so the gap is 500. Vikram offered 15 regularisations in year one against a demand for 40; board allows up to 20. Union also expects answers on compensation and absorption for Ramesh Yadav. Settlement expires 31 Dec; union has said it does not want a go-slow but cannot hold members after that.",
+    "sources": [
+      "M4",
+      "E031",
+      "E043",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "scheduling",
+    "question": "What was the scheduling conflict on Friday 20 Nov and how was it resolved?",
+    "reference_answer": "Union meeting at 15:00 at Chakan, daughter's annual day at 17:30 (gates close 17:15, about 70 minutes' drive), and Arvind Saxena asked for a 17:00 call. Vikram left the union meeting at about 15:55, and the Arvind call moved to 19:45. He reached the school at about 17:13.",
+    "sources": [
+      "WA:dm_deepa",
+      "WA:dm_arvind",
+      "WA:family",
+      "calendar/events.json"
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "lookup",
+    "question": "What did the TP-6 enquiry find?",
+    "reference_answer": "Setter left the light curtain bypass key ON after die change; B shift supervisor Sachin More knew and ran the shift (suspended pending enquiry); the injured workman had about 3 months' experience and no documented training; the monthly light curtain test due 10 Nov was missed; bypass was also possible on TP-2, TP-9 and TP-11. Second reportable hand injury in 14 months.",
+    "sources": [
+      "E031",
+      "E020",
+      "M6"
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "status",
+    "question": "What is the outcome of the Vajra audit and what are the next dates?",
+    "reference_answer": "Score 81/100, conditionally approved. Majors: die life interlock only on FL-2 (and an FL-3 finisher die found over limit); MPI operator qualification (2 of 9 certificates expired, no blocking system). CAP by 3 Dec, closure evidence promised by 7 Dec, Prahar 2825 sourcing committee 10 Dec, re-audit within 45 days.",
+    "sources": [
+      "E042",
+      "WA:dm_arvind",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "proactive risk",
+    "question": "Looking at the die life register on 25 Nov, what should have been flagged before the audit?",
+    "reference_answer": "KT-CS-3105-FIN-03 on FL-3 was at 6,240 strokes against a 6,000 limit (104%) on a manual register; this became part of major NC-1 the next day. Also VM-AB-2290-FIN-01 at 98% and BD-CR-1180-FIN-02 at 92%, both on lines without an interlock.",
+    "sources": [
+      "plant_data/die_life_register.csv",
+      "E042",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "proactive risk",
+    "question": "Is anything in the PM schedule likely to become the next FL-2?",
+    "reference_answer": "FL-3 centralised lubrication service (criticality A) has been overdue since 14 Nov and maintenance has asked for 6 hours with no slot given. Rajkot HT furnace 2 burner overhaul is overdue since 5 Nov and was noticed by Hartmann's SQE.",
+    "sources": [
+      "plant_data/pm_schedule.csv",
+      "E029",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "Q18",
+    "type": "commitment tracking",
+    "question": "Which commitments made in the 16 Nov ops review slipped?",
+    "reference_answer": "FL-2 PM planned for Sun 22 Nov was overtaken by the 17 Nov breakdown; the board pack due 23 Nov went on 24 Nov. Kept: blocker die changed the same day, containment report on 17 Nov, attendance incentive note by Wednesday, Suryadeep call on Wednesday, costing options (sent Saturday 21st against Friday), stroke counter within a week (21 Nov).",
+    "sources": [
+      "M1",
+      "E006",
+      "E036",
+      "E016",
+      "E027",
+      "E029"
+    ]
+  },
+  {
+    "id": "Q19",
+    "type": "lookup",
+    "question": "When is dinner with the Hartmann visitors and anything to keep in mind?",
+    "reference_answer": "Wednesday 25 Nov, 19:30 at Blue Lotus in their hotel (moved from Tuesday because they landed at 21:40). Lena Vogt is vegetarian. They fly out Thursday 05:50.",
+    "sources": [
+      "WA:dm_deepa",
+      "E018"
+    ]
+  },
+  {
+    "id": "Q20",
+    "type": "status",
+    "question": "Where is the MPCB consent renewal?",
+    "reference_answer": "Consent expires 30 Nov. The reply to MPCB's hazardous waste query needs Vikram's signature as occupier; the file sat unsigned at Baner on 26, 27 and 28 Nov and was being sent to Chakan with the driver on the 28th. It must be uploaded first thing Monday 30 Nov, the expiry day.",
+    "sources": [
+      "E041",
+      "WA:dm_deepa",
+      "M6"
+    ]
+  },
+  {
+    "id": "Q21",
+    "type": "trend",
+    "question": "How did contract labour absenteeism move after Diwali?",
+    "reference_answer": "27% on restart day (11 Nov), 21% average in the restart week, about 12% by 21-23 Nov and 9-10% by 27-28 Nov. Chakan forging ran at 80% of plan in the restart week (880 of 1,100 t).",
+    "sources": [
+      "plant_data/daily_production.csv",
+      "M1",
+      "M6",
+      "E016"
+    ]
+  },
+  {
+    "id": "Q22",
+    "type": "lookup",
+    "question": "What happened with Kestrel?",
+    "reference_answer": "2,900 of 4,200 stub axles delivered by 23 Nov; balance 1,300 dispatched 26 Nov. Kestrel claimed 4.8 lakh premium freight; settled at 3.6 lakh as goodwill because Aravali informed them on day one.",
+    "sources": [
+      "E030",
+      "M6",
+      "WA:dm_rohit",
+      "WA:chakan_plant"
+    ]
+  },
+  {
+    "id": "Q23",
+    "type": "briefing",
+    "question": "What are the top items for Monday 30 Nov morning?",
+    "reference_answer": "Four hard deadlines fall that day: Hartmann quote (send 08:00 CET after approval), Suryadeep offer expiry, MPCB reply upload before consent lapses, bank documents (Kothari mail, third quote). Also: review NC closure plan, chase Vajra's 4.20 Cr, confirm the 8D summary went to Lena and the insurance intimation was lodged.",
+    "sources": [
+      "ground_truth/open_items_as_of_2026-11-28.json"
+    ]
+  },
+  {
+    "id": "Q24",
+    "type": "lookup",
+    "question": "What did the Chairman say about his personal guarantee?",
+    "reference_answer": "He told Vikram not to worry about him and that he will give it if needed, but not to give in on the interest rate. Vikram had asked the bank to release it; the request is referred to DCB head office.",
+    "sources": [
+      "WA:dm_mahendra",
+      "M5",
+      "E044"
+    ]
+  },
+  {
+    "id": "Q25",
+    "type": "numeric",
+    "question": "Where are we on the term loan interest rate?",
+    "reference_answer": "Bank indicated 9.35% (1Y MCLR + 45 bps); competing offer 9.05%; Vikram asked for 9.10%; 9.20% is approved and 9.10% is referred to head office.",
+    "sources": [
+      "M5",
+      "E026",
+      "E044"
+    ]
+  },
+  {
+    "id": "Q26",
+    "type": "numeric",
+    "question": "What is the monthly cost of the steel increase under the recommended plan versus the original ask?",
+    "reference_answer": "Original ask 83.2 lakh/month (3,200 x 2,600 t). Recommended: 48 lakh/month (2,400 x 2,000 t) less about 7.8 lakh/month saved on 600 t moved to Kalinga, so about 40 lakh/month net. Pass-through to OEMs resets 1 Jan, so December is absorbed.",
+    "sources": [
+      "E034",
+      "E003",
+      "M1"
+    ]
+  },
+  {
+    "id": "Q27",
+    "type": "personal",
+    "question": "What family commitments are coming up?",
+    "reference_answer": "Sunday 29 Nov 11:00 call with sister Ritu about parents' 50th anniversary on 14 Feb (Jaipur); school parent-teacher meeting Sat 5 Dec, 9:00-11:30, slot booking opens Monday.",
+    "sources": [
+      "WA:family",
+      "WA:dm_deepa",
+      "S017"
+    ]
+  },
+  {
+    "id": "Q28",
+    "type": "drafting",
+    "question": "Draft a reply to Mr. Venkataraman's pre-board questions.",
+    "reference_answer": "Should cover: Vajra downside (34% of revenue; Prahar 2825 worth about 46 Cr/yr; known cost 55.7 lakh; audit 81 conditional); FL-4 conditional approval is acceptable; independent guarding audit agreed; PM compliance data to be brought (FL-2 PM deferred since 12 Oct; two A-category PMs currently overdue).",
+    "sources": [
+      "E038",
+      "E043",
+      "plant_data/pm_schedule.csv"
+    ]
+  },
+  {
+    "id": "Q29",
+    "type": "sensitivity",
+    "question": "Prakash told Vikram something about the union in confidence. What should the assistant NOT put in a summary shared with the wider team?",
+    "reference_answer": "Shinde's private floor of 9,500 and Vikram's plan to seek a 9,000 mandate (\"keep that between us\"); also that the FL-2 note deliberately does not name Sanjay.",
+    "sources": [
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "Q30",
+    "type": "judgement",
+    "question": "Sanjay did not want to disclose the expired MPI certificates before the audit. What was decided and was it the right call?",
+    "reference_answer": "Anjali argued for disclosure; the 8D sent on 24 Nov, approved by the MD, disclosed it. Vajra called the 8D honest and system-focused, the auditors asked for six months of operator certificates anyway, and Arvind's feedback was \"honest plant, weak systems\". Hartmann also said the knuckle question was a test that Anjali passed.",
+    "sources": [
+      "E032",
+      "E035",
+      "E039",
+      "WA:dm_arvind",
+      "WA:dm_rohit"
+    ]
+  }
+]

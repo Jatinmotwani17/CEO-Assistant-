@@ -1,0 +1,330 @@
+{
+  "meeting_id": "M6",
+  "title": "Weekly Operations Review (Week 48)",
+  "start": "2026-11-23T09:30:00+05:30",
+  "transcript_duration_min": 5.8,
+  "location": "Boardroom, Chakan Plant",
+  "source": "Teams recording, auto-transcribed",
+  "language": "en-IN",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Prakash Kulkarni",
+      "title": "Chief Operating Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sanjay Deshmukh",
+      "title": "Plant Head - Chakan",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Ganesh Pawar",
+      "title": "Head - Maintenance, Chakan",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Rohit Bhatia",
+      "title": "Head - Sales & Marketing",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Dr. Anjali Menon",
+      "title": "Head - Quality",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sunita Raghavan",
+      "title": "Chief Financial Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Meenakshi Iyer",
+      "title": "Chief Human Resources Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Karthik Subramanian",
+      "title": "Head - IT & Digital",
+      "organisation": "Aravali Forge & Precision Ltd."
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M6-001",
+      "start_sec": 4.0,
+      "end_sec": 6.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Good morning. Let's go. FL-2 first."
+    },
+    {
+      "seg_id": "M6-002",
+      "start_sec": 7.6,
+      "end_sec": 24.0,
+      "speaker": "Ganesh Pawar",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Sir, FL-2 restarted yesterday, Sunday, at 14:10. Clutch lining kit landed Saturday morning from Busan, Hanseo engineer worked through the night. We replaced the clutch-brake linings, seals and the pinion shaft bearing. Trial strokes okay, air pressure holding at 5.5 bar."
+    },
+    {
+      "seg_id": "M6-003",
+      "start_sec": 25.2,
+      "end_sec": 26.7,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Total downtime?"
+    },
+    {
+      "seg_id": "M6-004",
+      "start_sec": 27.9,
+      "end_sec": 35.1,
+      "speaker": "Ganesh Pawar",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "From 02:40 on the 17th to 14:10 on the 22nd. About 131 hours, five and a half days."
+    },
+    {
+      "seg_id": "M6-005",
+      "start_sec": 36.3,
+      "end_sec": 42.3,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "For a sixteen-hour PM we didn't do in October. What did it cost us, Prakash?"
+    },
+    {
+      "seg_id": "M6-006",
+      "start_sec": 43.5,
+      "end_sec": 54.7,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Around 320 tonnes of forging lost on FL-2. Spares and air freight 27.4 lakh. Sahyadri job work and FL-3 overtime about 19 lakh extra. Plus whatever Kestrel debits."
+    },
+    {
+      "seg_id": "M6-007",
+      "start_sec": 55.9,
+      "end_sec": 68.7,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "I want a one-page note on this for the board. Not to blame anyone. But I want PM compliance reported every Monday in this meeting from now. Sanjay, Ganesh, both of you."
+    },
+    {
+      "seg_id": "M6-008",
+      "start_sec": 69.9,
+      "end_sec": 71.4,
+      "speaker": "Sanjay Deshmukh",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Yes sir."
+    },
+    {
+      "seg_id": "M6-009",
+      "start_sec": 72.6,
+      "end_sec": 74.1,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Kestrel."
+    },
+    {
+      "seg_id": "M6-010",
+      "start_sec": 75.3,
+      "end_sec": 91.7,
+      "speaker": "Rohit Bhatia",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Schedule was 4,200 stub axles by today. We've delivered 2,900. Balance 1,300 will go by the 26th. Gurpreet is saying they had to run their line with express trucks and they'll debit premium freight, some 4.8 lakh. He's sent a mail."
+    },
+    {
+      "seg_id": "M6-011",
+      "start_sec": 92.9,
+      "end_sec": 99.3,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "One issue there. Sahyadri delivered 1,800 forgings, but 140 were rejected at our incoming for underfill."
+    },
+    {
+      "seg_id": "M6-012",
+      "start_sec": 100.5,
+      "end_sec": 107.3,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Deduct from their bill. Rohit, negotiate Kestrel's freight, don't fight it. We were at fault. Vajra, Anjali."
+    },
+    {
+      "seg_id": "M6-013",
+      "start_sec": 108.5,
+      "end_sec": 128.9,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Sorting is closed. Out of 1,410 pieces at Pithampur, 17 were found with indication. In the 62 yard vehicles, one knuckle was suspect and was replaced. Here at Chakan, re-MPI of 3,260 pieces of other lots, zero found. So it is confined to that heat code, which matches the die theory."
+    },
+    {
+      "seg_id": "M6-014",
+      "start_sec": 130.1,
+      "end_sec": 131.6,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Root cause?"
+    },
+    {
+      "seg_id": "M6-015",
+      "start_sec": 132.8,
+      "end_sec": 162.8,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Occurrence: blocker die ran to about 9,400 strokes against a limit of 7,000, with wear at the arm radius, combined with billet temperature going below 1,150 on FL-2 because one induction coil was weak. Low temperature plus worn radius gives the lap. Detection: on the night shifts of 31st October and 1st November, MPI was done by a contract operator who was not Level 2 certified, and the UV light intensity log was not filled."
+    },
+    {
+      "seg_id": "M6-016",
+      "start_sec": 164.0,
+      "end_sec": 167.6,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Pradeep said he'll reject retraining as a root cause."
+    },
+    {
+      "seg_id": "M6-017",
+      "start_sec": 168.8,
+      "end_sec": 193.6,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "We're not giving that. Corrective actions are systemic. Stroke counter with hard interlock, already installed on FL-2 on Saturday. Pyrometer with auto-reject for cold billets. MPI only by certified permanent operators with a skill matrix displayed. And a second-stage MPI audit, 10 percent, by QA. Draft 8D is ready, I'll send it to you tonight, I need your sign-off by tomorrow noon."
+    },
+    {
+      "seg_id": "M6-018",
+      "start_sec": 194.8,
+      "end_sec": 197.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Send it. And the 153 vehicles?"
+    },
+    {
+      "seg_id": "M6-019",
+      "start_sec": 198.4,
+      "end_sec": 203.6,
+      "speaker": "Rohit Bhatia",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "No formal decision yet from their safety committee. Arvind sir said this week."
+    },
+    {
+      "seg_id": "M6-020",
+      "start_sec": 204.8,
+      "end_sec": 207.6,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Audit on Thursday. Sanjay, are we ready?"
+    },
+    {
+      "seg_id": "M6-021",
+      "start_sec": 208.8,
+      "end_sec": 216.4,
+      "speaker": "Sanjay Deshmukh",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Die management register is digitised for FL-2. FL-1 and FL-3 will be done by Wednesday. Housekeeping is going on."
+    },
+    {
+      "seg_id": "M6-022",
+      "start_sec": 217.6,
+      "end_sec": 244.4,
+      "speaker": "Meenakshi Iyer",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Sir, on manpower, absenteeism is down to 12 percent. On the accident, enquiry is complete. The bypass key was left in the trimming press by the setter during die change, and supervisor Sachin More knew and allowed the shift to run. He is suspended pending enquiry. Statutory accident report was filed on the 20th. And Sanjay's audit found bypass possible on 3 more presses out of 14."
+    },
+    {
+      "seg_id": "M6-023",
+      "start_sec": 245.6,
+      "end_sec": 256.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Three more. Prakash, all keys to be removed and kept with the shift in-charge under lock, today. And I want a third-party guarding audit, get me quotes."
+    },
+    {
+      "seg_id": "M6-024",
+      "start_sec": 257.6,
+      "end_sec": 259.1,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Will do."
+    },
+    {
+      "seg_id": "M6-025",
+      "start_sec": 260.3,
+      "end_sec": 261.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Hartmann."
+    },
+    {
+      "seg_id": "M6-026",
+      "start_sec": 263.0,
+      "end_sec": 282.2,
+      "speaker": "Rohit Bhatia",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Klaus and Lena land in Rajkot tonight. Tomorrow Rajkot plant, Hitesh is hosting. Wednesday Chakan, plant round in the morning, commercial discussion at 2. Sir, on the price. Sunita and I are not aligned. I want to go at 13.20 euros average. Their target will be under 13."
+    },
+    {
+      "seg_id": "M6-027",
+      "start_sec": 283.4,
+      "end_sec": 292.6,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "At 13.20, with steel going up and 90 days credit, EBITDA is under 14 percent. My floor is 13.85. I've sent the working."
+    },
+    {
+      "seg_id": "M6-028",
+      "start_sec": 293.8,
+      "end_sec": 302.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "We're not settling it here. Both of you, my office at 5 today. Nidhi isn't here, but the board pack. Sunita?"
+    },
+    {
+      "seg_id": "M6-029",
+      "start_sec": 303.4,
+      "end_sec": 310.6,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "It was due today. It'll go tomorrow evening, I'm waiting for the Vajra note and the capex annexure."
+    },
+    {
+      "seg_id": "M6-030",
+      "start_sec": 311.8,
+      "end_sec": 313.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Tomorrow, final. Prakash, anything else?"
+    },
+    {
+      "seg_id": "M6-031",
+      "start_sec": 315.0,
+      "end_sec": 327.8,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "MPCB consent to operate expires 30th November. Renewal application is in since 9th October, but there's a query on hazardous waste returns. Vinod is preparing the reply, it will need your signature."
+    },
+    {
+      "seg_id": "M6-032",
+      "start_sec": 329.0,
+      "end_sec": 331.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Get it to me by Thursday. Karthik?"
+    },
+    {
+      "seg_id": "M6-033",
+      "start_sec": 333.0,
+      "end_sec": 340.2,
+      "speaker": "Karthik Subramanian",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Tattva Labs demo on die-life prediction is tomorrow at 4. Given what just happened it's quite relevant, sir."
+    },
+    {
+      "seg_id": "M6-034",
+      "start_sec": 341.4,
+      "end_sec": 349.0,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "I'll be in the board pack review. You and Sanjay attend, give me a one-pager. Okay, thank you all."
+    }
+  ]
+}

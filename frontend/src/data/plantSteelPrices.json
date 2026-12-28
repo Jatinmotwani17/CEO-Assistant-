@@ -1,0 +1,137 @@
+[
+  {
+    "record_id": "STEEL-2026-07-42CRMO4-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-07",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 76900,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-08-42CRMO4-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-08",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 76900,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-09-42CRMO4-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-09",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 77600,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-10-42CRMO4-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-10",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 78400,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-11-42CRMO4-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-11",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 78400,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-07-20MNCR5-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-07",
+    "supplier": "Suryadeep Alloys",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 70400,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-08-20MNCR5-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-08",
+    "supplier": "Suryadeep Alloys",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 70400,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-09-20MNCR5-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-09",
+    "supplier": "Suryadeep Alloys",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 71100,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-10-20MNCR5-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-10",
+    "supplier": "Suryadeep Alloys",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 71900,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-11-20MNCR5-SURYADEEP-ALLOYS-ACTUAL",
+    "month": "2026-11",
+    "supplier": "Suryadeep Alloys",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 71900,
+    "status": "actual",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-12-42CRMO4-SURYADEEP-ALLOYS-ORIGINAL-ASK-3-200",
+    "month": "2026-12",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 81600,
+    "status": "original ask (+3,200)",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-12-42CRMO4-SURYADEEP-ALLOYS-FINAL-OFFER-OPTION-1-2-400-45-DAYS",
+    "month": "2026-12",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 80800,
+    "status": "final offer option 1 (+2,400, 45 days)",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-12-42CRMO4-SURYADEEP-ALLOYS-FINAL-OFFER-OPTION-2-2-100-30-DAYS",
+    "month": "2026-12",
+    "supplier": "Suryadeep Alloys",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 80500,
+    "status": "final offer option 2 (+2,100, 30 days)",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-12-42CRMO4-KALINGA-SPECIAL-STEELS-QUOTE-NOT-APPROVED-BY-VAJRA-FOR-SAFETY-PARTS",
+    "month": "2026-12",
+    "supplier": "Kalinga Special Steels",
+    "grade": "42CrMo4",
+    "base_price_inr_per_tonne": 77300,
+    "status": "quote; not approved by Vajra for safety parts",
+    "access": "business"
+  },
+  {
+    "record_id": "STEEL-2026-12-20MNCR5-KALINGA-SPECIAL-STEELS-QUOTE-TRIAL-HEAT-IN-PROGRESS-HARTMANN-APPROVED-MILL",
+    "month": "2026-12",
+    "supplier": "Kalinga Special Steels",
+    "grade": "20MnCr5",
+    "base_price_inr_per_tonne": 70600,
+    "status": "quote; trial heat in progress; Hartmann approved mill",
+    "access": "business"
+  }
+]

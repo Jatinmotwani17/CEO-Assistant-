@@ -1,0 +1,1490 @@
+[
+  {
+    "email_id": "E001",
+    "thread_id": "T-FL2-PM",
+    "datetime": "2026-10-22T11:05:00+05:30",
+    "from": {
+      "name": "Ganesh Pawar",
+      "email": "ganesh.pawar@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "FL-2 clutch-brake unit PM overdue - need 16 hr shutdown",
+    "body": "Sanjay sir,\n\nThe quarterly PM of the FL-2 (2500T) clutch-brake unit was due on 12 Oct and is still pending. Observations from last week's condition check:\n1. Clutch air pressure dropping from 5.5 to 4.8 bar within a shift.\n2. Abnormal sound from pinion shaft side during engagement.\n3. Lining wear indicator close to limit.\n\nI need the line for 16 hours (2 shifts) with the Hanseo service engineer. Request you to give a slot before Diwali. If the clutch fails in running condition the damage and downtime will be much higher.\n\nRegards,\nGanesh Pawar\nHead - Maintenance, Chakan",
+    "attachments": [],
+    "labels": [
+      "maintenance"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E002",
+    "thread_id": "T-FL2-PM",
+    "datetime": "2026-10-23T09:30:00+05:30",
+    "from": {
+      "name": "Sanjay Deshmukh",
+      "email": "sanjay.deshmukh@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Ganesh Pawar",
+        "email": "ganesh.pawar@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "Re: FL-2 clutch-brake unit PM overdue - need 16 hr shutdown",
+    "body": "Ganesh,\n\nUnderstood, but I cannot release FL-2 now. Vajra knuckle schedule is up 15% for Oct-Nov and Kestrel stub axle is also running behind. We will take it in the first week after Diwali restart. Please keep the spares ready and monitor air pressure every shift.\n\nSanjay Deshmukh\nPlant Head - Chakan",
+    "attachments": [],
+    "labels": [
+      "maintenance"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E003",
+    "thread_id": "T-STEEL",
+    "datetime": "2026-11-12T17:42:00+05:30",
+    "from": {
+      "name": "Naresh Bansal",
+      "email": "naresh.bansal@suryadeepalloys.example"
+    },
+    "to": [
+      {
+        "name": "Imran Qureshi",
+        "email": "imran.qureshi@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "Price revision - alloy steel bars & billets w.e.f. 01.12.2026",
+    "body": "Dear Imran ji,\n\nDue to the sustained increase in ferro-alloy, coking coal and power costs, we are constrained to revise base prices of all alloy steel grades by Rs. 3,200 per tonne with effect from 1 December 2026.\n\nRevised base prices (ex-Raipur, per tonne):\n42CrMo4: Rs. 78,400 -> Rs. 81,600\n20MnCr5: Rs. 71,900 -> Rs. 75,100\nOther alloy grades: + Rs. 3,200\n\nExtras, freight and payment terms (45 days) remain unchanged. Formal letter attached. We value our 14-year association with Aravali and request your understanding.\n\nRegards,\nNaresh Bansal\nDirector - Sales, Suryadeep Alloys Ltd.",
+    "attachments": [
+      "Suryadeep_Price_Revision_Letter_12Nov2026.pdf"
+    ],
+    "labels": [
+      "supplier",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E004",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-16T08:10:00+05:30",
+    "from": {
+      "name": "Pradeep Nambiar",
+      "email": "pradeep.nambiar@vajramotors.example"
+    },
+    "to": [
+      {
+        "name": "Dr. Anjali Menon",
+        "email": "anjali.menon@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "QPR/PTP/26/1187 - Crack on Steering Knuckle VM-SK-4471 - LINE STOPPAGE",
+    "body": "Dear Dr. Anjali,\n\nPlease find attached QPR/PTP/26/1187.\n\nPart: Steering Knuckle VM-SK-4471 (Prahar 1618)\nDefect: Linear crack indication at steering arm radius, detected in MPI audit at knuckle sub-assembly\nQty found: 3 nos, all heat code H2610-417\nDate/shift: 14.11.2026, B shift\nImpact: Line stoppage 18:40 to 22:10 (3.5 hrs), 46 vehicles lost\n\nRequired from supplier:\n- Containment action report by 17.11.2026, 10:00 hrs\n- 100% sorting of stock at Vajra Pithampur by supplier team\n- 8D report by 24.11.2026\n\nThis is a safety-critical characteristic. Line stoppage cost will be debited as per the supply agreement.\n\nRegards,\nPradeep Nambiar\nHead - Supplier Quality Assurance, Vajra Motors Ltd., Pithampur",
+    "attachments": [
+      "QPR_PTP_26_1187.pdf",
+      "Defect_photos_14Nov.zip"
+    ],
+    "labels": [
+      "customer",
+      "quality",
+      "urgent"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E005",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-16T18:05:00+05:30",
+    "from": {
+      "name": "Pradeep Nambiar",
+      "email": "pradeep.nambiar@vajramotors.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "email": "anjali.menon@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      }
+    ],
+    "subject": "MoM - call on QPR 1187 (16.11.2026, 16:00)",
+    "body": "Dear All,\n\nMinutes of today's call:\n\n1. Stock status of lot H2610-417 (1,840 nos): 1,100 in stores, 310 line-side (all quarantined), 430 consumed = 215 vehicles (62 in yard on hold, 153 dispatched to dealers).\n2. Aravali sorting team (6 persons) to report at Gate 2 on 17.11 first shift. OK parts to carry green dot + signed MPI certificate.\n3. Yard vehicles (62) to be MPI checked in fitted condition jointly.\n4. Decision on 153 dispatched vehicles rests with Vajra Product Safety Committee.\n5. All fresh supplies 100% MPI certified till further notice.\n6. Containment report: 17.11, 10:00. 8D: 24.11.\n7. Process audit at Aravali Chakan: 26.11.2026 (forging, heat treatment, MPI, die management). Team of 3.\n8. Line stoppage debit Rs. 38.6 lakh; sorting/rework at actuals.\n9. Mr. Vikram Shekhawat to visit Pithampur on 19.11, 11:30.\n\nRegards,\nPradeep Nambiar",
+    "attachments": [],
+    "labels": [
+      "customer",
+      "quality"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E006",
+    "thread_id": "T-FL2-BD",
+    "datetime": "2026-11-17T06:15:00+05:30",
+    "from": {
+      "name": "Ganesh Pawar",
+      "email": "ganesh.pawar@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "BREAKDOWN - FL-2 (2500T) clutch-brake unit failure - 17 Nov 02:40",
+    "body": "Sir,\n\nFL-2 tripped at 02:40 today in C shift with heavy noise from the clutch side.\n\nFindings after opening:\n- Clutch-brake linings burnt, wear beyond limit\n- Main seal failed, oil contamination on linings\n- Pinion shaft bearing cage broken\n\nSpares position:\n- Pinion shaft bearing: available with Hanseo Presstech's Pune agent, can be collected today\n- Clutch-brake lining kit and seal kit: not available in India, must be air-freighted from Busan\n\nEarliest restart if kit lands by 20-21 Nov: 21-22 Nov. I have asked Hanseo for a firm ETA and a service engineer.\n\nFor the record, this is the same unit for which PM was due on 12 Oct (my mail of 22 Oct).\n\nGanesh Pawar",
+    "attachments": [
+      "FL2_clutch_photos.zip"
+    ],
+    "labels": [
+      "maintenance",
+      "urgent"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E007",
+    "thread_id": "T-NEWS-1",
+    "datetime": "2026-11-17T08:00:00+05:30",
+    "from": {
+      "name": "Forge & Foundry Weekly",
+      "email": "newsletter@forgefoundryweekly.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "This week: alloy steel prices firm up | CV demand outlook for Q4 | CBAM reporting checklist",
+    "body": "FORGE & FOUNDRY WEEKLY - Issue 46\n\n1. Alloy steel long products: mills push Rs. 2,500-3,500/t increases for December on ferro-alloy costs. Buyers resisting.\n2. Commercial vehicle outlook: M&HCV volumes expected to grow 6-8% in Q4 FY27 on infrastructure spending.\n3. CBAM: what Indian forging exporters need to report from January 2027. A checklist.\n4. Power: open access solar PPAs under 4.20/unit being signed in Maharashtra.\n\nYou are receiving this because you subscribed at the Western India Forging Association conclave. Unsubscribe here.",
+    "attachments": [],
+    "labels": [
+      "newsletter"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E008",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-17T09:48:00+05:30",
+    "from": {
+      "name": "Dr. Anjali Menon",
+      "email": "anjali.menon@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Pradeep Nambiar",
+        "email": "pradeep.nambiar@vajramotors.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "subject": "Re: QPR/PTP/26/1187 - Containment Action Report",
+    "body": "Dear Mr. Pradeep,\n\nContainment report attached. Summary:\n\n1. Sorting team of 6 reported at Pithampur at 07:10 today. 100% MPI of 1,410 nos (stores + line-side) in progress.\n2. At Chakan: all VM-SK-4471 finished goods and WIP (3,260 nos, other heat codes) on hold for 100% re-MPI.\n3. Fresh supplies: 100% MPI with certificate and green dot from today's dispatch.\n4. Blocker die on FL-2 replaced on 16.11 B shift.\n5. Metallurgical examination of retained sample: defect is a forging lap (decarburisation observed inside the defect, i.e. prior to heat treatment). Report attached.\n\nDetailed root cause and corrective actions will follow in the 8D by 24.11.\n\nRegards,\nDr. Anjali Menon\nHead - Quality",
+    "attachments": [
+      "Containment_Report_QPR1187.pdf",
+      "Met_Report_H2610-417.pdf"
+    ],
+    "labels": [
+      "customer",
+      "quality"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E009",
+    "thread_id": "T-KESTREL",
+    "datetime": "2026-11-17T11:30:00+05:30",
+    "from": {
+      "name": "Gurpreet Sandhu",
+      "email": "gurpreet.sandhu@kestreltractors.example"
+    },
+    "to": [
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "KT-SA-5520 stub axle - supply risk, need day-wise plan today",
+    "body": "Rohit,\n\nThanks for calling this morning about your press breakdown, better to hear it from you than find out on the line. But let me be clear on our position.\n\nSchedule for KT-SA-5520 is 4,200 nos by 23 Nov. We have 3 days of stock at Rajpura. Rabi season demand is at peak and I cannot stop the tractor line.\n\nPlease send a day-wise recovery plan by 6 PM today. If we have to arrange express trucks or airlift to protect the line, the premium freight will be to Aravali's account.\n\nGurpreet Sandhu\nMaterials Planning, Kestrel Tractors Ltd.",
+    "attachments": [],
+    "labels": [
+      "customer"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E010",
+    "thread_id": "T-TRAVEL-1",
+    "datetime": "2026-11-17T13:15:00+05:30",
+    "from": {
+      "name": "Deepa Nair",
+      "email": "deepa.nair@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Itinerary - Indore / Pithampur, Thu 19 Nov",
+    "body": "Sir,\n\nItinerary for Thursday:\n\n05:45 Car from home (Suresh)\n07:10 Dep Pune - 6E 6291 - Arr Indore 08:25 (PNR ZK4T9Q, seat 2C)\n08:40 Innova at arrivals, driver Mahesh. Indore airport to Pithampur approx 1 hr.\n11:30 Meeting with Mr. Arvind Saxena and Mr. Pradeep Nambiar, Vajra Motors Pithampur plant, Gate 2. Please carry safety shoes.\n13:30 Lunch at plant (to be confirmed by their office)\n18:40 Dep Indore - 6E 6294 - Arr Pune 19:55\n\nMoved: ERP steering committee (now Tue 1 Dec, 10:00). Regrets sent for WIFA managing committee call.\n\nDr. Anjali will send you the interim findings deck by Wednesday night.\n\nDeepa",
+    "attachments": [
+      "Eticket_ZK4T9Q.pdf"
+    ],
+    "labels": [
+      "travel"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E011",
+    "thread_id": "T-FL2-BD",
+    "datetime": "2026-11-17T15:05:00+05:30",
+    "from": {
+      "name": "Yusuf Khan",
+      "email": "yusuf.khan@hanseopresstech.example"
+    },
+    "to": [
+      {
+        "name": "Ganesh Pawar",
+        "email": "ganesh.pawar@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "Quotation HPI/Q/2611/044 - FL-2 clutch-brake spares and service",
+    "body": "Dear Mr. Ganesh,\n\nAs discussed, our offer:\n\n1. Clutch-brake lining kit + seal kit (ex-Busan): Rs. 18.9 lakh\n2. Pinion shaft bearing (ex-stock Pune): Rs. 4.3 lakh\n3. Air freight, clearance and service engineer (Mr. Park, 3 days): Rs. 4.2 lakh\nTotal: Rs. 27.4 lakh + GST\n\nKit will be on the Busan-Mumbai flight of 19 Nov. Expected at your plant Saturday 21 Nov morning subject to customs. Payment 100% against delivery in view of the urgency.\n\nRegards,\nYusuf Khan\nHanseo Presstech India (Service)",
+    "attachments": [
+      "HPI_Q_2611_044.pdf"
+    ],
+    "labels": [
+      "vendor",
+      "maintenance"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E012",
+    "thread_id": "T-FL2-BD",
+    "datetime": "2026-11-17T16:40:00+05:30",
+    "from": {
+      "name": "Prakash Kulkarni",
+      "email": "prakash.kulkarni@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "subject": "FL-2 breakdown - recovery plan and cost approval",
+    "body": "Vikram,\n\nRecovery plan while FL-2 is down (expected restart 21-22 Nov):\n\n1. Kestrel stub axle KT-SA-5520: 1,800 forgings on job work at Sahyadri Forge Works, Bhosari (their 2500T press, our dies and billets). Rs. 310/pc = Rs. 5.58 lakh + transport Rs. 0.60 lakh. Balance from FL-2 after restart.\n2. Vajra knuckle VM-SK-4471: shift to FL-3 from 18 Nov A shift after die trial. Die adaptation + overtime Rs. 7.90 lakh.\n3. Premium freight to Kestrel and Vajra to protect their lines: approx Rs. 4.92 lakh.\n\nTotal additional cost approx Rs. 19.0 lakh, excluding spares (Rs. 27.4 lakh, Hanseo quote).\n\nExpected shortfall even after this: Kestrel about 1,300 nos against 4,200 due on 23 Nov, to be closed by 26 Nov.\n\nNeed your approval to proceed.\n\nPrakash",
+    "attachments": [
+      "FL2_Recovery_Plan_v1.xlsx"
+    ],
+    "labels": [
+      "operations",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E013",
+    "thread_id": "T-BANK",
+    "datetime": "2026-11-18T10:02:00+05:30",
+    "from": {
+      "name": "Abhishek Rao",
+      "email": "abhishek.rao@deccancb.example"
+    },
+    "to": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "Term loan proposal Rs. 45 Cr (FL-4) - information required",
+    "body": "Dear Ms. Sunita,\n\nTo take the proposal to our Credit Committee on 2 December, we need:\n\n1. Q2 FY27 results (limited review)\n2. Stock and book debts statement as on 31 Oct 2026\n3. Customer-wise receivables ageing with comments on overdue above 60 days\n4. Project report for the 6300T press line (FL-4) with three vendor quotations\n5. Projected DSCR for the loan tenor\n6. Confirmation on continuation of personal guarantees of promoters\n\nI would also like to meet Mr. Shekhawat and you this week. Saturday 21 Nov, 10:30 at your Baner office works for me.\n\nRegards,\nAbhishek Rao\nAVP - Corporate Banking, Deccan Commercial Bank",
+    "attachments": [],
+    "labels": [
+      "bank"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E014",
+    "thread_id": "T-COLD-1",
+    "datetime": "2026-11-18T11:20:00+05:30",
+    "from": {
+      "name": "Rahul Verma",
+      "email": "rahul.verma@shopfloorgenie.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Vikram, cut unplanned downtime at Aravali by 30%?",
+    "body": "Hi Vikram,\n\nI noticed Aravali Forge runs multiple press lines at Chakan. Manufacturers like you lose 8-12% of capacity to unplanned downtime.\n\nShopfloorGenie's plug-and-play IoT platform predicts failures before they happen. We have helped 40+ plants.\n\nDo you have 20 minutes this Thursday at 3 PM for a quick demo? Here is my calendar link.\n\nBest,\nRahul Verma\nEnterprise Sales, ShopfloorGenie",
+    "attachments": [],
+    "labels": [
+      "cold-outreach"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E015",
+    "thread_id": "T-STEEL",
+    "datetime": "2026-11-18T14:30:00+05:30",
+    "from": {
+      "name": "Imran Qureshi",
+      "email": "imran.qureshi@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Suryadeep call summary + Kalinga comparison",
+    "body": "Sir, Ma'am,\n\nSummary of today's call with Naresh Bansal:\n\nSuryadeep ask: + Rs. 3,200/t from 1 Dec (Rs. 83.2 lakh/month on 2,600 t)\nOur counter: + Rs. 1,500/t from 1 Jan, open to 12-month volume commitment\nTheir indicative fallback: + Rs. 2,400/t from 1 Dec at 45 days, OR + Rs. 2,100/t at 30 days\nHe will revert by Monday 23 Nov.\n\nAlso note: Suryadeep bar mill shutdown 5-12 Dec. We must lift about 60% of December quantity (1,560 t) by 4 Dec.\n\nKalinga Special Steels written quote (ex-works, 45 days):\n42CrMo4: Rs. 77,300 (Rs. 1,100 below Suryadeep current)\n20MnCr5: Rs. 70,600 (Rs. 1,300 below Suryadeep current)\n\nConstraint: Kalinga is not on Vajra's approved mill list for safety parts (knuckle, axle beam). Realistically only 20MnCr5 for gear blanks, about 600 t/month, can move within 60 days after trials. I am starting the trial heat this week.\n\nImran Qureshi\nHead - Supply Chain",
+    "attachments": [
+      "Alloy_Steel_Comparison_Nov2026.xlsx"
+    ],
+    "labels": [
+      "supplier",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E016",
+    "thread_id": "T-HR-INCENTIVE",
+    "datetime": "2026-11-18T16:15:00+05:30",
+    "from": {
+      "name": "Meenakshi Iyer",
+      "email": "meenakshi.iyer@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "Note for approval - post-shutdown attendance incentive for contract workmen",
+    "body": "Sir,\n\nAs discussed in Monday's review, note attached. Key points:\n\n- Post-Diwali contract labour absenteeism at Chakan: 21% average in restart week (27% on 11 Nov). Estimated production loss about 220 t.\n- Proposal: Rs. 1,500 one-time incentive to each contract workman who reports within 2 days of restart after Holi and Diwali shutdowns.\n- Coverage about 1,200 workmen. Maximum cost Rs. 18 lakh per shutdown, Rs. 36 lakh per year.\n- To be paid through contractors with our verification.\n\nRequest your approval so that it can be announced before the Holi shutdown.\n\nMeenakshi Iyer\nCHRO",
+    "attachments": [
+      "Attendance_Incentive_Note.pdf"
+    ],
+    "labels": [
+      "hr",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E017",
+    "thread_id": "T-HARTMANN-VISIT",
+    "datetime": "2026-11-18T18:20:00+05:30",
+    "from": {
+      "name": "Tanvi Joshi",
+      "email": "tanvi.joshi@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Klaus Brenner",
+        "email": "klaus.brenner@hartmann-antrieb.example"
+      },
+      {
+        "name": "Lena Vogt",
+        "email": "lena.vogt@hartmann-antrieb.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Hitesh Vaghela",
+        "email": "hitesh.vaghela@aravaliforge.example"
+      }
+    ],
+    "subject": "Visit programme - 24 & 25 November 2026",
+    "body": "Dear Mr. Brenner, dear Ms. Vogt,\n\nWe look forward to welcoming you. Proposed programme:\n\nMon 23 Nov: Arrival Rajkot (evening). Hotel booked.\nTue 24 Nov: 09:30-16:00 Rajkot plant (ring rolling, machining, heat treatment). Evening flight to Pune, arrival 21:40.\nWed 25 Nov: 09:30-13:00 Chakan plant tour (forging lines, die shop, quality lab). 13:00 lunch. 14:00-16:30 technical and commercial discussion with our MD, Mr. Vikram Shekhawat. 19:30 dinner.\nThu 26 Nov: Departure Pune (early morning).\n\nPlease let us know any dietary preferences and any specific areas you would like to see.\n\nKind regards,\nTanvi Joshi\nManager - Exports",
+    "attachments": [
+      "Hartmann_Visit_Programme.pdf"
+    ],
+    "labels": [
+      "customer",
+      "export"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E018",
+    "thread_id": "T-HARTMANN-VISIT",
+    "datetime": "2026-11-19T07:30:00+05:30",
+    "from": {
+      "name": "Klaus Brenner",
+      "email": "klaus.brenner@hartmann-antrieb.example"
+    },
+    "to": [
+      {
+        "name": "Tanvi Joshi",
+        "email": "tanvi.joshi@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Lena Vogt",
+        "email": "lena.vogt@hartmann-antrieb.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "Re: Visit programme - 24 & 25 November 2026",
+    "body": "Dear Tanvi,\n\nThe programme is fine, thank you. Lena is vegetarian. I eat everything.\n\nThree points to prepare, please:\n1. Lena wants to spend time on heat treatment traceability and on your die management.\n2. Please have first data for the product carbon footprint of the six RFQ parts. Final values we will need in December.\n3. A list of the steel mills you would use for our parts. Only mills on the Hartmann approved list are allowed.\n\nA reminder that the quotation for HA-RFQ-2026-088 is due on 30 November.\n\nBest regards,\nKlaus Brenner\nHead of Global Sourcing, Hartmann Antriebstechnik GmbH",
+    "attachments": [],
+    "labels": [
+      "customer",
+      "export"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E019",
+    "thread_id": "T-SCHOOL",
+    "datetime": "2026-11-19T09:00:00+05:30",
+    "from": {
+      "name": "Greenfield Heights School",
+      "email": "office@greenfieldheights.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Ananya Shekhawat",
+        "email": "ananya.shekhawat@mailbox.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Reminder: Annual Day - Friday 20 November, 5:30 PM",
+    "body": "Dear Parents,\n\nThis is a reminder for the Annual Day celebration on Friday, 20 November 2026 at the school auditorium.\n\nProgramme begins: 5:30 PM sharp\nGates close: 5:15 PM (no entry after this for the safety of performers)\nTwo entry passes per family, sent with your ward.\n\nGrade 6 presentation: \"Veerangana\" (dance drama).\n\nWarm regards,\nSchool Office",
+    "attachments": [],
+    "labels": [
+      "personal"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E020",
+    "thread_id": "T-INCIDENT",
+    "datetime": "2026-11-19T16:05:00+05:30",
+    "from": {
+      "name": "Vinod Salunkhe",
+      "email": "vinod.salunkhe@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      },
+      {
+        "name": "Meenakshi Iyer",
+        "email": "meenakshi.iyer@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "INCIDENT FLASH REPORT - hand injury at Trimming Press TP-6, 19 Nov, B shift",
+    "body": "Sir,\n\nFlash report (within 2 hours of incident):\n\nDate/time: 19.11.2026, approx 14:20 (B shift)\nLocation: Trimming press TP-6 (250T), Forge Shop\nInjured: Ramesh Yadav, 24 yrs, contract workman (Shivneri Manpower), joined 18 Aug 2026\nInjury: Crush injury to left index finger. Admitted at Chakan Lifecare Hospital at 14:55. Doctors have advised partial amputation of the fingertip.\n\nImmediate observations:\n- Light curtain was in bypass mode. Bypass key found in ON position in the panel.\n- Die change was done at the end of A shift.\n- No record of documented TP operator training for the injured.\n\nActions taken: press sealed, area cordoned, photographs and statements taken, family informed, HR at hospital.\n\nStatutory intimation to the Factory Inspectorate will be filed within the prescribed time. Detailed enquiry jointly with HR, report by Tuesday 24 Nov.\n\nVinod Salunkhe\nSafety Officer (EHS), Chakan",
+    "attachments": [
+      "Incident_Flash_TP6_19Nov.pdf",
+      "TP6_photos.zip"
+    ],
+    "labels": [
+      "safety",
+      "urgent"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E021",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-19T22:50:00+05:30",
+    "from": {
+      "name": "Vikram Shekhawat",
+      "email": "vikram.shekhawat@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Pradeep Nambiar",
+        "email": "pradeep.nambiar@vajramotors.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "email": "anjali.menon@aravaliforge.example"
+      }
+    ],
+    "subject": "Thank you - and our commitments on QPR 1187",
+    "body": "Dear Arvind,\n\nThank you for your time and candour at Pithampur today. Putting our commitments in writing:\n\n1. Sorting at Pithampur will close tomorrow. Status as of this evening: 11 pieces with indication out of 1,212 checked.\n2. 8D with systemic corrective actions on die life control and MPI detection will reach Pradeep on 24 Nov. No \"operator retraining\" root causes.\n3. Hard stroke-counter interlock on FL-2 before your audit on 26 Nov.\n4. Whatever your Product Safety Committee decides on the 153 vehicles in the field, we will support it fully.\n\nI also mentioned the overdue payments. I understand the sequence, quality first. I would be grateful if Mr. Kothari's commitment of Rs. 7.3 Cr by 30 Nov holds.\n\nWarm regards,\nVikram",
+    "attachments": [],
+    "labels": [
+      "customer"
+    ],
+    "mailbox": "sent"
+  },
+  {
+    "email_id": "E022",
+    "thread_id": "T-BOARD",
+    "datetime": "2026-11-20T09:15:00+05:30",
+    "from": {
+      "name": "Nidhi Agarwal",
+      "email": "nidhi.agarwal@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Mahendra Shekhawat",
+        "email": "mahendra.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "R. Venkataraman",
+        "email": "venkataraman.venkataraman@rvadvisors.example"
+      },
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Deepa Nair",
+        "email": "deepa.nair@aravaliforge.example"
+      }
+    ],
+    "subject": "Notice - Board Meeting, Friday 27 November 2026, 11:00 AM",
+    "body": "Dear Directors,\n\nNotice is hereby given that a meeting of the Board of Directors of Aravali Forge & Precision Ltd. will be held on Friday, 27 November 2026 at 11:00 AM at the Corporate Office, Baner, Pune.\n\nAgenda:\n1. Unaudited financial results for Q2 and H1 FY27 with limited review report\n2. Capex proposal: 6300T forging press line (FL-4), Rs. 62 Cr, and term loan of Rs. 45 Cr\n3. Business update: Hartmann RFQ, Vajra Motors quality issue (QPR 1187)\n4. Wage settlement at Chakan: mandate for negotiation\n5. Safety: incident of 19 Nov at Chakan\n6. Any other matter with the permission of the Chair\n\nThe board pack will be circulated by Monday 23 November.\n\nNidhi Agarwal\nCompany Secretary & Head - Legal",
+    "attachments": [
+      "Board_Notice_27Nov2026.pdf"
+    ],
+    "labels": [
+      "board"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E023",
+    "thread_id": "T-TATTVA",
+    "datetime": "2026-11-20T11:45:00+05:30",
+    "from": {
+      "name": "Karthik Subramanian",
+      "email": "karthik.subramanian@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "subject": "Demo: AI-based die life prediction - Tattva Labs, Tue 24 Nov 4 PM",
+    "body": "Sir,\n\nI have lined up a demo with Tattva Labs on Tuesday 24 Nov, 4:00-5:00 PM (Teams). They do die-life and forging-defect prediction using press tonnage signature, billet temperature and stroke count data. Two forging references in Pune.\n\nAfter the knuckle issue I think this is worth one hour. They are proposing a 12-week pilot on one press line.\n\nKarthik Subramanian\nHead - IT & Digital",
+    "attachments": [],
+    "labels": [
+      "digital"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E024",
+    "thread_id": "T-WIFA",
+    "datetime": "2026-11-20T13:10:00+05:30",
+    "from": {
+      "name": "WIFA Secretariat",
+      "email": "secretariat@wifa.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Invitation to speak - WIFA Annual Conclave, 11 December 2026, Pune",
+    "body": "Dear Mr. Shekhawat,\n\nThe Western India Forging Association is pleased to invite you as a panelist at our Annual Conclave on Friday, 11 December 2026 at Pune.\n\nPanel: \"AI on the shop floor: hype vs reality\" (3:00-4:00 PM)\nFormat: moderated discussion, four panelists, no presentations.\n\nWe would be grateful for your confirmation by 27 November.\n\nWith regards,\nWIFA Secretariat",
+    "attachments": [],
+    "labels": [
+      "industry"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E025",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-20T18:55:00+05:30",
+    "from": {
+      "name": "Dr. Anjali Menon",
+      "email": "anjali.menon@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "subject": "QPR 1187 - sorting closed + preliminary root cause",
+    "body": "Sir,\n\nSorting at Pithampur closed today.\n\nStores + line-side: 1,410 checked, 17 with indication (1.2%)\nYard vehicles: 62 vehicles (124 knuckles) checked in fitted condition, 1 suspect, replaced\nChakan stock of other heat codes: 3,260 re-MPI, 0 found\n\nPreliminary root cause:\nOccurrence: (a) blocker die VM-SK-4471-BLK-03 run to 9,412 strokes against limit of 7,000, wear at arm radius; (b) billet temperature below 1,150 C on FL-2 on 31 Oct - 1 Nov due to a weak induction heater coil.\nNon-detection: MPI on C shift of 31 Oct and 1 Nov done by a contract operator without Level 2 certification; UV intensity log not filled on both shifts.\n\nThe worrying part is that all three are system gaps and not one person's mistake. Draft 8D by Monday.\n\nAnjali",
+    "attachments": [
+      "Sorting_Summary_20Nov.xlsx"
+    ],
+    "labels": [
+      "quality"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E026",
+    "thread_id": "T-BANK",
+    "datetime": "2026-11-21T13:20:00+05:30",
+    "from": {
+      "name": "Sunita Raghavan",
+      "email": "sunita.raghavan@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "DCB meeting - summary and what we owe them by Thu 26 Nov",
+    "body": "Vikram,\n\nSummary of this morning's meeting with Abhishek Rao:\n\n- Proposal: TL Rs. 45 Cr, 7 years, 1 year moratorium. Credit committee 2 Dec. If papers slip, next committee is 16 Dec.\n- Their three concerns: Vajra concentration (34%), Vajra overdue Rs. 11.8 Cr above 60 days, thin DSCR (1.31 vs covenant 1.25).\n- Pricing: indicated 9.35% (1Y MCLR + 45 bps). He will try 9.20%. We asked for 9.10% (competing offer 9.05%).\n- PG: you asked for release of Chairman's guarantee. No commitment from him.\n\nDue from us by Thursday 26 Nov:\n1. Stock and book debts statement, Oct (ready)\n2. Vajra ageing + Mr. Kothari's mail confirming Rs. 7.3 Cr by 30 Nov (need his consent to share)\n3. FL-4 project report with 3 press vendor quotes (we have 2; third awaited)\n4. RFQ and visit correspondence with Hartmann as order visibility\nDue 27 Nov evening: Q2 limited review report.\n\nHe also suggested bill discounting of Vajra invoices at about 8.4%. I will explore.\n\nSunita",
+    "attachments": [],
+    "labels": [
+      "bank"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E027",
+    "thread_id": "T-HARTMANN-PRICE",
+    "datetime": "2026-11-21T17:00:00+05:30",
+    "from": {
+      "name": "Rohit Bhatia",
+      "email": "rohit.bhatia@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Tanvi Joshi",
+        "email": "tanvi.joshi@aravaliforge.example"
+      }
+    ],
+    "subject": "Hartmann RFQ HA-RFQ-2026-088 - costing options for discussion",
+    "body": "Sir,\n\nCosting for the six gear blank part numbers, 310,000 pcs/year, reference rate Rs. 102/EUR, FCA Mundra, 90 days credit.\n\nOption A: EUR 13.20 average/pc - annual value EUR 4.09 M - EBITDA 13.6%\nOption B: EUR 13.55 average/pc - annual value EUR 4.20 M - EBITDA 15.4%\nOption C: EUR 13.85 average/pc - annual value EUR 4.29 M - EBITDA 17.0%\n\nTooling: EUR 186,000.\n\nMy recommendation is Option A. Their target will be below 13 and there is a Turkish competitor. Once we are nominated on this family, three more part families (about EUR 6 M) open up, and the volume helps justify FL-4. With a raw material index clause we are protected on steel.\n\nRohit Bhatia\nHead - Sales & Marketing",
+    "attachments": [
+      "Hartmann_Costing_v3.xlsx"
+    ],
+    "labels": [
+      "export",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E028",
+    "thread_id": "T-HARTMANN-PRICE",
+    "datetime": "2026-11-22T10:10:00+05:30",
+    "from": {
+      "name": "Sunita Raghavan",
+      "email": "sunita.raghavan@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Re: Hartmann RFQ HA-RFQ-2026-088 - costing options for discussion",
+    "body": "Rohit, Vikram,\n\nI cannot support Option A.\n\n1. 90 days credit plus about 35 days sea transit means over 4 months of working capital on this business. At our CC utilisation that is not free.\n2. EBITDA of 13.6% is below our current blended margin. We would be adding FL-4 debt to grow lower-margin business.\n3. \"Three more families\" is not in the RFQ. We cannot price on it.\n4. 3% annual productivity in years 2 and 3 takes Option A to about 12.4 by year 3.\n\nMy floor is Option C, 13.85, with index formula, currency band and at least 50% tooling upfront. If there has to be a compromise I would rather give on tooling amortisation than on piece price.\n\nSunita",
+    "attachments": [],
+    "labels": [
+      "export",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E029",
+    "thread_id": "T-FL2-BD",
+    "datetime": "2026-11-22T15:02:00+05:30",
+    "from": {
+      "name": "Ganesh Pawar",
+      "email": "ganesh.pawar@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Dr. Anjali Menon",
+        "email": "anjali.menon@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "subject": "FL-2 RESTORED - 22 Nov, 14:10",
+    "body": "Sir,\n\nFL-2 is back in production from 14:10 today.\n\nBreakdown: 17 Nov 02:40. Restored: 22 Nov 14:10. Total downtime 131.5 hours.\nWork done: clutch-brake linings and seals replaced, pinion shaft bearing replaced, air circuit checked, 50 trial strokes, air pressure holding at 5.5 bar.\nAlso completed during the stoppage: induction heater coil no. 3 replaced, stroke counter with hard interlock installed and tested (Sat 21 Nov).\n\nThanks to Mr. Park of Hanseo and our team who worked two nights continuously.\n\nRequest: FL-3 centralised lubrication PM (due 14 Nov) is also pending. I do not want a repeat. Need 6 hours this week.\n\nGanesh Pawar",
+    "attachments": [],
+    "labels": [
+      "maintenance"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E030",
+    "thread_id": "T-KESTREL",
+    "datetime": "2026-11-23T12:30:00+05:30",
+    "from": {
+      "name": "Gurpreet Sandhu",
+      "email": "gurpreet.sandhu@kestreltractors.example"
+    },
+    "to": [
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "KT-SA-5520 - premium freight debit intimation",
+    "body": "Rohit,\n\nAgainst the schedule of 4,200 nos by 23 Nov we have received 2,900. To keep the line running we moved material from your plant by three express trucks on 19, 20 and 21 Nov.\n\nPremium freight incurred: Rs. 4.8 lakh. This will be debited to Aravali as per our vendor terms. Supporting bills attached to the debit note.\n\nPlease confirm dispatch dates for the balance 1,300 nos.\n\nGurpreet Sandhu",
+    "attachments": [],
+    "labels": [
+      "customer",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E031",
+    "thread_id": "T-INCIDENT",
+    "datetime": "2026-11-23T16:45:00+05:30",
+    "from": {
+      "name": "Meenakshi Iyer",
+      "email": "meenakshi.iyer@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "TP-6 incident - enquiry findings, recommendations and union meeting notes",
+    "body": "Sir,\n\nEnquiry (Vinod and HR) is complete, a day ahead of what we told the union.\n\nFindings:\n1. Setter Dnyaneshwar Patil left the light curtain bypass key in the ON position after die change at the end of A shift.\n2. B shift supervisor Sachin More was aware that the curtain was bypassed and allowed production to start. He has been suspended pending domestic enquiry.\n3. Ramesh Yadav had about 3 months' experience and no documented training on trimming presses.\n4. Monthly light curtain functional test due on 10 Nov was not done (shutdown restart week).\n5. Audit of all 14 trimming presses with union representative: bypass possible without supervisor key on TP-2, TP-9 and TP-11.\n\nStatutory accident report filed on 20 Nov. This is our second reportable hand injury in 14 months.\n\nFor your decision:\na) Ex-gratia of Rs. 3 lakh to Ramesh Yadav over and above ESIC benefits.\nb) Absorbing him on company rolls in a suitable role after recovery (union demand).\n\nUnion meeting notes attached. Next meeting 4 Dec. Mr. Shinde told Prakash informally that he cannot sell anything below Rs. 9,500 to his committee.\n\nMeenakshi",
+    "attachments": [
+      "TP6_Enquiry_Report.pdf",
+      "Union_Meeting_20Nov_Notes.pdf"
+    ],
+    "labels": [
+      "safety",
+      "hr",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E032",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-23T19:20:00+05:30",
+    "from": {
+      "name": "Dr. Anjali Menon",
+      "email": "anjali.menon@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "subject": "8D draft - QPR 1187 - need your sign-off by Tue 12 noon",
+    "body": "Sir,\n\n8D draft attached. It has to reach Vajra tomorrow.\n\nD4 root causes: die life overrun (no hard control), low billet temperature (no auto-reject), MPI by uncertified operator (no skill gate).\nD5/D6 corrective actions:\n1. Stroke counter with hard interlock: FL-2 done 21 Nov; FL-1 and FL-3 by 15 Dec.\n2. Pyrometer with automatic cold-billet rejection on all three lines by 31 Dec.\n3. MPI only by Level 2 certified permanent operators; skill matrix displayed; certificates of 2 operators that have expired to be renewed by 5 Dec.\n4. 10% second-stage MPI audit by QA on all safety parts, from 23 Nov.\nD7: die life and MPI controls to be added to PFMEA and control plans of all safety-critical parts.\n\nOne point for your decision: I have disclosed that 2 MPI operator certificates are expired. Sanjay feels we should not volunteer this before the audit. My view is they will find it anyway on the 26th.\n\nAnjali",
+    "attachments": [
+      "8D_QPR1187_draft_v4.pdf"
+    ],
+    "labels": [
+      "quality",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E033",
+    "thread_id": "T-STEEL",
+    "datetime": "2026-11-24T10:40:00+05:30",
+    "from": {
+      "name": "Naresh Bansal",
+      "email": "naresh.bansal@suryadeepalloys.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Imran Qureshi",
+        "email": "imran.qureshi@aravaliforge.example"
+      }
+    ],
+    "cc": [],
+    "subject": "Re: Price revision - final offer",
+    "body": "Dear Vikram ji,\n\nApologies for the delay of one day. I have discussed with our MD. January implementation is not possible as the revision is already effective for all other customers from 1 December.\n\nOur final offer for Aravali, considering the relationship and a 12-month volume commitment of 2,600 t/month:\n\nOption 1: + Rs. 2,400/t from 1 Dec 2026, payment 45 days (as at present)\nOption 2: + Rs. 2,100/t from 1 Dec 2026, payment 30 days\n\nThis offer is valid till 30 November. A reminder that our bar mill is under shutdown from 5 to 12 December. Kindly release the December schedule accordingly.\n\nRegards,\nNaresh Bansal",
+    "attachments": [],
+    "labels": [
+      "supplier",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E034",
+    "thread_id": "T-STEEL",
+    "datetime": "2026-11-24T12:15:00+05:30",
+    "from": {
+      "name": "Imran Qureshi",
+      "email": "imran.qureshi@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "subject": "Re: Price revision - final offer - my recommendation",
+    "body": "Sir,\n\nMy recommendation on Suryadeep's final offer:\n\n1. Take Option 1 (+2,400 at 45 days). Option 2 saves Rs. 300/t = Rs. 7.8 lakh/month but costs us 15 days of credit on about Rs. 20.8 Cr, which is about Rs. 10.4 Cr of extra working capital. At 9.5% that is Rs. 8.2 lakh/month of interest. So Option 2 is slightly worse and it also uses CC headroom we do not have. Sunita ma'am agrees.\n2. Do not commit the full 2,600 t. Commit 2,000 t/month (safety grades) and move 600 t/month of 20MnCr5 to Kalinga from January after the trial heat. Kalinga is Rs. 1,300/t cheaper on that grade.\n3. Net effect: + Rs. 48 lakh/month on 2,000 t, less about Rs. 7.8 lakh/month saving on Kalinga volume, against the original ask of Rs. 83.2 lakh/month.\n\nDecision needed by 30 Nov. I will make one more attempt at +2,100 with 45 days before that.\n\nImran",
+    "attachments": [],
+    "labels": [
+      "supplier",
+      "commercial",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E035",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-24T13:05:00+05:30",
+    "from": {
+      "name": "Dr. Anjali Menon",
+      "email": "anjali.menon@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Pradeep Nambiar",
+        "email": "pradeep.nambiar@vajramotors.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "subject": "8D Report - QPR/PTP/26/1187 - Steering Knuckle VM-SK-4471",
+    "body": "Dear Mr. Pradeep,\n\nPlease find attached the 8D report for QPR 1187, approved by our MD.\n\nFinal sorting result: 17 of 1,410 at Pithampur; 1 of 124 on yard vehicles; 0 of 3,260 at Chakan.\nRoot causes and corrective actions are detailed in D4 to D7. In the interest of transparency we have also recorded in D4 that the Level 2 certificates of two of our nine MPI operators had lapsed; renewal is scheduled by 5 Dec and neither operator is deployed on MPI in the interim.\n\nWe look forward to your team's audit on 26 Nov.\n\nRegards,\nDr. Anjali Menon",
+    "attachments": [
+      "8D_QPR1187_final.pdf",
+      "Evidence_pack.zip"
+    ],
+    "labels": [
+      "customer",
+      "quality"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E036",
+    "thread_id": "T-BOARD",
+    "datetime": "2026-11-24T18:30:00+05:30",
+    "from": {
+      "name": "Nidhi Agarwal",
+      "email": "nidhi.agarwal@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Mahendra Shekhawat",
+        "email": "mahendra.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "R. Venkataraman",
+        "email": "venkataraman.venkataraman@rvadvisors.example"
+      },
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Deepa Nair",
+        "email": "deepa.nair@aravaliforge.example"
+      }
+    ],
+    "subject": "Board pack - meeting of 27 November 2026",
+    "body": "Dear Directors,\n\nPlease find attached the board pack. I regret the delay of one day against the committed date.\n\nHighlights:\n- Q2 FY27: Revenue Rs. 301 Cr, EBITDA 13.9% (Q2 FY26: 15.2%). H1 revenue Rs. 588 Cr.\n- FL-4 capex: Rs. 62 Cr, term loan Rs. 45 Cr from DCB (credit committee 2 Dec).\n- Hartmann RFQ: 310,000 pcs/yr, about EUR 4.2 M/yr, quote due 30 Nov, SOP July 2027.\n- Vajra QPR 1187: note by Head - Quality. Known exposure so far Rs. 38.6 lakh line stoppage debit plus sorting cost; field action on 153 vehicles awaited.\n- FL-2 breakdown 17-22 Nov: one-page note by COO.\n- Wage settlement: union demand Rs. 11,500, management offer Rs. 7,200, mandate sought.\n- Safety: TP-6 incident of 19 Nov and enquiry findings.\n\nNidhi Agarwal",
+    "attachments": [
+      "AFPL_Board_Pack_27Nov2026.pdf"
+    ],
+    "labels": [
+      "board"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E037",
+    "thread_id": "T-TATTVA",
+    "datetime": "2026-11-24T19:10:00+05:30",
+    "from": {
+      "name": "Priya Desai",
+      "email": "priya.desai@tattvalabs.example"
+    },
+    "to": [
+      {
+        "name": "Karthik Subramanian",
+        "email": "karthik.subramanian@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "subject": "Tattva Labs - pilot proposal after today's demo",
+    "body": "Dear Karthik,\n\nThank you and Mr. Deshmukh for the time today. As discussed, our pilot proposal:\n\nScope: die-life prediction and cold-billet / lap risk alerting on FL-2, using tonnage signature, pyrometer and stroke data.\nDuration: 12 weeks.\nCommercials: Rs. 18 lakh fixed for the pilot, 50% creditable against a rollout if you proceed.\nSuccess criteria (proposed): predict end of die life within +/- 8% strokes; flag at least 80% of cold-billet strokes.\n\nWe can start in the first week of January if we have a go-ahead by 15 December.\n\nRegards,\nPriya Desai\nCo-founder, Tattva Labs",
+    "attachments": [
+      "Tattva_Pilot_Proposal_Aravali.pdf"
+    ],
+    "labels": [
+      "vendor",
+      "digital"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E038",
+    "thread_id": "T-BOARD",
+    "datetime": "2026-11-25T09:20:00+05:30",
+    "from": {
+      "name": "R. Venkataraman",
+      "email": "venkataraman.venkataraman@rvadvisors.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Nidhi Agarwal",
+        "email": "nidhi.agarwal@aravaliforge.example"
+      }
+    ],
+    "subject": "Board pack - points I will raise on Friday",
+    "body": "Dear Vikram,\n\nI have read the pack. So that you are not surprised on Friday:\n\n1. Vajra is 34% of revenue, Rs. 11.8 Cr is overdue beyond 60 days, and we now have a safety-part escape with them. What is the realistic downside if Prahar 2825 goes elsewhere?\n2. FL-4: I support the logic, but I am uncomfortable approving Rs. 45 Cr of debt at a DSCR of 1.31 without firm order visibility. I would suggest approval conditional on the term loan sanction and on the Hartmann nomination or equivalent.\n3. Safety: this is the second reportable hand injury in 14 months. I would like an independent machine guarding audit, not an internal one.\n4. The FL-2 note says a PM was deferred. Please bring PM compliance data for all critical equipment for the last two quarters.\n\nI will see you at 10:00 on Friday before the meeting.\n\nRegards,\nR. Venkataraman",
+    "attachments": [],
+    "labels": [
+      "board"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E039",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-25T11:10:00+05:30",
+    "from": {
+      "name": "Arvind Saxena",
+      "email": "arvind.saxena@vajramotors.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Pradeep Nambiar",
+        "email": "pradeep.nambiar@vajramotors.example"
+      }
+    ],
+    "subject": "QPR 1187 - field action and commercial settlement",
+    "body": "Dear Vikram,\n\n1. Our Product Safety Committee has decided on a service campaign for all 153 vehicles dispatched with knuckles from lot H2610-417. Vehicles will be checked by MPI at dealerships and knuckles replaced where required. Estimated cost Rs. 14.2 lakh, to be debited to Aravali at actuals.\n2. Debit note for line stoppage, Rs. 38.6 lakh, was raised on 23 Nov. Sorting and yard rework at our end: Rs. 2.9 lakh.\n3. Rohit's request to hold the debit cannot be accepted. However, I am willing to revisit 25% of the line stoppage debit after the re-audit, provided both the audit and the 8D actions are closed on time.\n4. Your 8D has been received. Pradeep's first reading is that it is honest and system-focused. The audit tomorrow will verify it.\n\nRegards,\nArvind Saxena\nSr. General Manager - Purchase, Vajra Motors Ltd.",
+    "attachments": [],
+    "labels": [
+      "customer",
+      "commercial"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E040",
+    "thread_id": "T-HARTMANN-VISIT",
+    "datetime": "2026-11-25T19:45:00+05:30",
+    "from": {
+      "name": "Klaus Brenner",
+      "email": "klaus.brenner@hartmann-antrieb.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Lena Vogt",
+        "email": "lena.vogt@hartmann-antrieb.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      },
+      {
+        "name": "Tanvi Joshi",
+        "email": "tanvi.joshi@aravaliforge.example"
+      }
+    ],
+    "subject": "Thank you - summary of our expectations",
+    "body": "Dear Vikram,\n\nThank you and your team for two well organized days, and for the open discussion today.\n\nTo summarize what we expect:\n1. Quotation for HA-RFQ-2026-088 by Monday 30 November, with your raw material index proposal.\n2. Our target remains EUR 12.90 average. Productivity 3% p.a. in years 2 and 3. Payment 90 days net. I will check internally on 50% tooling payment at PPAP and on a +/- 3% currency band.\n3. 8D summary of the knuckle case to Lena this week.\n4. Product carbon footprint per part number by 11 December.\n5. Steel only from Hartmann approved mills (Kalinga Special Steels is approved; Suryadeep is not).\n6. PPAP samples by end of March 2027, SOP July 2027.\n\nIf everything fits we will issue the nomination letter by 18 December.\n\nBest regards,\nKlaus",
+    "attachments": [],
+    "labels": [
+      "customer",
+      "export"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E041",
+    "thread_id": "T-MPCB",
+    "datetime": "2026-11-26T08:30:00+05:30",
+    "from": {
+      "name": "Vinod Salunkhe",
+      "email": "vinod.salunkhe@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Prakash Kulkarni",
+        "email": "prakash.kulkarni@aravaliforge.example"
+      }
+    ],
+    "subject": "MPCB consent to operate (Chakan) - reply to query needs your signature - expiry 30 Nov",
+    "body": "Sir,\n\nOur Consent to Operate for the Chakan plant expires on 30 November 2026. Renewal application was filed on 9 October. MPCB has raised a query on our hazardous waste annual returns (quench oil sludge and used oil quantities for FY26 do not match the manifest copies).\n\nThe reconciliation and reply are ready. The reply has to be signed by the occupier (yourself) and uploaded on the portal. The physical file has been sent to your Baner office today as you are at the plant for the audit.\n\nIf the reply is not uploaded by 30 Nov, the application can be treated as incomplete and we would technically be operating without a valid consent.\n\nVinod Salunkhe",
+    "attachments": [
+      "MPCB_Query_Reply_draft.pdf"
+    ],
+    "labels": [
+      "compliance",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E042",
+    "thread_id": "T-VAJRA-QPR",
+    "datetime": "2026-11-26T18:45:00+05:30",
+    "from": {
+      "name": "Pradeep Nambiar",
+      "email": "pradeep.nambiar@vajramotors.example"
+    },
+    "to": [
+      {
+        "name": "Dr. Anjali Menon",
+        "email": "anjali.menon@aravaliforge.example"
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "email": "sanjay.deshmukh@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Arvind Saxena",
+        "email": "arvind.saxena@vajramotors.example"
+      },
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      },
+      {
+        "name": "Rohit Bhatia",
+        "email": "rohit.bhatia@aravaliforge.example"
+      }
+    ],
+    "subject": "Process audit at Aravali Chakan, 26.11.2026 - closing summary",
+    "body": "Dear Dr. Anjali, Mr. Sanjay,\n\nThank you for the cooperation during today's audit.\n\nOverall score: 81/100. Status: Conditionally approved.\n\nMajor non-conformities (2):\nNC-1 Die life monitoring: hard stroke-counter interlock implemented only on FL-2. FL-1 and FL-3 continue on manual registers. One finisher die on FL-3 (KT-CS-3105-FIN-03) was observed beyond its stated life limit.\nNC-2 MPI operator qualification: Level 2 certificates of 2 of 9 operators expired; no system to block deployment of uncertified operators.\n\nMinor non-conformities: 5 (details in attached summary), including die storage identification and UV intensity log gaps.\n\nPositives: transparent 8D, quick implementation on FL-2, heat treatment controls.\n\nRequired: corrective action plan within 7 days (by 3 Dec). Re-audit within 45 days.\n\nRegards,\nPradeep Nambiar",
+    "attachments": [
+      "Audit_Summary_AFPL_26Nov.pdf"
+    ],
+    "labels": [
+      "customer",
+      "quality"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E043",
+    "thread_id": "T-BOARD",
+    "datetime": "2026-11-27T16:30:00+05:30",
+    "from": {
+      "name": "Nidhi Agarwal",
+      "email": "nidhi.agarwal@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "subject": "Board meeting 27 Nov - summary of decisions (draft minutes to follow)",
+    "body": "Sir,\n\nSummary of decisions taken today:\n\n1. Q2 and H1 FY27 unaudited results approved; limited review report taken on record.\n2. FL-4 capex of Rs. 62 Cr approved, subject to (a) sanction of the Rs. 45 Cr term loan and (b) Hartmann nomination or equivalent export order visibility. No purchase order on the press vendor till both conditions are met.\n3. Wage settlement: MD authorised to settle up to Rs. 9,000 over three years with productivity linkage, and regularisation of up to 20 contract workmen in year one.\n4. Safety: independent third-party machine guarding audit of Chakan and Rajkot to be completed within 30 days (by 27 Dec). Ex-gratia of Rs. 3 lakh to the injured workman noted and supported.\n5. Vajra QPR 1187: monthly update to the Board till closure of re-audit.\n6. Mr. Venkataraman asked for a quarterly PM compliance report for critical equipment.\n\nDraft minutes by Wednesday 2 Dec.\n\nNidhi",
+    "attachments": [],
+    "labels": [
+      "board"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E044",
+    "thread_id": "T-BANK",
+    "datetime": "2026-11-27T17:50:00+05:30",
+    "from": {
+      "name": "Abhishek Rao",
+      "email": "abhishek.rao@deccancb.example"
+    },
+    "to": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "subject": "Re: Term loan proposal - documents received, two pending",
+    "body": "Dear Ms. Sunita,\n\nThank you for the documents sent yesterday evening. Received: stock and book debts statement, receivables ageing, FL-4 project report, Hartmann correspondence.\n\nPending:\n1. Confirmation mail from Vajra Motors (Mr. Kothari) on the Rs. 7.3 Cr payment by 30 Nov.\n2. Third press vendor quotation (only two enclosed with the project report).\n3. Q2 limited review report (expected tonight as per your message).\n\nI need items 1 and 2 latest by Monday 30 Nov to keep the 2 Dec committee date. On pricing, I have approval for 9.20%. The request for 9.10% and for release of the Chairman's personal guarantee have been referred to head office.\n\nRegards,\nAbhishek Rao",
+    "attachments": [],
+    "labels": [
+      "bank"
+    ],
+    "mailbox": "inbox"
+  },
+  {
+    "email_id": "E045",
+    "thread_id": "T-HARTMANN-PRICE",
+    "datetime": "2026-11-28T10:05:00+05:30",
+    "from": {
+      "name": "Rohit Bhatia",
+      "email": "rohit.bhatia@aravaliforge.example"
+    },
+    "to": [
+      {
+        "name": "Vikram Shekhawat",
+        "email": "vikram.shekhawat@aravaliforge.example"
+      }
+    ],
+    "cc": [
+      {
+        "name": "Sunita Raghavan",
+        "email": "sunita.raghavan@aravaliforge.example"
+      },
+      {
+        "name": "Tanvi Joshi",
+        "email": "tanvi.joshi@aravaliforge.example"
+      }
+    ],
+    "subject": "Hartmann quotation - final draft for your approval (to be sent Mon 30 Nov)",
+    "body": "Sir,\n\nFinal draft as per your message last evening:\n\n- Price: EUR 13.45 average per piece (six part numbers, 310,000 pcs/yr), annual value about EUR 4.17 M, FCA Mundra\n- Raw material index: quarterly, linked to published 20MnCr5 billet index, base November 2026\n- Productivity: 2% p.a. in years 2 and 3 (they asked for 3%)\n- Tooling: EUR 186,000, 50% on PPAP approval, 50% amortised over the first 300,000 pieces\n- Currency: reference Rs. 102/EUR, +/- 3% band, shared 50:50 beyond\n- Payment: 90 days net\n- Steel source: Kalinga Special Steels (Hartmann approved)\n- EBITDA at this price about 14.9%\n\nSunita has seen it and can live with it given the tooling and index terms. I will send it on Monday 8 AM CET once you approve.\n\nRohit",
+    "attachments": [
+      "AFPL_Quotation_HA-RFQ-2026-088_draft.pdf"
+    ],
+    "labels": [
+      "export",
+      "commercial",
+      "approval-needed"
+    ],
+    "mailbox": "inbox"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "key": "vikram",
+    "name": "Vikram Shekhawat",
+    "title": "Managing Director & CEO",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "vikram.shekhawat@aravaliforge.example",
+    "phone": "+91 70000 11000",
+    "relationship": "self",
+    "access": "business"
+  },
+  {
+    "key": "deepa",
+    "name": "Deepa Nair",
+    "title": "Executive Assistant to MD",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "deepa.nair@aravaliforge.example",
+    "phone": "+91 70000 11074",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "prakash",
+    "name": "Prakash Kulkarni",
+    "title": "Chief Operating Officer",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "prakash.kulkarni@aravaliforge.example",
+    "phone": "+91 70000 11111",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "sunita",
+    "name": "Sunita Raghavan",
+    "title": "Chief Financial Officer",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "sunita.raghavan@aravaliforge.example",
+    "phone": "+91 70000 11148",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "sanjay",
+    "name": "Sanjay Deshmukh",
+    "title": "Plant Head - Chakan",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "sanjay.deshmukh@aravaliforge.example",
+    "phone": "+91 70000 11185",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "hitesh",
+    "name": "Hitesh Vaghela",
+    "title": "Plant Head - Rajkot",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "hitesh.vaghela@aravaliforge.example",
+    "phone": "+91 70000 11222",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "anjali",
+    "name": "Dr. Anjali Menon",
+    "title": "Head - Quality",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "anjali.menon@aravaliforge.example",
+    "phone": "+91 70000 11259",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "rohit",
+    "name": "Rohit Bhatia",
+    "title": "Head - Sales & Marketing",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "rohit.bhatia@aravaliforge.example",
+    "phone": "+91 70000 11296",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "imran",
+    "name": "Imran Qureshi",
+    "title": "Head - Supply Chain",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "imran.qureshi@aravaliforge.example",
+    "phone": "+91 70000 11333",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "meenakshi",
+    "name": "Meenakshi Iyer",
+    "title": "Chief Human Resources Officer",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "meenakshi.iyer@aravaliforge.example",
+    "phone": "+91 70000 11370",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "ganesh",
+    "name": "Ganesh Pawar",
+    "title": "Head - Maintenance, Chakan",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "ganesh.pawar@aravaliforge.example",
+    "phone": "+91 70000 11407",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "karthik",
+    "name": "Karthik Subramanian",
+    "title": "Head - IT & Digital",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "karthik.subramanian@aravaliforge.example",
+    "phone": "+91 70000 11444",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "nidhi",
+    "name": "Nidhi Agarwal",
+    "title": "Company Secretary & Head - Legal",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "nidhi.agarwal@aravaliforge.example",
+    "phone": "+91 70000 11481",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "tanvi",
+    "name": "Tanvi Joshi",
+    "title": "Manager - Exports",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "tanvi.joshi@aravaliforge.example",
+    "phone": "+91 70000 11518",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "vinod",
+    "name": "Vinod Salunkhe",
+    "title": "Safety Officer (EHS), Chakan",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "vinod.salunkhe@aravaliforge.example",
+    "phone": "+91 70000 11555",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "kiran",
+    "name": "Kiran Bhosale",
+    "title": "Manager - PPC, Chakan",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "kiran.bhosale@aravaliforge.example",
+    "phone": "+91 70000 11592",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "amol",
+    "name": "Amol Jadhav",
+    "title": "Shift In-charge (B shift), Forge Shop",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "amol.jadhav@aravaliforge.example",
+    "phone": "+91 70000 11629",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "nitin",
+    "name": "Nitin Kale",
+    "title": "Shift In-charge (C shift), Forge Shop",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "nitin.kale@aravaliforge.example",
+    "phone": "+91 70000 11666",
+    "relationship": "internal",
+    "access": "business"
+  },
+  {
+    "key": "venkat",
+    "name": "R. Venkataraman",
+    "title": "Independent Director",
+    "organisation": "Aravali Forge & Precision Ltd.",
+    "email": "venkataraman.venkataraman@rvadvisors.example",
+    "phone": "+91 70000 11703",
+    "relationship": "board",
+    "access": "business"
+  },
+  {
+    "key": "arvind",
+    "name": "Arvind Saxena",
+    "title": "Sr. General Manager - Purchase",
+    "organisation": "Vajra Motors Ltd.",
+    "email": "arvind.saxena@vajramotors.example",
+    "phone": "+91 70000 11740",
+    "relationship": "customer",
+    "access": "business"
+  },
+  {
+    "key": "pradeep",
+    "name": "Pradeep Nambiar",
+    "title": "Head - Supplier Quality Assurance, Pithampur",
+    "organisation": "Vajra Motors Ltd.",
+    "email": "pradeep.nambiar@vajramotors.example",
+    "phone": "+91 70000 11777",
+    "relationship": "customer",
+    "access": "business"
+  },
+  {
+    "key": "gurpreet",
+    "name": "Gurpreet Sandhu",
+    "title": "Materials Planning",
+    "organisation": "Kestrel Tractors Ltd.",
+    "email": "gurpreet.sandhu@kestreltractors.example",
+    "phone": "+91 70000 11814",
+    "relationship": "customer",
+    "access": "business"
+  },
+  {
+    "key": "klaus",
+    "name": "Klaus Brenner",
+    "title": "Head of Global Sourcing",
+    "organisation": "Hartmann Antriebstechnik GmbH",
+    "email": "klaus.brenner@hartmann-antrieb.example",
+    "phone": "+49 30 5550 0123",
+    "relationship": "customer",
+    "access": "business"
+  },
+  {
+    "key": "lena",
+    "name": "Lena Vogt",
+    "title": "Supplier Quality Engineer",
+    "organisation": "Hartmann Antriebstechnik GmbH",
+    "email": "lena.vogt@hartmann-antrieb.example",
+    "phone": "+49 30 5550 0124",
+    "relationship": "customer",
+    "access": "business"
+  },
+  {
+    "key": "naresh",
+    "name": "Naresh Bansal",
+    "title": "Director - Sales",
+    "organisation": "Suryadeep Alloys Ltd.",
+    "email": "naresh.bansal@suryadeepalloys.example",
+    "phone": "+91 70000 11925",
+    "relationship": "supplier",
+    "access": "business"
+  },
+  {
+    "key": "abhishek",
+    "name": "Abhishek Rao",
+    "title": "AVP - Corporate Banking",
+    "organisation": "Deccan Commercial Bank",
+    "email": "abhishek.rao@deccancb.example",
+    "phone": "+91 70000 11962",
+    "relationship": "bank",
+    "access": "business"
+  },
+  {
+    "key": "yusuf",
+    "name": "Yusuf Khan",
+    "title": "Service Manager",
+    "organisation": "Hanseo Presstech India",
+    "email": "yusuf.khan@hanseopresstech.example",
+    "phone": "+91 70000 11999",
+    "relationship": "vendor",
+    "access": "business"
+  },
+  {
+    "key": "priya",
+    "name": "Priya Desai",
+    "title": "Co-founder",
+    "organisation": "Tattva Labs",
+    "email": "priya.desai@tattvalabs.example",
+    "phone": "+91 70000 12036",
+    "relationship": "vendor",
+    "access": "business"
+  }
+]

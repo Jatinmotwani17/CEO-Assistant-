@@ -1,0 +1,2045 @@
+[
+  {
+    "chat_id": "dm_arvind",
+    "chat_name": "Arvind Saxena (Vajra Motors)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Arvind Saxena"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_arvind-001",
+        "datetime": "2026-11-14T21:05:04+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Arvind, just heard about the knuckle issue at Pithampur. My apologies. My team is on it tonight. Whatever you need from us, tell me."
+      },
+      {
+        "message_id": "WA-dm_arvind-002",
+        "datetime": "2026-11-14T21:40:34+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Vikram, not good. It's a safety part. Let's talk Monday with facts."
+      },
+      {
+        "message_id": "WA-dm_arvind-003",
+        "datetime": "2026-11-18T20:10:53+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Confirming tomorrow 11:30 at the Pithampur plant. I'll bring interim findings and sorting status."
+      },
+      {
+        "message_id": "WA-dm_arvind-004",
+        "datetime": "2026-11-18T20:25:35+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Ok. Gate 2. Carry safety shoes 🙂"
+      },
+      {
+        "message_id": "WA-dm_arvind-005",
+        "datetime": "2026-11-19T13:50:10+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Thank you for the time and the candour today."
+      },
+      {
+        "message_id": "WA-dm_arvind-006",
+        "datetime": "2026-11-19T20:30:59+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Appreciated that you came yourself. Pradeep's team will be thorough on the 26th, don't take it personally."
+      },
+      {
+        "message_id": "WA-dm_arvind-007",
+        "datetime": "2026-11-20T10:15:29+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Can we speak today at 5 pm? Safety committee met this morning on the field vehicles. Want to brief you before it goes on mail."
+      },
+      {
+        "message_id": "WA-dm_arvind-008",
+        "datetime": "2026-11-20T10:40:45+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "At 5 I'll be at my daughter's school function. Can we do 2:30 or after 7:30?"
+      },
+      {
+        "message_id": "WA-dm_arvind-009",
+        "datetime": "2026-11-20T10:44:55+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "7:45 then. Family first."
+      },
+      {
+        "message_id": "WA-dm_arvind-010",
+        "datetime": "2026-11-20T20:20:25+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Thanks for the call. Understood on the campaign direction. We'll support it fully."
+      },
+      {
+        "message_id": "WA-dm_arvind-011",
+        "datetime": "2026-11-25T11:30:19+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Seen your mail on the campaign and the debit. No argument from our side. Thank you for keeping the 25% door open."
+      },
+      {
+        "message_id": "WA-dm_arvind-012",
+        "datetime": "2026-11-26T19:00:47+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "81. Pradeep says honest plant, weak systems. Fix the two majors before 10 Dec and I can still take your name into the sourcing committee. No promises."
+      },
+      {
+        "message_id": "WA-dm_arvind-013",
+        "datetime": "2026-11-26T19:06:17+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "That's all I'm asking for. Closure evidence will reach Pradeep by 7 Dec."
+      },
+      {
+        "message_id": "WA-dm_arvind-014",
+        "datetime": "2026-11-26T19:20:26+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Separate request. Our bank needs Kothari's confirmation on the 7.3 Cr. Sunita has asked him for consent to share his mail. A nudge from you would help."
+      },
+      {
+        "message_id": "WA-dm_arvind-015",
+        "datetime": "2026-11-26T21:02:10+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Will speak to him tomorrow."
+      },
+      {
+        "message_id": "WA-dm_arvind-016",
+        "datetime": "2026-11-27T15:30:12+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Received 3.10 Cr today, thank you. Request your push on the balance 4.20 before the 30th."
+      },
+      {
+        "message_id": "WA-dm_arvind-017",
+        "datetime": "2026-11-27T16:10:12+05:30",
+        "sender": "Arvind Saxena",
+        "sender_phone": "+91 70000 11740",
+        "from_me": false,
+        "type": "text",
+        "text": "Noted."
+      }
+    ]
+  },
+  {
+    "chat_id": "dm_deepa",
+    "chat_name": "Deepa Nair (EA)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Deepa Nair"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_deepa-001",
+        "datetime": "2026-11-16T10:40:28+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Deepa, book me Pune-Indore Thursday morning, back the same evening. Meeting at Vajra Pithampur 11:30. Car at Indore."
+      },
+      {
+        "message_id": "WA-dm_deepa-002",
+        "datetime": "2026-11-16T13:25:07+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Done sir. 6E 6291 Pune 07:10, Indore 08:25. Return 6E 6294 Indore 18:40, Pune 19:55. Innova booked at Indore, driver Mahesh. Pithampur is about 1 hr from the airport."
+      },
+      {
+        "message_id": "WA-dm_deepa-003",
+        "datetime": "2026-11-16T13:27:39+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Thursday conflicts: 10:00 ERP steering committee (Karthik) and 15:00 WIFA managing committee call. Shall I move both?"
+      },
+      {
+        "message_id": "WA-dm_deepa-004",
+        "datetime": "2026-11-16T13:35:25+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Move ERP to next week. WIFA send regrets."
+      },
+      {
+        "message_id": "WA-dm_deepa-005",
+        "datetime": "2026-11-17T09:10:56+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Mr. Venkataraman's office called. He wants 20 min with you on the board pack before the meeting. Offered Thu 26th 5 pm or Fri 27th 10 am."
+      },
+      {
+        "message_id": "WA-dm_deepa-006",
+        "datetime": "2026-11-17T09:30:56+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "26th is the Vajra audit. Give him Friday 10 am at Baner."
+      },
+      {
+        "message_id": "WA-dm_deepa-007",
+        "datetime": "2026-11-18T17:05:17+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Reminder for Friday: Kiara's annual day 5:30 pm, gates close 5:15. Union meeting is at 3 at Chakan. Chakan to school is about 1 hr 10 min at that time, so you need to leave by 4:00 latest."
+      },
+      {
+        "message_id": "WA-dm_deepa-008",
+        "datetime": "2026-11-18T17:20:52+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Ok. Tell Meenakshi I will step out at 3:55 sharp."
+      },
+      {
+        "message_id": "WA-dm_deepa-009",
+        "datetime": "2026-11-19T18:50:53+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Sir, IndiGo has rescheduled your return. Now departing Indore 19:55, landing Pune 21:15. Suresh is informed."
+      },
+      {
+        "message_id": "WA-dm_deepa-010",
+        "datetime": "2026-11-19T18:52:08+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Ok. From the airport I'm going to the hospital in Chakan first, not home. Please tell Ananya."
+      },
+      {
+        "message_id": "WA-dm_deepa-011",
+        "datetime": "2026-11-20T10:46:47+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Arvind Saxena call today 7:45 pm. Block it."
+      },
+      {
+        "message_id": "WA-dm_deepa-012",
+        "datetime": "2026-11-20T10:47:49+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Blocked 7:45-8:15 pm."
+      },
+      {
+        "message_id": "WA-dm_deepa-013",
+        "datetime": "2026-11-21T14:10:53+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "WIFA wants a reply on the panel invite for 11 Dec (\"AI on the shop floor: hype vs reality\"). Last date 27 Nov."
+      },
+      {
+        "message_id": "WA-dm_deepa-014",
+        "datetime": "2026-11-21T14:30:17+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Remind me Monday."
+      },
+      {
+        "message_id": "WA-dm_deepa-015",
+        "datetime": "2026-11-22T11:00:07+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "For tonight: table for 2 at Saffron Terrace, Koregaon Park, 8:30 pm. Flowers will reach home by 6 pm. Happy anniversary sir 🙂"
+      },
+      {
+        "message_id": "WA-dm_deepa-016",
+        "datetime": "2026-11-22T11:05:00+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "You're a lifesaver."
+      },
+      {
+        "message_id": "WA-dm_deepa-017",
+        "datetime": "2026-11-23T10:50:35+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Hartmann: the Tuesday welcome dinner won't work, they land in Pune only at 9:40 pm. I have moved it to Wednesday 7:30 pm after your meeting, at Blue Lotus in their hotel. Ms. Vogt is vegetarian. Their flight out is Thursday 5:50 am."
+      },
+      {
+        "message_id": "WA-dm_deepa-018",
+        "datetime": "2026-11-23T10:52:31+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "And the WIFA panel reminder, as you asked."
+      },
+      {
+        "message_id": "WA-dm_deepa-019",
+        "datetime": "2026-11-23T11:30:43+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Dinner fine. WIFA, I'll decide after the board meeting."
+      },
+      {
+        "message_id": "WA-dm_deepa-020",
+        "datetime": "2026-11-24T09:15:15+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Today: board pack review with Sunita and Nidhi 3-6 pm at Baner. It overlaps with the Tattva Labs demo at 4. Karthik and Sanjay are attending the demo."
+      },
+      {
+        "message_id": "WA-dm_deepa-021",
+        "datetime": "2026-11-25T08:05:00+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Chairman sir has asked me to arrange a Satyanarayan puja at the Chakan plant on Saturday 28th, 9:30 am. Pandit ji is booked. He wants all HODs present."
+      },
+      {
+        "message_id": "WA-dm_deepa-022",
+        "datetime": "2026-11-25T08:20:43+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Fine. Inform Prakash. Keep it to one hour."
+      },
+      {
+        "message_id": "WA-dm_deepa-023",
+        "datetime": "2026-11-26T12:10:26+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "The MPCB reply file from Vinod is on your table at Baner for signature. Consent expires on the 30th."
+      },
+      {
+        "message_id": "WA-dm_deepa-024",
+        "datetime": "2026-11-26T12:40:10+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I'm at the plant all day. Will sign tomorrow."
+      },
+      {
+        "message_id": "WA-dm_deepa-025",
+        "datetime": "2026-11-27T17:40:36+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Sir, WIFA last date is today."
+      },
+      {
+        "message_id": "WA-dm_deepa-026",
+        "datetime": "2026-11-27T17:55:12+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Accept. Tell them I'll talk about what went wrong at our plant this month, not a vendor pitch."
+      },
+      {
+        "message_id": "WA-dm_deepa-027",
+        "datetime": "2026-11-27T18:02:52+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Confirmed to WIFA. Added 11 Dec, 3-4 pm to your calendar."
+      },
+      {
+        "message_id": "WA-dm_deepa-028",
+        "datetime": "2026-11-28T08:30:58+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Sir, the MPCB file is still unsigned on your table at Baner, and you are at Chakan today for the puja. Shall I send it with Suresh?"
+      },
+      {
+        "message_id": "WA-dm_deepa-029",
+        "datetime": "2026-11-28T08:41:50+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Yes, send it. It has to be uploaded first thing Monday."
+      },
+      {
+        "message_id": "WA-dm_deepa-030",
+        "datetime": "2026-11-28T08:43:32+05:30",
+        "sender": "Deepa Nair",
+        "sender_phone": "+91 70000 11074",
+        "from_me": false,
+        "type": "text",
+        "text": "Also tomorrow, Sunday 11 am: call with Ritu didi about your parents' 50th anniversary."
+      }
+    ]
+  },
+  {
+    "chat_id": "family",
+    "chat_name": "Shekhawat Parivaar",
+    "chat_type": "group",
+    "participants": [
+      "Vikram Shekhawat",
+      "Ananya Shekhawat",
+      "Mahendra Shekhawat",
+      "Ritu Shekhawat Rathore"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-family-001",
+        "datetime": "2026-11-15T09:00:24+05:30",
+        "sender": "Ritu Shekhawat Rathore",
+        "sender_phone": "+91 70000 12184",
+        "from_me": false,
+        "type": "text",
+        "text": "Bhaiya, Diwali photos please! Mummy looks so good in the green saree."
+      },
+      {
+        "message_id": "WA-family-002",
+        "datetime": "2026-11-15T09:20:54+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "Sending tonight, they are all on Vikram's phone as usual."
+      },
+      {
+        "message_id": "WA-family-003",
+        "datetime": "2026-11-18T08:15:55+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "Vikram, Kiara's annual day is Friday 5:30. She is playing Rani Lakshmibai 😄 She has asked three times if Papa is coming."
+      },
+      {
+        "message_id": "WA-family-004",
+        "datetime": "2026-11-18T08:40:32+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I'll be there. Promise."
+      },
+      {
+        "message_id": "WA-family-005",
+        "datetime": "2026-11-19T19:05:24+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "Deepa told me you are going to the hospital first. Everything ok?"
+      },
+      {
+        "message_id": "WA-family-006",
+        "datetime": "2026-11-19T19:12:14+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "A worker got hurt at the plant. I need to see him and his family. Home by 11:30."
+      },
+      {
+        "message_id": "WA-family-007",
+        "datetime": "2026-11-19T19:14:01+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Zaroor jao. Uske parivaar ko bolo company saath hai."
+      },
+      {
+        "message_id": "WA-family-008",
+        "datetime": "2026-11-20T16:58:04+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "Where are you?? Gates close at 5:15."
+      },
+      {
+        "message_id": "WA-family-009",
+        "datetime": "2026-11-20T17:02:02+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "10 min away. Stuck at Wakad."
+      },
+      {
+        "message_id": "WA-family-010",
+        "datetime": "2026-11-20T17:13:15+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "In. Row 4."
+      },
+      {
+        "message_id": "WA-family-011",
+        "datetime": "2026-11-20T19:10:41+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Kiara beti ne bahut accha kiya. Video bhejo."
+      },
+      {
+        "message_id": "WA-family-012",
+        "datetime": "2026-11-20T19:25:04+05:30",
+        "sender": "Ritu Shekhawat Rathore",
+        "sender_phone": "+91 70000 12184",
+        "from_me": false,
+        "type": "text",
+        "text": "Jhansi ki Rani from Pune! Send video bhabhi."
+      },
+      {
+        "message_id": "WA-family-013",
+        "datetime": "2026-11-22T17:30:23+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "8:30 tonight. Do not bring your phone to the table."
+      },
+      {
+        "message_id": "WA-family-014",
+        "datetime": "2026-11-22T17:32:17+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "🙏"
+      },
+      {
+        "message_id": "WA-family-015",
+        "datetime": "2026-11-25T07:45:36+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Shanivaar ko plant mein Satyanarayan ki puja rakhi hai, 9:30 baje. Ananya aur Kiara bhi aayein."
+      },
+      {
+        "message_id": "WA-family-016",
+        "datetime": "2026-11-25T08:30:45+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "text",
+        "text": "Ji Papa, we will come."
+      },
+      {
+        "message_id": "WA-family-017",
+        "datetime": "2026-11-26T20:15:17+05:30",
+        "sender": "Ritu Shekhawat Rathore",
+        "sender_phone": "+91 70000 12184",
+        "from_me": false,
+        "type": "text",
+        "text": "Bhaiya, Mummy-Papa's 50th anniversary is 14 Feb. We should plan something in Jaipur. Call this weekend?"
+      },
+      {
+        "message_id": "WA-family-018",
+        "datetime": "2026-11-26T21:40:31+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Sunday 11 am."
+      },
+      {
+        "message_id": "WA-family-019",
+        "datetime": "2026-11-28T13:05:44+05:30",
+        "sender": "Ananya Shekhawat",
+        "sender_phone": "+91 70000 12147",
+        "from_me": false,
+        "type": "media",
+        "text": "<attached: IMG-20261128-WA0021.jpg> Puja photos. Papa looked very happy today."
+      }
+    ]
+  },
+  {
+    "chat_id": "leadership",
+    "chat_name": "AFPL Leadership Team",
+    "chat_type": "group",
+    "participants": [
+      "Vikram Shekhawat",
+      "Prakash Kulkarni",
+      "Sunita Raghavan",
+      "Sanjay Deshmukh",
+      "Hitesh Vaghela",
+      "Dr. Anjali Menon",
+      "Rohit Bhatia",
+      "Imran Qureshi",
+      "Meenakshi Iyer",
+      "Nidhi Agarwal",
+      "Karthik Subramanian"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-leadership-001",
+        "datetime": "2026-11-14T19:25:09+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Heads up team. Vajra Pithampur line stopped at 6:40 pm. Crack indication found on 3 knuckles VM-SK-4471. Pradeep Nambiar just called me."
+      },
+      {
+        "message_id": "WA-leadership-002",
+        "datetime": "2026-11-14T19:31:13+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "Getting heat code details. Asking QA to pull retained samples of all lots dispatched this month."
+      },
+      {
+        "message_id": "WA-leadership-003",
+        "datetime": "2026-11-14T19:40:41+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Rohit call me now."
+      },
+      {
+        "message_id": "WA-leadership-004",
+        "datetime": "2026-11-14T22:20:16+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Line restarted 10:10 pm with an older lot. Stoppage 3.5 hrs. Formal QPR will come Monday."
+      },
+      {
+        "message_id": "WA-leadership-005",
+        "datetime": "2026-11-15T10:05:45+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "All 3 pcs are from heat code H2610-417. Lot size 1,840. Dispatched 3-6 Nov. Holding all knuckle FG + WIP at Chakan till re-MPI."
+      },
+      {
+        "message_id": "WA-leadership-006",
+        "datetime": "2026-11-15T10:12:57+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Ok. Sorting team should be ready to move the moment they ask. Don't wait for the QPR."
+      },
+      {
+        "message_id": "WA-leadership-007",
+        "datetime": "2026-11-16T08:20:49+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Reminder: ops review 9:30 boardroom. Hitesh on Teams."
+      },
+      {
+        "message_id": "WA-leadership-008",
+        "datetime": "2026-11-16T17:10:37+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Vajra call done. Summary: 430 pcs already consumed = 215 vehicles, 153 already at dealers. Debit 38.6L for line stoppage. Audit at Chakan on 26th. I'm going to Pithampur Thursday. This is priority no. 1 for everyone till the audit."
+      },
+      {
+        "message_id": "WA-leadership-009",
+        "datetime": "2026-11-16T17:14:44+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "153 in the field 😟 Nidhi pls check the recall cover wording tonight."
+      },
+      {
+        "message_id": "WA-leadership-010",
+        "datetime": "2026-11-16T21:02:08+05:30",
+        "sender": "Nidhi Agarwal",
+        "sender_phone": "+91 70000 11481",
+        "from_me": false,
+        "type": "text",
+        "text": "Checked. Policy has a product recall extension, sub-limit 2 Cr, deductible 5L. Need to confirm with the broker whether an OEM-initiated service campaign is covered. Will call them tomorrow."
+      },
+      {
+        "message_id": "WA-leadership-011",
+        "datetime": "2026-11-17T06:02:07+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 down since 2:40 am. Clutch-brake failure. Ganesh's team has opened it. Looks bad. Details by 8."
+      },
+      {
+        "message_id": "WA-leadership-012",
+        "datetime": "2026-11-17T06:20:10+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "The same clutch Ganesh flagged yesterday?"
+      },
+      {
+        "message_id": "WA-leadership-013",
+        "datetime": "2026-11-17T06:21:36+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Yes."
+      },
+      {
+        "message_id": "WA-leadership-014",
+        "datetime": "2026-11-17T08:15:51+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Update: clutch linings + seals gone, pinion shaft bearing damaged. Bearing available with Hanseo's Pune agent. Lining kit has to come from Busan. Realistic restart 21st-22nd."
+      },
+      {
+        "message_id": "WA-leadership-015",
+        "datetime": "2026-11-17T08:22:22+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "That hits Kestrel stub axle (4,200 due 23rd) and the Vajra knuckle replacement both 🙈"
+      },
+      {
+        "message_id": "WA-leadership-016",
+        "datetime": "2026-11-17T08:30:08+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Prakash - recovery plan by 4 pm. Outsource, FL-3 overtime, whatever it takes. Rohit - call Kestrel today itself, tell them before they find out."
+      },
+      {
+        "message_id": "WA-leadership-017",
+        "datetime": "2026-11-17T16:52:29+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Plan mailed. Sahyadri Forge Bhosari can do 1,800 stub axle forgings on their 2500T. Knuckle moves to FL-3 after die trial. Extra cost ~19L. Need your ok."
+      },
+      {
+        "message_id": "WA-leadership-018",
+        "datetime": "2026-11-17T17:05:02+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Approved. Go."
+      },
+      {
+        "message_id": "WA-leadership-019",
+        "datetime": "2026-11-18T12:10:09+05:30",
+        "sender": "Imran Qureshi",
+        "sender_phone": "+91 70000 11333",
+        "from_me": false,
+        "type": "text",
+        "text": "Suryadeep call done. They are at +2,400 from 1 Dec (45 days) or +2,100 (30 days). We countered +1,500 from 1 Jan. Naresh will revert Monday. Also their bar mill is shut 5-12 Dec, we must lift 60% of Dec qty by the 4th."
+      },
+      {
+        "message_id": "WA-leadership-020",
+        "datetime": "2026-11-18T12:15:03+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Front-loading ~1,560 t means about 12.5 Cr of payables bunching in mid Jan. Noted for cash flow."
+      },
+      {
+        "message_id": "WA-leadership-021",
+        "datetime": "2026-11-18T19:40:19+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "Sorting status Pithampur: 1,212 checked, 11 found with indication. Balance tomorrow and day after."
+      },
+      {
+        "message_id": "WA-leadership-022",
+        "datetime": "2026-11-19T14:41:41+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "Accident on trimming press TP-6, B shift. Contract operator Ramesh Yadav, left index finger crush injury. Taken to hospital in company ambulance. Vinod is with him."
+      },
+      {
+        "message_id": "WA-leadership-023",
+        "datetime": "2026-11-19T14:43:13+05:30",
+        "sender": "Meenakshi Iyer",
+        "sender_phone": "+91 70000 11370",
+        "from_me": false,
+        "type": "text",
+        "text": "Leaving for the hospital now."
+      },
+      {
+        "message_id": "WA-leadership-024",
+        "datetime": "2026-11-19T14:50:39+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "MD is inside Vajra plant, phone will be off. I've messaged him separately. TP-6 sealed."
+      },
+      {
+        "message_id": "WA-leadership-025",
+        "datetime": "2026-11-19T16:35:23+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Just saw this. How is he? I land late evening, will go straight to the hospital. Nobody touches that press till Vinod finishes."
+      },
+      {
+        "message_id": "WA-leadership-026",
+        "datetime": "2026-11-19T16:40:51+05:30",
+        "sender": "Meenakshi Iyer",
+        "sender_phone": "+91 70000 11370",
+        "from_me": false,
+        "type": "text",
+        "text": "Stable. Doctors say partial amputation of the fingertip could not be avoided. Family informed, his brother is here."
+      },
+      {
+        "message_id": "WA-leadership-027",
+        "datetime": "2026-11-20T09:30:29+05:30",
+        "sender": "Nidhi Agarwal",
+        "sender_phone": "+91 70000 11481",
+        "from_me": false,
+        "type": "text",
+        "text": "Board meeting notice issued for 27 Nov 11 am. Pack inputs to me by Sat 21st EOD please: Sunita (Q2 + capex), Rohit (Hartmann, Vajra commercial), Anjali (quality note), Meenakshi (wage settlement + safety), Prakash (FL-2 note)."
+      },
+      {
+        "message_id": "WA-leadership-028",
+        "datetime": "2026-11-20T19:05:17+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "Sorting closed at Pithampur. 17 of 1,410. Yard vehicles: 1 knuckle of 124 suspect, replaced."
+      },
+      {
+        "message_id": "WA-leadership-029",
+        "datetime": "2026-11-21T12:45:50+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "DCB meeting done. Credit committee 2 Dec. All papers by Thu 26th. They have heard about the Vajra issue from the market btw."
+      },
+      {
+        "message_id": "WA-leadership-030",
+        "datetime": "2026-11-22T14:15:03+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 running. First stroke 14:10. 🙏"
+      },
+      {
+        "message_id": "WA-leadership-031",
+        "datetime": "2026-11-22T14:18:10+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Good. Thank the maintenance team from my side. Ganesh gets to say I told you so exactly once."
+      },
+      {
+        "message_id": "WA-leadership-032",
+        "datetime": "2026-11-23T21:10:11+05:30",
+        "sender": "Nidhi Agarwal",
+        "sender_phone": "+91 70000 11481",
+        "from_me": false,
+        "type": "text",
+        "text": "Board pack: still waiting for the Vajra note (Anjali) and capex annexure (Sunita). Will circulate tomorrow evening, 1 day late. Have informed the directors."
+      },
+      {
+        "message_id": "WA-leadership-033",
+        "datetime": "2026-11-24T10:55:58+05:30",
+        "sender": "Imran Qureshi",
+        "sender_phone": "+91 70000 11333",
+        "from_me": false,
+        "type": "text",
+        "text": "Suryadeep final: +2,400 from 1 Dec with 45 days or +2,100 with 30 days. Valid till 30 Nov. No movement on Jan start. Recommendation mailed."
+      },
+      {
+        "message_id": "WA-leadership-034",
+        "datetime": "2026-11-24T13:10:32+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "8D submitted to Vajra."
+      },
+      {
+        "message_id": "WA-leadership-035",
+        "datetime": "2026-11-24T20:15:38+05:30",
+        "sender": "Hitesh Vaghela",
+        "sender_phone": "+91 70000 11222",
+        "from_me": false,
+        "type": "text",
+        "text": "Hartmann Rajkot visit went well. Lena spent 2 hrs in HT, appreciated traceability. Only remark was furnace 2 burner. They have left for Pune, landing 9:40 pm."
+      },
+      {
+        "message_id": "WA-leadership-036",
+        "datetime": "2026-11-25T11:20:33+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Vajra safety committee decision: service campaign for all 153 vehicles at dealers. Est cost 14.2L, will be debited. Mail from Arvind sir."
+      },
+      {
+        "message_id": "WA-leadership-037",
+        "datetime": "2026-11-25T11:26:09+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Expected. Accept it without argument. Nidhi - lodge the insurance intimation today."
+      },
+      {
+        "message_id": "WA-leadership-038",
+        "datetime": "2026-11-25T11:40:37+05:30",
+        "sender": "Nidhi Agarwal",
+        "sender_phone": "+91 70000 11481",
+        "from_me": false,
+        "type": "text",
+        "text": "Will do. Broker says campaign cost is claimable under the recall extension but with the 5L deductible, and line stoppage debit is NOT covered."
+      },
+      {
+        "message_id": "WA-leadership-039",
+        "datetime": "2026-11-25T17:30:19+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Hartmann commercial done. Target 12.90, Turkish quote at 13.05. Quote due Monday. Nomination by 18 Dec. And they want Kalinga steel. Suryadeep is not on their approved list!"
+      },
+      {
+        "message_id": "WA-leadership-040",
+        "datetime": "2026-11-25T17:34:29+05:30",
+        "sender": "Imran Qureshi",
+        "sender_phone": "+91 70000 11333",
+        "from_me": false,
+        "type": "text",
+        "text": "That changes my Suryadeep negotiation nicely 🙂"
+      },
+      {
+        "message_id": "WA-leadership-041",
+        "datetime": "2026-11-26T18:20:49+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "Vajra audit closing meeting over. Score 81/100. 2 major NCs: (1) die life interlock not yet on FL-1/FL-3, and they caught one FL-3 finisher die over limit (2) MPI operator qualification. Conditional approval, re-audit in 45 days. CAP due in 7 days."
+      },
+      {
+        "message_id": "WA-leadership-042",
+        "datetime": "2026-11-26T18:24:58+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "81 is not what I wanted but it's honest. Closure plan for both majors on my table Monday. Sanjay - that FL-3 die comes off tonight."
+      },
+      {
+        "message_id": "WA-leadership-043",
+        "datetime": "2026-11-26T18:31:23+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "Already removed sir. Replacement die loaded in C shift."
+      },
+      {
+        "message_id": "WA-leadership-044",
+        "datetime": "2026-11-27T14:40:42+05:30",
+        "sender": "Nidhi Agarwal",
+        "sender_phone": "+91 70000 11481",
+        "from_me": false,
+        "type": "text",
+        "text": "Board outcomes: Q2 results approved. FL-4 capex approved subject to term loan sanction + export order visibility. Wage settlement mandate up to 9,000. Third-party machine guarding audit within 30 days. Summary on mail."
+      },
+      {
+        "message_id": "WA-leadership-045",
+        "datetime": "2026-11-27T15:20:31+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "3.10 Cr received from Vajra today. Balance 4.20 Cr of the promised 7.3 is still pending for the 30th."
+      },
+      {
+        "message_id": "WA-leadership-046",
+        "datetime": "2026-11-28T11:45:49+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Good fortnight's work in a bad fortnight. Monday priorities: Hartmann quote out, Suryadeep decision, MPCB reply uploaded, Vajra NC closure plan. Enjoy Sunday."
+      }
+    ]
+  },
+  {
+    "chat_id": "dm_mahendra",
+    "chat_name": "Papa (Mahendra Shekhawat, Chairman)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Mahendra Shekhawat"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_mahendra-001",
+        "datetime": "2026-11-16T20:30:43+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Vajra ka kya hua? Rohit bata raha tha line band hui."
+      },
+      {
+        "message_id": "WA-dm_mahendra-002",
+        "datetime": "2026-11-16T20:38:45+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "One lot of knuckles had forging laps, Papa. 3 found at their end, line stopped 3.5 hours. 153 vehicles already with dealers. They will audit us on the 26th. I'm going to Pithampur on Thursday."
+      },
+      {
+        "message_id": "WA-dm_mahendra-003",
+        "datetime": "2026-11-16T20:45:17+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Arvind se khud jaake milo, sahi kar rahe ho. Phone pe yeh baatein nahi hoti. 1998 mein Vajra ka pehla order humne aise hi bachaya tha."
+      },
+      {
+        "message_id": "WA-dm_mahendra-004",
+        "datetime": "2026-11-17T07:00:21+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 band hai? Ganesh ne October mein bola tha na? Maintenance wale ko kabhi overrule mat karo."
+      },
+      {
+        "message_id": "WA-dm_mahendra-005",
+        "datetime": "2026-11-17T07:10:21+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Yes. Lesson learnt, and an expensive one."
+      },
+      {
+        "message_id": "WA-dm_mahendra-006",
+        "datetime": "2026-11-21T13:30:00+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Papa, the bank wants your personal guarantee to continue on the new term loan. I have asked them to release it."
+      },
+      {
+        "message_id": "WA-dm_mahendra-007",
+        "datetime": "2026-11-21T13:50:19+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Meri chinta mat karo. Zarurat ho toh de dunga. Lekin rate pe mat jhukna."
+      },
+      {
+        "message_id": "WA-dm_mahendra-008",
+        "datetime": "2026-11-24T21:15:00+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Board pack mila. Safety wala note padha. Yeh accident mujhe accha nahi laga. Us ladke ka poora dhyan rakhna. Shanivaar ko plant mein puja rakhte hain."
+      },
+      {
+        "message_id": "WA-dm_mahendra-009",
+        "datetime": "2026-11-24T21:20:58+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Ji Papa. I met him at the hospital. We are giving ex-gratia and will take him on our rolls once he recovers."
+      },
+      {
+        "message_id": "WA-dm_mahendra-010",
+        "datetime": "2026-11-27T16:00:46+05:30",
+        "sender": "Mahendra Shekhawat",
+        "sender_phone": "+91 70000 11037",
+        "from_me": false,
+        "type": "text",
+        "text": "Venkataraman ne capex pe condition lagayi, theek kiya. German order aane do, phir press mangana."
+      }
+    ]
+  },
+  {
+    "chat_id": "chakan_plant",
+    "chat_name": "Chakan Plant - Daily",
+    "chat_type": "group",
+    "participants": [
+      "Vikram Shekhawat",
+      "Prakash Kulkarni",
+      "Sanjay Deshmukh",
+      "Ganesh Pawar",
+      "Dr. Anjali Menon",
+      "Vinod Salunkhe",
+      "Kiran Bhosale",
+      "Amol Jadhav",
+      "Nitin Kale"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-chakan_plant-001",
+        "datetime": "2026-11-14T07:21:01+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 13 Nov | FL-1 36.9/45 t | FL-2 53.3/65 t | FL-3 90.2/110 t | Total 180.4/220 t (82%) | Contract absenteeism 20%"
+      },
+      {
+        "message_id": "WA-chakan_plant-002",
+        "datetime": "2026-11-15T07:15:16+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 14 Nov | FL-1 37.8/45 t | FL-2 54.6/65 t | FL-3 92.4/110 t | Total 184.8/220 t (84%) | Contract absenteeism 19%"
+      },
+      {
+        "message_id": "WA-chakan_plant-003",
+        "datetime": "2026-11-16T07:16:38+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 15 Nov | FL-1 38.7/45 t | FL-2 55.9/65 t | FL-3 94.6/110 t | Total 189.2/220 t (86%) | Contract absenteeism 17%"
+      },
+      {
+        "message_id": "WA-chakan_plant-004",
+        "datetime": "2026-11-16T15:10:22+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 blocker die for VM-SK-4471 being changed now. Old die BLK-03 tagged and sent to die shop. Do not reuse."
+      },
+      {
+        "message_id": "WA-chakan_plant-005",
+        "datetime": "2026-11-16T15:12:47+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "From today: no die to run beyond life limit without my written approval. Shift in-charges pls acknowledge."
+      },
+      {
+        "message_id": "WA-chakan_plant-006",
+        "datetime": "2026-11-16T15:20:59+05:30",
+        "sender": "Amol Jadhav",
+        "sender_phone": "+91 70000 11629",
+        "from_me": false,
+        "type": "text",
+        "text": "Noted sir."
+      },
+      {
+        "message_id": "WA-chakan_plant-007",
+        "datetime": "2026-11-16T22:05:08+05:30",
+        "sender": "Nitin Kale",
+        "sender_phone": "+91 70000 11666",
+        "from_me": false,
+        "type": "text",
+        "text": "Noted sir."
+      },
+      {
+        "message_id": "WA-chakan_plant-008",
+        "datetime": "2026-11-17T02:44:04+05:30",
+        "sender": "Nitin Kale",
+        "sender_phone": "+91 70000 11666",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 tripped. Loud noise from clutch side. Line stopped. Informing Ganesh sir."
+      },
+      {
+        "message_id": "WA-chakan_plant-009",
+        "datetime": "2026-11-17T03:30:52+05:30",
+        "sender": "Ganesh Pawar",
+        "sender_phone": "+91 70000 11407",
+        "from_me": false,
+        "type": "text",
+        "text": "Reached plant. Opening clutch guard."
+      },
+      {
+        "message_id": "WA-chakan_plant-010",
+        "datetime": "2026-11-17T05:45:23+05:30",
+        "sender": "Ganesh Pawar",
+        "sender_phone": "+91 70000 11407",
+        "from_me": false,
+        "type": "media",
+        "text": "Clutch lining burnt, seal failed, oil on lining. Pinion shaft bearing cage broken. Not a small job. <attached: IMG-20261117-WA0003.jpg>"
+      },
+      {
+        "message_id": "WA-chakan_plant-011",
+        "datetime": "2026-11-17T07:17:12+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 16 Nov | FL-1 40.6/45 t | FL-2 52.0/65 t | FL-3 103.5/110 t | Total 196.1/220 t (89%) | Contract absenteeism 16%"
+      },
+      {
+        "message_id": "WA-chakan_plant-012",
+        "datetime": "2026-11-17T14:10:55+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 load shifting: knuckle die trial on FL-3 tomorrow A shift. Stub axle dies and 1,900 billets going to Sahyadri Forge Bhosari at 6 pm today."
+      },
+      {
+        "message_id": "WA-chakan_plant-013",
+        "datetime": "2026-11-18T07:18:53+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 17 Nov | FL-1 40.6/45 t | FL-2 5.0/65 t | FL-3 107.7/110 t | Total 153.3/220 t (70%) | Contract absenteeism 15%"
+      },
+      {
+        "message_id": "WA-chakan_plant-014",
+        "datetime": "2026-11-18T11:35:21+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-3 knuckle trial OK. First-off approved by QA at 11:20. Running."
+      },
+      {
+        "message_id": "WA-chakan_plant-015",
+        "datetime": "2026-11-19T07:19:29+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 18 Nov | FL-1 40.9/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 159.7/220 t (73%) | Contract absenteeism 14%"
+      },
+      {
+        "message_id": "WA-chakan_plant-016",
+        "datetime": "2026-11-19T14:22:23+05:30",
+        "sender": "Amol Jadhav",
+        "sender_phone": "+91 70000 11629",
+        "from_me": false,
+        "type": "text",
+        "text": "ACCIDENT at TP-6. Operator hand injury. Ambulance called. Press stopped."
+      },
+      {
+        "message_id": "WA-chakan_plant-017",
+        "datetime": "2026-11-19T14:30:49+05:30",
+        "sender": "Vinod Salunkhe",
+        "sender_phone": "+91 70000 11555",
+        "from_me": false,
+        "type": "media",
+        "text": "Area cordoned. Nobody to operate TP-6. Photos taken. Light curtain bypass key found in ON position. <attached: IMG-20261119-WA0007.jpg>"
+      },
+      {
+        "message_id": "WA-chakan_plant-018",
+        "datetime": "2026-11-19T14:38:39+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "All trimming presses: stop and check light curtain function before next stroke. Shift in-charge to confirm one by one."
+      },
+      {
+        "message_id": "WA-chakan_plant-019",
+        "datetime": "2026-11-19T15:25:39+05:30",
+        "sender": "Amol Jadhav",
+        "sender_phone": "+91 70000 11629",
+        "from_me": false,
+        "type": "text",
+        "text": "Checked all 13 other presses. Curtains working. Production resumed except TP-6."
+      },
+      {
+        "message_id": "WA-chakan_plant-020",
+        "datetime": "2026-11-20T07:20:18+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 19 Nov | FL-1 40.7/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 159.5/220 t (72%) | Contract absenteeism 13%"
+      },
+      {
+        "message_id": "WA-chakan_plant-021",
+        "datetime": "2026-11-21T07:21:12+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 20 Nov | FL-1 43.1/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 161.9/220 t (74%) | Contract absenteeism 13%"
+      },
+      {
+        "message_id": "WA-chakan_plant-022",
+        "datetime": "2026-11-21T07:55:10+05:30",
+        "sender": "Ganesh Pawar",
+        "sender_phone": "+91 70000 11407",
+        "from_me": false,
+        "type": "text",
+        "text": "Clutch kit received at 7:50 am. Hanseo engineer Mr. Park has started."
+      },
+      {
+        "message_id": "WA-chakan_plant-023",
+        "datetime": "2026-11-21T16:40:27+05:30",
+        "sender": "Vinod Salunkhe",
+        "sender_phone": "+91 70000 11555",
+        "from_me": false,
+        "type": "text",
+        "text": "Trimming press audit done with union rep (Gaikwad). 14 presses checked. Bypass possible without supervisor key on TP-2, TP-9, TP-11. All three tagged. Report tomorrow."
+      },
+      {
+        "message_id": "WA-chakan_plant-024",
+        "datetime": "2026-11-21T18:10:02+05:30",
+        "sender": "Ganesh Pawar",
+        "sender_phone": "+91 70000 11407",
+        "from_me": false,
+        "type": "text",
+        "text": "Stroke counter interlock fitted on FL-2 and tested. Induction coil no. 3 also replaced."
+      },
+      {
+        "message_id": "WA-chakan_plant-025",
+        "datetime": "2026-11-22T14:10:31+05:30",
+        "sender": "Ganesh Pawar",
+        "sender_phone": "+91 70000 11407",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-2 first stroke OK. 👍"
+      },
+      {
+        "message_id": "WA-chakan_plant-026",
+        "datetime": "2026-11-22T16:00:45+05:30",
+        "sender": "Dr. Anjali Menon",
+        "sender_phone": "+91 70000 11259",
+        "from_me": false,
+        "type": "text",
+        "text": "First-off knuckle from FL-2 approved. MPI OK, billet temp log OK. Counter reading 000312 on new blocker die BLK-04."
+      },
+      {
+        "message_id": "WA-chakan_plant-027",
+        "datetime": "2026-11-23T07:15:32+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 21 Nov | FL-1 41.6/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 160.4/220 t (73%) | Contract absenteeism 12%"
+      },
+      {
+        "message_id": "WA-chakan_plant-028",
+        "datetime": "2026-11-23T11:15:30+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "By order of MD: all light curtain bypass keys to be removed from machines today and kept with shift in-charge under lock. Register to be maintained. Sanjay to confirm by 6 pm."
+      },
+      {
+        "message_id": "WA-chakan_plant-029",
+        "datetime": "2026-11-23T17:48:14+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "Confirmed. 14 keys collected and locked. Register started."
+      },
+      {
+        "message_id": "WA-chakan_plant-030",
+        "datetime": "2026-11-24T07:17:20+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 23 Nov | FL-1 42.2/45 t | FL-2 61.4/65 t | FL-3 103.8/110 t | Total 207.4/220 t (94%) | Contract absenteeism 12%"
+      },
+      {
+        "message_id": "WA-chakan_plant-031",
+        "datetime": "2026-11-25T07:18:54+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 24 Nov | FL-1 42.3/45 t | FL-2 59.8/65 t | FL-3 101.7/110 t | Total 203.8/220 t (93%) | Contract absenteeism 11%"
+      },
+      {
+        "message_id": "WA-chakan_plant-032",
+        "datetime": "2026-11-25T09:40:27+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "Hartmann visitors on shop floor from 9:30. FL-2 die storage area was not cleared as told yesterday. Kiran pls see me."
+      },
+      {
+        "message_id": "WA-chakan_plant-033",
+        "datetime": "2026-11-26T07:19:29+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 25 Nov | FL-1 42.0/45 t | FL-2 61.2/65 t | FL-3 104.0/110 t | Total 207.2/220 t (94%) | Contract absenteeism 11%"
+      },
+      {
+        "message_id": "WA-chakan_plant-034",
+        "datetime": "2026-11-26T07:30:30+05:30",
+        "sender": "Sanjay Deshmukh",
+        "sender_phone": "+91 70000 11185",
+        "from_me": false,
+        "type": "text",
+        "text": "Vajra audit today. All HODs on the floor by 8:00. 100% PPE. Answer only what is asked, and answer honestly."
+      },
+      {
+        "message_id": "WA-chakan_plant-035",
+        "datetime": "2026-11-26T15:05:00+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Kestrel KT-SA-5520: balance 1,300 nos dispatched. November schedule of 4,200 closed."
+      },
+      {
+        "message_id": "WA-chakan_plant-036",
+        "datetime": "2026-11-26T23:10:40+05:30",
+        "sender": "Nitin Kale",
+        "sender_phone": "+91 70000 11666",
+        "from_me": false,
+        "type": "text",
+        "text": "FL-3 finisher die KT-CS-3105-FIN-03 removed as per Plant Head instruction. FIN-04 loaded, first-off OK."
+      },
+      {
+        "message_id": "WA-chakan_plant-037",
+        "datetime": "2026-11-27T07:20:08+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 26 Nov | FL-1 40.9/45 t | FL-2 61.1/65 t | FL-3 93.5/110 t | Total 195.5/220 t (89%) | Contract absenteeism 10%"
+      },
+      {
+        "message_id": "WA-chakan_plant-038",
+        "datetime": "2026-11-28T07:21:47+05:30",
+        "sender": "Kiran Bhosale",
+        "sender_phone": "+91 70000 11592",
+        "from_me": false,
+        "type": "text",
+        "text": "Daily report 27 Nov | FL-1 42.2/45 t | FL-2 61.5/65 t | FL-3 100.7/110 t | Total 204.4/220 t (93%) | Contract absenteeism 10%"
+      },
+      {
+        "message_id": "WA-chakan_plant-039",
+        "datetime": "2026-11-28T09:10:14+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Satyanarayan puja at 9:30 near FL-2 bay. Chairman sir and MD are here. All HODs please come."
+      }
+    ]
+  },
+  {
+    "chat_id": "dm_prakash",
+    "chat_name": "Prakash Kulkarni (COO)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Prakash Kulkarni"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_prakash-001",
+        "datetime": "2026-11-17T02:55:22+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Sir sorry for the hour. FL-2 has tripped with heavy noise from the clutch side. Ganesh is on the way to the plant. Will update by 6."
+      },
+      {
+        "message_id": "WA-dm_prakash-002",
+        "datetime": "2026-11-17T05:40:44+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Seen. Call me at 6."
+      },
+      {
+        "message_id": "WA-dm_prakash-003",
+        "datetime": "2026-11-17T21:30:38+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Tell me honestly. If we had done the PM in October would this have happened?"
+      },
+      {
+        "message_id": "WA-dm_prakash-004",
+        "datetime": "2026-11-17T21:36:46+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Most likely not sir. Linings were at end of life. Sanjay took the call to defer because of the Vajra schedule and I did not overrule him. That is on me as well."
+      },
+      {
+        "message_id": "WA-dm_prakash-005",
+        "datetime": "2026-11-17T21:41:50+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I'm not looking for a head. I'm looking for a system where production cannot overrule maintenance without it coming to you or me."
+      },
+      {
+        "message_id": "WA-dm_prakash-006",
+        "datetime": "2026-11-17T21:44:40+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Will put a deviation process. Any PM deferment beyond 7 days on critical equipment needs COO sign-off. Draft by next week."
+      },
+      {
+        "message_id": "WA-dm_prakash-007",
+        "datetime": "2026-11-19T14:44:28+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Sir, accident on TP-6. Contract worker, finger crush injury, hospitalised. Light curtain was bypassed. Please call when you are out of the meeting."
+      },
+      {
+        "message_id": "WA-dm_prakash-008",
+        "datetime": "2026-11-19T16:31:37+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Calling in 2 min from the car."
+      },
+      {
+        "message_id": "WA-dm_prakash-009",
+        "datetime": "2026-11-20T22:10:42+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "How did the rest of the union meeting go after I left?"
+      },
+      {
+        "message_id": "WA-dm_prakash-010",
+        "datetime": "2026-11-20T22:18:04+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Calm. They accepted 4 Dec. Shinde told me privately that anything below 9,500 he cannot sell to his committee."
+      },
+      {
+        "message_id": "WA-dm_prakash-011",
+        "datetime": "2026-11-20T22:21:39+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I'll ask the board for a mandate of 9,000. Keep that between us."
+      },
+      {
+        "message_id": "WA-dm_prakash-012",
+        "datetime": "2026-11-22T09:05:47+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Lining kit fitted overnight. Trial strokes at 12."
+      },
+      {
+        "message_id": "WA-dm_prakash-013",
+        "datetime": "2026-11-22T09:07:32+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "🙏"
+      },
+      {
+        "message_id": "WA-dm_prakash-014",
+        "datetime": "2026-11-23T22:15:32+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "voice_note",
+        "text": "<voice note 0:48> Transcript: Sir, one-page FL-2 note for the board is with Nidhi. I have kept it factual. PM due 12 October, deferred for schedule, failure 17 November, 131 hours down, total cost about 46 lakh plus customer debits. I have not named Sanjay."
+      },
+      {
+        "message_id": "WA-dm_prakash-015",
+        "datetime": "2026-11-23T22:20:06+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Good. Keep it that way."
+      },
+      {
+        "message_id": "WA-dm_prakash-016",
+        "datetime": "2026-11-24T08:00:55+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Sanjay looks shaken after the last 10 days. Keep an eye on him. On audit day he has to be confident."
+      },
+      {
+        "message_id": "WA-dm_prakash-017",
+        "datetime": "2026-11-24T08:12:29+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Spoke to him yesterday. He is fine, working till midnight daily. I will be on the floor with him on the 26th."
+      },
+      {
+        "message_id": "WA-dm_prakash-018",
+        "datetime": "2026-11-26T08:40:01+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Audit team at the gate. Pradeep + 2. Opening meeting 9:00."
+      },
+      {
+        "message_id": "WA-dm_prakash-019",
+        "datetime": "2026-11-26T13:15:55+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Lunch break. Forging and HT went ok. In MPI they are digging deep, asked for 6 months of operator certificates."
+      },
+      {
+        "message_id": "WA-dm_prakash-020",
+        "datetime": "2026-11-26T16:20:59+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "They found an FL-3 finisher die over its limit in the manual register. 6,240 against 6,000. This will be a major."
+      },
+      {
+        "message_id": "WA-dm_prakash-021",
+        "datetime": "2026-11-26T16:24:33+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "After everything that happened this month. Take it off tonight. And I want the die register of every line checked by Anjali's team tomorrow, not by production."
+      },
+      {
+        "message_id": "WA-dm_prakash-022",
+        "datetime": "2026-11-27T18:05:44+05:30",
+        "sender": "Prakash Kulkarni",
+        "sender_phone": "+91 70000 11111",
+        "from_me": false,
+        "type": "text",
+        "text": "Third-party guarding audit: 2 quotes received (6.5L and 8.2L for both plants). Third expected Monday. Will put up for approval Tuesday."
+      }
+    ]
+  },
+  {
+    "chat_id": "dm_rohit",
+    "chat_name": "Rohit Bhatia (Sales)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Rohit Bhatia"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_rohit-001",
+        "datetime": "2026-11-14T19:42:46+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Calling."
+      },
+      {
+        "message_id": "WA-dm_rohit-002",
+        "datetime": "2026-11-17T11:40:24+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Spoke to Gurpreet at Kestrel. He is upset but appreciated the early call. Wants a day-wise recovery plan by 6 pm. Mail has come with you in cc."
+      },
+      {
+        "message_id": "WA-dm_rohit-003",
+        "datetime": "2026-11-17T11:45:49+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Send the plan only after Prakash confirms the Sahyadri numbers. No optimistic dates."
+      },
+      {
+        "message_id": "WA-dm_rohit-004",
+        "datetime": "2026-11-21T17:05:33+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Hartmann costing mailed. Sir I strongly feel 13.20 is the number. Once we are in, three more part families follow."
+      },
+      {
+        "message_id": "WA-dm_rohit-005",
+        "datetime": "2026-11-21T17:20:08+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "And if steel goes up 2,400 a tonne?"
+      },
+      {
+        "message_id": "WA-dm_rohit-006",
+        "datetime": "2026-11-21T17:22:23+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "With an index formula we are protected on RM."
+      },
+      {
+        "message_id": "WA-dm_rohit-007",
+        "datetime": "2026-11-21T17:25:05+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Protected on RM, not on a thin margin. Let me read Sunita's reply first."
+      },
+      {
+        "message_id": "WA-dm_rohit-008",
+        "datetime": "2026-11-23T19:15:37+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "After today's meeting: range 13.40-13.50, index formula, 50% tooling upfront. Don't reveal any number on Wednesday. Let Klaus speak first."
+      },
+      {
+        "message_id": "WA-dm_rohit-009",
+        "datetime": "2026-11-23T19:16:14+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Understood sir."
+      },
+      {
+        "message_id": "WA-dm_rohit-010",
+        "datetime": "2026-11-24T16:30:12+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Kestrel premium freight settled at 3.6L instead of 4.8L. Gurpreet agreed as goodwill since we informed them on day one. Balance 1,300 goes on the 26th."
+      },
+      {
+        "message_id": "WA-dm_rohit-011",
+        "datetime": "2026-11-24T16:32:52+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Good. Thank him from my side."
+      },
+      {
+        "message_id": "WA-dm_rohit-012",
+        "datetime": "2026-11-25T21:50:07+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Dinner went well. Klaus told me quietly that anything under 13.50 with the index formula he can defend. He also said the knuckle question was a test and Anjali passed it."
+      },
+      {
+        "message_id": "WA-dm_rohit-013",
+        "datetime": "2026-11-25T21:53:44+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "😊 So 13.45?"
+      },
+      {
+        "message_id": "WA-dm_rohit-014",
+        "datetime": "2026-11-27T19:00:36+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Final: 13.45 average. Productivity 2% in years 2 and 3, not 3. Tooling 50% at PPAP. Currency band +/- 3%. Kalinga as steel source. Draft to me tomorrow, it goes Monday morning German time."
+      },
+      {
+        "message_id": "WA-dm_rohit-015",
+        "datetime": "2026-11-28T10:07:55+05:30",
+        "sender": "Rohit Bhatia",
+        "sender_phone": "+91 70000 11296",
+        "from_me": false,
+        "type": "text",
+        "text": "Draft mailed sir."
+      }
+    ]
+  },
+  {
+    "chat_id": "dm_sunita",
+    "chat_name": "Sunita Raghavan (CFO)",
+    "chat_type": "direct",
+    "participants": [
+      "Vikram Shekhawat",
+      "Sunita Raghavan"
+    ],
+    "messages": [
+      {
+        "message_id": "WA-dm_sunita-001",
+        "datetime": "2026-11-16T21:15:21+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Before your Thursday meeting. Vajra ageing: total 41.2 Cr. Above 60 days 11.8 Cr, of which above 90 days 3.6 Cr. Their accounts head Mr. Kothari promised 7.3 Cr by 30 Nov on mail dated 6 Nov."
+      },
+      {
+        "message_id": "WA-dm_sunita-002",
+        "datetime": "2026-11-16T21:22:48+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Thanks. I'll raise it softly. Not the day to push."
+      },
+      {
+        "message_id": "WA-dm_sunita-003",
+        "datetime": "2026-11-17T19:10:06+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "If Vajra debits 38.6L + sorting and FL-2 costs us around 50L, what does Q3 look like?"
+      },
+      {
+        "message_id": "WA-dm_sunita-004",
+        "datetime": "2026-11-17T19:40:19+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Rough cut: November EBITDA lower by about 1.6 Cr vs plan including lost contribution. Q3 margin could be 13% against 14.5% plan. And that is before any steel increase. Will firm up for the board."
+      },
+      {
+        "message_id": "WA-dm_sunita-005",
+        "datetime": "2026-11-19T20:05:42+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Raised payments with Arvind. He said he will push Kothari but \"fix quality first\". I'm not hopeful beyond the 7.3."
+      },
+      {
+        "message_id": "WA-dm_sunita-006",
+        "datetime": "2026-11-19T20:11:48+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Even 7.3 on time would bring CC utilisation to about 84%. I'll take it."
+      },
+      {
+        "message_id": "WA-dm_sunita-007",
+        "datetime": "2026-11-22T10:25:50+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Mailed my reply on Hartmann pricing. Please don't let Rohit talk you into 13.20. We will be buying turnover."
+      },
+      {
+        "message_id": "WA-dm_sunita-008",
+        "datetime": "2026-11-22T10:40:17+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I've read both. You're both partly right. Let's hear what Klaus says first."
+      },
+      {
+        "message_id": "WA-dm_sunita-009",
+        "datetime": "2026-11-23T18:40:47+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "Where I've landed after our 5 pm: we go in the 13.40-13.50 range with RM index, 50% tooling upfront, currency band. Final number after Wednesday's meeting."
+      },
+      {
+        "message_id": "WA-dm_sunita-010",
+        "datetime": "2026-11-23T18:44:21+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "I can live with 13.45 if the tooling and index terms hold. Not a rupee below."
+      },
+      {
+        "message_id": "WA-dm_sunita-011",
+        "datetime": "2026-11-24T12:30:14+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "On Suryadeep I agree with Imran. Option 1, keep 45 days. Do not trade credit days for 300 a tonne."
+      },
+      {
+        "message_id": "WA-dm_sunita-012",
+        "datetime": "2026-11-26T19:10:20+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Bank papers sent to Abhishek at 6:40 pm. Two gaps: Kothari has not replied to my request to share his mail with the bank, and we have only 2 of 3 press vendor quotes (Hanseo and one more). Third vendor promised Monday."
+      },
+      {
+        "message_id": "WA-dm_sunita-013",
+        "datetime": "2026-11-26T19:15:24+05:30",
+        "sender": "Vikram Shekhawat",
+        "sender_phone": "+91 70000 11000",
+        "from_me": true,
+        "type": "text",
+        "text": "I'll ask Arvind to nudge Kothari."
+      },
+      {
+        "message_id": "WA-dm_sunita-014",
+        "datetime": "2026-11-27T15:14:39+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Vajra paid 3.10 Cr just now. 4.20 Cr of the promised 7.3 still to come."
+      },
+      {
+        "message_id": "WA-dm_sunita-015",
+        "datetime": "2026-11-27T21:30:02+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Limited review report signed. Sent to DCB at 9:05 pm."
+      },
+      {
+        "message_id": "WA-dm_sunita-016",
+        "datetime": "2026-11-28T12:20:34+05:30",
+        "sender": "Sunita Raghavan",
+        "sender_phone": "+91 70000 11148",
+        "from_me": false,
+        "type": "text",
+        "text": "Reminder for Monday: MSEDCL bill of 2.86 Cr is due today, I have released it. With that and Hanseo's 27.4L, CC is at 94%. If Vajra's balance doesn't come by the 30th I will have to delay a couple of vendor payments."
+      }
+    ]
+  }
+]

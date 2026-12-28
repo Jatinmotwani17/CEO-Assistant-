@@ -1,0 +1,11 @@
+snapshot,die_id,line,part_no,part,stage,life_limit_strokes,strokes_done,pct_of_life,control,status
+2026-11-25 18:00,VM-SK-4471-BLK-03,FL-2,VM-SK-4471,Steering knuckle,Blocker,7000,9412,134.5,manual register,"SCRAPPED 16 Nov (root cause die, QPR 1187)"
+2026-11-25 18:00,VM-SK-4471-BLK-04,FL-2,VM-SK-4471,Steering knuckle,Blocker,7000,3940,56.3,stroke counter + interlock,ACTIVE
+2026-11-25 18:00,VM-SK-4471-FIN-02,FL-2,VM-SK-4471,Steering knuckle,Finisher,9000,8140,90.4,stroke counter + interlock,ACTIVE
+2026-11-25 18:00,KT-SA-5520-BLK-02,FL-2,KT-SA-5520,Stub axle,Blocker,8000,5210,65.1,stroke counter + interlock,ACTIVE
+2026-11-25 18:00,VM-AB-2290-BLK-02,FL-3,VM-AB-2290,Front axle beam,Blocker,5000,3100,62.0,manual register,ACTIVE
+2026-11-25 18:00,VM-AB-2290-FIN-01,FL-3,VM-AB-2290,Front axle beam,Finisher,5000,4910,98.2,manual register,ACTIVE
+2026-11-25 18:00,KT-CS-3105-FIN-03,FL-3,KT-CS-3105,Crankshaft,Finisher,6000,6240,104.0,manual register,ACTIVE
+2026-11-25 18:00,KT-CS-3105-BLK-02,FL-3,KT-CS-3105,Crankshaft,Blocker,6000,2880,48.0,manual register,ACTIVE
+2026-11-25 18:00,BD-CR-1180-BLK-01,FL-1,BD-CR-1180,Connecting rod,Blocker,12000,7300,60.8,manual register,ACTIVE
+2026-11-25 18:00,BD-CR-1180-FIN-02,FL-1,BD-CR-1180,Connecting rod,Finisher,12000,11050,92.1,manual register,ACTIVE

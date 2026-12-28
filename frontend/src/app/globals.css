@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Aravali CEO Assistant — design tokens
+   Forge-planning office: warm drawing paper, graphite steel, hairlines and one
+   furnace-ember accent. Status colour stays semantic and always keeps a label.
+--------------------------------------------------------------------------- */
+:root {
+  /* Neutral base — warm drawing paper */
+  --canvas: #f3f0e9;
+  --surface: #fbfaf6;
+  --surface-muted: #ebe6dc;
+  --line: #ddd6c9;
+  --line-strong: #c8beae;
+  --ink: #1d1b18;
+  --ink-muted: #565049;
+  --ink-subtle: #71695f;
+
+  /* Sidebar — graphite steel */
+  --sidebar: #191816;
+  --sidebar-ink: #f1ede5;
+  --sidebar-muted: #a49c91;
+
+  /* One accent — furnace ember */
+  --accent: #b4471f;
+  --accent-hover: #9b3b19;
+  --accent-strong: #8a3415;
+  --accent-bright: #ee8a5d;
+  --accent-soft: #efd3c4;
+  --accent-subtle: #f7ebe3;
+
+  /* Status: semantic colour, always paired with a label */
+  --critical: #9d2c24;
+  --critical-bg: #f6e6e1;
+  --critical-line: #e6c6bf;
+  --high: #94491d;
+  --high-bg: #f6eadf;
+  --high-line: #e6d0bd;
+  --medium: #7b5817;
+  --medium-bg: #f5eedc;
+  --medium-line: #e4d7b8;
+  --low: #2f6442;
+  --low-bg: #eaf0e9;
+  --low-line: #cfddcf;
+}
+
+@theme inline {
+  /* Layout */
+  --breakpoint-wide: 1360px;
+
+  /* Type */
+  --font-sans:
+    var(--font-plex-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono:
+    var(--font-plex-mono), ui-monospace, SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  --text-display: 2.25rem;
+  --text-display--line-height: 2.5rem;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 500;
+
+  --text-title: 1.75rem;
+  --text-title--line-height: 2.125rem;
+  --text-title--letter-spacing: -0.025em;
+  --text-title--font-weight: 500;
+
+  --text-title-sm: 1.5rem;
+  --text-title-sm--line-height: 1.875rem;
+  --text-title-sm--letter-spacing: -0.02em;
+  --text-title-sm--font-weight: 500;
+
+  --text-heading: 1.125rem;
+  --text-heading--line-height: 1.5rem;
+  --text-heading--letter-spacing: -0.01em;
+  --text-heading--font-weight: 500;
+
+  --text-subheading: 0.9375rem;
+  --text-subheading--line-height: 1.375rem;
+  --text-subheading--font-weight: 500;
+
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.375rem;
+
+  --text-secondary: 0.8125rem;
+  --text-secondary--line-height: 1.25rem;
+
+  --text-meta: 0.75rem;
+  --text-meta--line-height: 1rem;
+
+  --text-overline: 0.6875rem;
+  --text-overline--line-height: 1rem;
+  --text-overline--letter-spacing: 0em;
+  --text-overline--font-weight: 500;
+
+  --text-metric: 1.75rem;
+  --text-metric--line-height: 2rem;
+  --text-metric--letter-spacing: -0.03em;
+  --text-metric--font-weight: 500;
+
+  /* Colour utilities */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-ink: var(--sidebar-ink);
+  --color-sidebar-muted: var(--sidebar-muted);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-bright: var(--accent-bright);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-subtle: var(--accent-subtle);
+
+  --color-critical: var(--critical);
+  --color-critical-bg: var(--critical-bg);
+  --color-critical-line: var(--critical-line);
+  --color-high: var(--high);
+  --color-high-bg: var(--high-bg);
+  --color-high-line: var(--high-line);
+  --color-medium: var(--medium);
+  --color-medium-bg: var(--medium-bg);
+  --color-medium-line: var(--medium-line);
+  --color-low: var(--low);
+  --color-low-bg: var(--low-bg);
+  --color-low-line: var(--low-line);
+
+  /* Radius */
+  --radius-chip: 4px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+
+  /* Elevation — neutral, small, for floating surfaces only */
+  --shadow-card: 0 1px 1px rgba(29, 27, 24, 0.03);
+  --shadow-raised:
+    0 20px 48px -16px rgba(25, 24, 22, 0.35),
+    0 2px 8px rgba(25, 24, 22, 0.08);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-size: 0.875rem;
+    line-height: 1.375rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--ink);
+  }
+
+  dialog::backdrop {
+    background: rgba(25, 24, 22, 0.5);
+    backdrop-filter: blur(2px);
+  }
+
+  input[type="search"]::-webkit-search-decoration,
+  input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  /* One Lucide stroke weight across the interface. */
+  .lucide {
+    stroke-width: 1.75;
+  }
+}
+
+/* Signature detail: a short ember datum tick on a machinist hairline. */
+.datum-mark {
+  --datum-accent: var(--accent);
+  position: relative;
+  display: inline-block;
+  width: 22px;
+  height: 9px;
+  flex: none;
+  color: var(--ink-subtle);
+}
+
+.datum-mark::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+}
+
+.datum-mark::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 2px;
+  height: 8px;
+  background: var(--datum-accent);
+}
+
+.datum-mark.on-dark {
+  --datum-accent: var(--accent-bright);
+  color: var(--sidebar-muted);
+}
+
+/* Light-on-graphite overrides for badges and chips inside docket headers. */
+.docket-header .ui-status,
+.docket-header .ui-priority {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: var(--sidebar-ink) !important;
+}
+
+.docket-header .ui-ceo {
+  border-color: rgba(255, 255, 255, 0.28) !important;
+  color: var(--sidebar-ink) !important;
+}
+
+.docket-header .docket-tag {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: transparent;
+  color: var(--sidebar-muted);
+}
+
+.docket-header .source-chip {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: var(--sidebar-ink) !important;
+}
+
+.docket-header .source-chip--sample {
+  border-color: rgba(238, 138, 93, 0.55) !important;
+  color: var(--accent-bright) !important;
+}
+
+.docket-header a.source-chip:hover,
+.docket-header button.source-chip:hover {
+  border-color: rgba(255, 255, 255, 0.36) !important;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.docket-header :focus-visible {
+  outline-color: var(--accent-bright);
+}
+
+/*
+ * AppShell layout.
+ * Kept as plain CSS so the 1024px and 1360px rules resolve in source order
+ * regardless of Tailwind's variant ordering (wide sorts before lg in the
+ * generated utilities, which would let the 2-column rule win at 1440px).
+ */
+@media (min-width: 1024px) {
+  .app-shell-grid {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 1360px) {
+  .app-shell-grid--related {
+    grid-template-columns: 240px minmax(0, 1fr) 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

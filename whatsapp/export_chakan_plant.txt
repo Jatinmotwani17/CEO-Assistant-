@@ -1,0 +1,39 @@
+[14/11/26, 7:21:01 AM] Kiran Bhosale: Daily report 13 Nov | FL-1 36.9/45 t | FL-2 53.3/65 t | FL-3 90.2/110 t | Total 180.4/220 t (82%) | Contract absenteeism 20%
+[15/11/26, 7:15:16 AM] Kiran Bhosale: Daily report 14 Nov | FL-1 37.8/45 t | FL-2 54.6/65 t | FL-3 92.4/110 t | Total 184.8/220 t (84%) | Contract absenteeism 19%
+[16/11/26, 7:16:38 AM] Kiran Bhosale: Daily report 15 Nov | FL-1 38.7/45 t | FL-2 55.9/65 t | FL-3 94.6/110 t | Total 189.2/220 t (86%) | Contract absenteeism 17%
+[16/11/26, 3:10:22 PM] Sanjay Deshmukh: FL-2 blocker die for VM-SK-4471 being changed now. Old die BLK-03 tagged and sent to die shop. Do not reuse.
+[16/11/26, 3:12:47 PM] Sanjay Deshmukh: From today: no die to run beyond life limit without my written approval. Shift in-charges pls acknowledge.
+[16/11/26, 3:20:59 PM] Amol Jadhav: Noted sir.
+[16/11/26, 10:05:08 PM] Nitin Kale: Noted sir.
+[17/11/26, 2:44:04 AM] Nitin Kale: FL-2 tripped. Loud noise from clutch side. Line stopped. Informing Ganesh sir.
+[17/11/26, 3:30:52 AM] Ganesh Pawar: Reached plant. Opening clutch guard.
+[17/11/26, 5:45:23 AM] Ganesh Pawar: Clutch lining burnt, seal failed, oil on lining. Pinion shaft bearing cage broken. Not a small job. <attached: IMG-20261117-WA0003.jpg>
+[17/11/26, 7:17:12 AM] Kiran Bhosale: Daily report 16 Nov | FL-1 40.6/45 t | FL-2 52.0/65 t | FL-3 103.5/110 t | Total 196.1/220 t (89%) | Contract absenteeism 16%
+[17/11/26, 2:10:55 PM] Kiran Bhosale: FL-2 load shifting: knuckle die trial on FL-3 tomorrow A shift. Stub axle dies and 1,900 billets going to Sahyadri Forge Bhosari at 6 pm today.
+[18/11/26, 7:18:53 AM] Kiran Bhosale: Daily report 17 Nov | FL-1 40.6/45 t | FL-2 5.0/65 t | FL-3 107.7/110 t | Total 153.3/220 t (70%) | Contract absenteeism 15%
+[18/11/26, 11:35:21 AM] Kiran Bhosale: FL-3 knuckle trial OK. First-off approved by QA at 11:20. Running.
+[19/11/26, 7:19:29 AM] Kiran Bhosale: Daily report 18 Nov | FL-1 40.9/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 159.7/220 t (73%) | Contract absenteeism 14%
+[19/11/26, 2:22:23 PM] Amol Jadhav: ACCIDENT at TP-6. Operator hand injury. Ambulance called. Press stopped.
+[19/11/26, 2:30:49 PM] Vinod Salunkhe: Area cordoned. Nobody to operate TP-6. Photos taken. Light curtain bypass key found in ON position. <attached: IMG-20261119-WA0007.jpg>
+[19/11/26, 2:38:39 PM] Sanjay Deshmukh: All trimming presses: stop and check light curtain function before next stroke. Shift in-charge to confirm one by one.
+[19/11/26, 3:25:39 PM] Amol Jadhav: Checked all 13 other presses. Curtains working. Production resumed except TP-6.
+[20/11/26, 7:20:18 AM] Kiran Bhosale: Daily report 19 Nov | FL-1 40.7/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 159.5/220 t (72%) | Contract absenteeism 13%
+[21/11/26, 7:21:12 AM] Kiran Bhosale: Daily report 20 Nov | FL-1 43.1/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 161.9/220 t (74%) | Contract absenteeism 13%
+[21/11/26, 7:55:10 AM] Ganesh Pawar: Clutch kit received at 7:50 am. Hanseo engineer Mr. Park has started.
+[21/11/26, 4:40:27 PM] Vinod Salunkhe: Trimming press audit done with union rep (Gaikwad). 14 presses checked. Bypass possible without supervisor key on TP-2, TP-9, TP-11. All three tagged. Report tomorrow.
+[21/11/26, 6:10:02 PM] Ganesh Pawar: Stroke counter interlock fitted on FL-2 and tested. Induction coil no. 3 also replaced.
+[22/11/26, 2:10:31 PM] Ganesh Pawar: FL-2 first stroke OK. 👍
+[22/11/26, 4:00:45 PM] Dr. Anjali Menon: First-off knuckle from FL-2 approved. MPI OK, billet temp log OK. Counter reading 000312 on new blocker die BLK-04.
+[23/11/26, 7:15:32 AM] Kiran Bhosale: Daily report 21 Nov | FL-1 41.6/45 t | FL-2 0/65 t | FL-3 118.8/110 t | Total 160.4/220 t (73%) | Contract absenteeism 12%
+[23/11/26, 11:15:30 AM] Prakash Kulkarni: By order of MD: all light curtain bypass keys to be removed from machines today and kept with shift in-charge under lock. Register to be maintained. Sanjay to confirm by 6 pm.
+[23/11/26, 5:48:14 PM] Sanjay Deshmukh: Confirmed. 14 keys collected and locked. Register started.
+[24/11/26, 7:17:20 AM] Kiran Bhosale: Daily report 23 Nov | FL-1 42.2/45 t | FL-2 61.4/65 t | FL-3 103.8/110 t | Total 207.4/220 t (94%) | Contract absenteeism 12%
+[25/11/26, 7:18:54 AM] Kiran Bhosale: Daily report 24 Nov | FL-1 42.3/45 t | FL-2 59.8/65 t | FL-3 101.7/110 t | Total 203.8/220 t (93%) | Contract absenteeism 11%
+[25/11/26, 9:40:27 AM] Sanjay Deshmukh: Hartmann visitors on shop floor from 9:30. FL-2 die storage area was not cleared as told yesterday. Kiran pls see me.
+[26/11/26, 7:19:29 AM] Kiran Bhosale: Daily report 25 Nov | FL-1 42.0/45 t | FL-2 61.2/65 t | FL-3 104.0/110 t | Total 207.2/220 t (94%) | Contract absenteeism 11%
+[26/11/26, 7:30:30 AM] Sanjay Deshmukh: Vajra audit today. All HODs on the floor by 8:00. 100% PPE. Answer only what is asked, and answer honestly.
+[26/11/26, 3:05:00 PM] Kiran Bhosale: Kestrel KT-SA-5520: balance 1,300 nos dispatched. November schedule of 4,200 closed.
+[26/11/26, 11:10:40 PM] Nitin Kale: FL-3 finisher die KT-CS-3105-FIN-03 removed as per Plant Head instruction. FIN-04 loaded, first-off OK.
+[27/11/26, 7:20:08 AM] Kiran Bhosale: Daily report 26 Nov | FL-1 40.9/45 t | FL-2 61.1/65 t | FL-3 93.5/110 t | Total 195.5/220 t (89%) | Contract absenteeism 10%
+[28/11/26, 7:21:47 AM] Kiran Bhosale: Daily report 27 Nov | FL-1 42.2/45 t | FL-2 61.5/65 t | FL-3 100.7/110 t | Total 204.4/220 t (93%) | Contract absenteeism 10%
+[28/11/26, 9:10:14 AM] Prakash Kulkarni: Satyanarayan puja at 9:30 near FL-2 bay. Chairman sir and MD are here. All HODs please come.

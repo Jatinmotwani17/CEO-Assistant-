@@ -1,0 +1,28 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "check:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-data.mjs",
+    "check:dashboard": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-dashboard.mjs",
+    "check:calendar": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-calendar.mjs",
+    "check:tasks": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-tasks.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3"
+  }
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "record_id": "AR-2026-11-15-VAJRA-MOTORS-LTD",
+    "as_on": "2026-11-15",
+    "customer": "Vajra Motors Ltd.",
+    "total_inr_cr": 41.2,
+    "not_due_0_30": 17.6,
+    "d31_60": 11.8,
+    "d61_90": 8.2,
+    "above_90": 3.6,
+    "remarks": "Rs 7.3 Cr promised by 30 Nov (accounts head mail, 6 Nov)",
+    "access": "business",
+    "post_snapshot": {
+      "date": "2026-11-27",
+      "note": "Vajra paid Rs 3.10 Cr on 27 Nov 2026; this ageing is as on 15 Nov 2026.",
+      "sourceIds": [
+        "S019"
+      ]
+    }
+  },
+  {
+    "record_id": "AR-2026-11-15-KESTREL-TRACTORS-LTD",
+    "as_on": "2026-11-15",
+    "customer": "Kestrel Tractors Ltd.",
+    "total_inr_cr": 14.9,
+    "not_due_0_30": 10.1,
+    "d31_60": 4.2,
+    "d61_90": 0.6,
+    "above_90": 0,
+    "remarks": null,
+    "access": "business"
+  },
+  {
+    "record_id": "AR-2026-11-15-BHARAT-DRIVELINE-SYSTEMS",
+    "as_on": "2026-11-15",
+    "customer": "Bharat Driveline Systems",
+    "total_inr_cr": 12.3,
+    "not_due_0_30": 7.9,
+    "d31_60": 3.8,
+    "d61_90": 0.6,
+    "above_90": 0,
+    "remarks": null,
+    "access": "business"
+  },
+  {
+    "record_id": "AR-2026-11-15-HARTMANN-ANTRIEBSTECHNIK-GMBH",
+    "as_on": "2026-11-15",
+    "customer": "Hartmann Antriebstechnik GmbH",
+    "total_inr_cr": 2.1,
+    "not_due_0_30": 1.2,
+    "d31_60": 0.9,
+    "d61_90": 0,
+    "above_90": 0,
+    "remarks": "EUR invoices converted at Rs 102",
+    "access": "business"
+  },
+  {
+    "record_id": "AR-2026-11-15-OTHER-CUSTOMERS",
+    "as_on": "2026-11-15",
+    "customer": "Other customers",
+    "total_inr_cr": 27.6,
+    "not_due_0_30": 18.3,
+    "d31_60": 6.4,
+    "d61_90": 2.1,
+    "above_90": 0.8,
+    "remarks": null,
+    "access": "business"
+  }
+]

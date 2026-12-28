@@ -1,0 +1,17 @@
+{
+  "dataset": "aravali_ceo_assistant_synthetic_v1",
+  "emails": 45,
+  "email_threads": 18,
+  "meetings": 7,
+  "transcript_segments": 188,
+  "whatsapp_chats": 9,
+  "whatsapp_messages": 214,
+  "sms": 21,
+  "calls": 28,
+  "calendar_events": 35,
+  "contacts": 33,
+  "daily_production_rows": 140,
+  "storylines": 11,
+  "open_items": 23,
+  "eval_questions": 30
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "RK_VAJRA_AUDIT",
+    "title": "Vajra audit 81/100",
+    "summary": "Vajra process audit on 26 Nov scored 81/100 (conditionally approved) with two major NCs: die-life interlock only on FL-2 while FL-3 finisher die KT-CS-3105-FIN-03 ran over limit (6,240 against 6,000), and expired Level 2 MPI certificates for 2 of 9 operators.",
+    "severity": "high",
+    "category": "quality",
+    "sourceIds": [
+      "E042",
+      "S018"
+    ],
+    "relatedIds": [
+      "E042",
+      "S018",
+      "TK003",
+      "TK011"
+    ],
+    "target": "26 Nov 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_VAJRA_PAYMENT",
+    "title": "Vajra balance payment Rs 4.20 Cr",
+    "summary": "Rs 4.20 Cr pending balance due; bank also needs Kothari confirmation on Rs 7.3 Cr commitment by 30 Nov. Linked to S019, WA:dm_sunita and E044.",
+    "severity": "high",
+    "category": "banking",
+    "sourceIds": [
+      "S019",
+      "WA:dm_sunita",
+      "E044"
+    ],
+    "relatedIds": [
+      "S019",
+      "WA:dm_sunita",
+      "E044",
+      "DT_VAJRA_PAY",
+      "TK015"
+    ],
+    "target": "30 Nov 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_FL3_PM_OVERDUE",
+    "title": "FL-3 preventive maintenance overdue",
+    "summary": "FL-3 centralised lubrication PM (PM-FL3-LUB-11) is overdue since 14 Nov; the 26 Nov Vajra audit also found finisher die KT-CS-3105-FIN-03 over its life limit (6,240 against 6,000).",
+    "severity": "medium",
+    "category": "safety",
+    "sourceIds": [
+      "PM-FL3-LUB-11",
+      "TK008"
+    ],
+    "relatedIds": [
+      "PM-FL3-LUB-11",
+      "TK008",
+      "SOP-PM-DEFFERAL",
+      "SOP-PM-OUTDATED"
+    ],
+    "target": "27 Dec 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_HARTMANN_8D",
+    "title": "Hartmann 8D summary unsent",
+    "summary": "Hartmann quotation HA-RFQ-2026-088 is due 30 Nov; Hartmann also asked for the knuckle-case 8D summary this week and product carbon footprint by 11 Dec (E045, E040).",
+    "severity": "medium",
+    "category": "commercial",
+    "sourceIds": [
+      "E045",
+      "E027",
+      "E028"
+    ],
+    "relatedIds": [
+      "E045",
+      "E027",
+      "E028",
+      "C032",
+      "TK007"
+    ],
+    "target": "30 Nov 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_TERM_LOAN",
+    "title": "Term-loan timeline",
+    "summary": "Rs 45 Cr FL-4 term loan: credit committee is 2 Dec if pending documents reach DCB by 30 Nov; next committee is 16 Dec if papers slip (E026, E044).",
+    "severity": "high",
+    "category": "finance",
+    "sourceIds": [
+      "E026",
+      "E044"
+    ],
+    "relatedIds": [
+      "E026",
+      "E044",
+      "TK006",
+      "TK016"
+    ],
+    "target": "3 Dec 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_TERMS_MISMATCH",
+    "title": "Steel terms mismatch",
+    "summary": "Offer assumes 2,600 t/month while team advises 2,000 t/month; show the mismatch as a warning with its sources [E033, E034].",
+    "severity": "high",
+    "category": "commercial",
+    "sourceIds": [
+      "E033",
+      "E034"
+    ],
+    "relatedIds": [
+      "E033",
+      "E034",
+      "MT_STEEL",
+      "TK005"
+    ],
+    "target": "30 Nov 2026",
+    "access": "business"
+  },
+  {
+    "id": "RK_TP6_SAFETY",
+    "title": "TP-6 safety controls (CEO only)",
+    "summary": "Sanitised safety incident E031 - enquiry findings; CEO-only access; no injured worker identity or health details copied.",
+    "severity": "medium",
+    "category": "safety",
+    "access": "ceo-only",
+    "sourceIds": [
+      "E031"
+    ],
+    "relatedIds": [
+      "E031",
+      "C034",
+      "MT_INCIDENT",
+      "TK014"
+    ],
+    "target": "30 Nov 2026"
+  }
+]

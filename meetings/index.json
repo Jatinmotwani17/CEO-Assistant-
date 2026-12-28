@@ -1,0 +1,58 @@
+[
+  {
+    "meeting_id": "M1",
+    "title": "Weekly Operations Review (Week 47)",
+    "start": "2026-11-16T09:30:00+05:30",
+    "transcript_duration_min": 7.4,
+    "location": "Boardroom, Chakan Plant + Teams (Rajkot)",
+    "segments": 43
+  },
+  {
+    "meeting_id": "M2",
+    "title": "Vajra Motors - Quality Escalation Call (QPR/PTP/26/1187)",
+    "start": "2026-11-16T16:00:00+05:30",
+    "transcript_duration_min": 5.1,
+    "location": "Teams",
+    "segments": 24
+  },
+  {
+    "meeting_id": "M3",
+    "title": "Suryadeep Alloys - Steel Price Revision Call",
+    "start": "2026-11-18T11:00:00+05:30",
+    "transcript_duration_min": 3.9,
+    "location": "Teams",
+    "segments": 23
+  },
+  {
+    "meeting_id": "M4",
+    "title": "Wage Settlement - Union Meeting (Round 2)",
+    "start": "2026-11-20T15:00:00+05:30",
+    "transcript_duration_min": 4.2,
+    "location": "Conference Room 2, Chakan Plant",
+    "segments": 20
+  },
+  {
+    "meeting_id": "M5",
+    "title": "Deccan Commercial Bank - Term Loan Discussion (FL-4 project)",
+    "start": "2026-11-21T10:30:00+05:30",
+    "transcript_duration_min": 4.3,
+    "location": "MD's office, Corporate Office, Baner (Pune)",
+    "segments": 23
+  },
+  {
+    "meeting_id": "M6",
+    "title": "Weekly Operations Review (Week 48)",
+    "start": "2026-11-23T09:30:00+05:30",
+    "transcript_duration_min": 5.8,
+    "location": "Boardroom, Chakan Plant",
+    "segments": 34
+  },
+  {
+    "meeting_id": "M7",
+    "title": "Hartmann Antriebstechnik - Technical and Commercial Discussion (HA-RFQ-2026-088)",
+    "start": "2026-11-25T14:00:00+05:30",
+    "transcript_duration_min": 4.4,
+    "location": "Boardroom, Chakan Plant",
+    "segments": 21
+  }
+]

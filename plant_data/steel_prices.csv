@@ -1,0 +1,16 @@
+month,supplier,grade,base_price_inr_per_tonne,status
+2026-07,Suryadeep Alloys,42CrMo4,76900,actual
+2026-08,Suryadeep Alloys,42CrMo4,76900,actual
+2026-09,Suryadeep Alloys,42CrMo4,77600,actual
+2026-10,Suryadeep Alloys,42CrMo4,78400,actual
+2026-11,Suryadeep Alloys,42CrMo4,78400,actual
+2026-07,Suryadeep Alloys,20MnCr5,70400,actual
+2026-08,Suryadeep Alloys,20MnCr5,70400,actual
+2026-09,Suryadeep Alloys,20MnCr5,71100,actual
+2026-10,Suryadeep Alloys,20MnCr5,71900,actual
+2026-11,Suryadeep Alloys,20MnCr5,71900,actual
+2026-12,Suryadeep Alloys,42CrMo4,81600,"original ask (+3,200)"
+2026-12,Suryadeep Alloys,42CrMo4,80800,"final offer option 1 (+2,400, 45 days)"
+2026-12,Suryadeep Alloys,42CrMo4,80500,"final offer option 2 (+2,100, 30 days)"
+2026-12,Kalinga Special Steels,42CrMo4,77300,quote; not approved by Vajra for safety parts
+2026-12,Kalinga Special Steels,20MnCr5,70600,quote; trial heat in progress; Hartmann approved mill

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "BG001",
+    "headline": "Hartmann quotation deadline - 30 Nov 09:00-09:15 IST",
+    "history": [
+      "Hartmann RFQ HA-RFQ-2026-088 quotation is due Monday 30 Nov at 09:00-09:15 IST (C032, E040).",
+      "Rohit's final draft: EUR 13.45 average per piece for six part numbers, 310,000 pcs/yr, FCA Mundra; to be sent Monday 08:00 CET once approved (E045).",
+      "Sunita has seen the final draft and can live with it given the tooling and index terms (E045).",
+      "Earlier costing options ranged from Option A EUR 13.20 to Option C EUR 13.85 average per piece; Rohit recommended Option A and Sunita's floor was Option C (E027, E028)."
+    ],
+    "commitments": [
+      "Approve and send quotation HA-RFQ-2026-088 by 30 Nov 2026 (E045, C032).",
+      "Keep the final terms: EUR 13.45 average per piece, raw material index, 2% productivity in years 2-3, EUR 186,000 tooling (50% at PPAP, 50% amortised over first 300,000 pieces), +/- 3% currency band, 90 days net, Kalinga Special Steels (E045)."
+    ],
+    "openIssues": [
+      "Rohit will send the quotation Monday 08:00 CET once approved (E045).",
+      "Hartmann's target remains EUR 12.90 average with 3% productivity, while the final draft is EUR 13.45 with 2% productivity (E040, E045).",
+      "Hartmann is checking internally on 50% tooling payment at PPAP and a +/- 3% currency band (E040)."
+    ],
+    "talkingPoints": [
+      "Approve and send quotation HA-RFQ-2026-088; linked task TK001 covers the approval and send (E045, TK001).",
+      "Confirm the final commercial terms: EUR 13.45 average per piece, six part numbers, 310,000 pcs/yr, FCA Mundra (E045).",
+      "Hartmann will issue the nomination letter by 18 December if everything fits (E040)."
+    ],
+    "access": "business",
+    "relatedIds": [
+      "E045",
+      "E040",
+      "E027",
+      "E028",
+      "TK001"
+    ],
+    "eventId": "C032"
+  },
+  {
+    "id": "BG002",
+    "headline": "Union meeting (round 3) - Chakan",
+    "history": [
+      "Union meeting (round 3) - Chakan is scheduled for 4 Dec 2026 at 15:00-16:30 IST (C034).",
+      "The curated record is sanitised to title, schedule and internal attendees Meenakshi Iyer and Prakash Kulkarni only (C034).",
+      "Commercial settlement details, pay figures, negotiation notes and external attendee details are not copied (C034).",
+      "Sanitised safety incident findings from E031 are linked to the meeting record (E031)."
+    ],
+    "commitments": [
+      "Render C034 only in the CEO workspace with the CEO-only badge; no agenda or decision detail is copied (C034).",
+      "Keep E031 as the related sanitised safety record only (E031)."
+    ],
+    "openIssues": [
+      "Commercial settlement details are excluded from the curated briefing (C034).",
+      "Union negotiation positions are excluded from the curated briefing (C034)."
+    ],
+    "talkingPoints": [
+      "C034 appears in Calendar with CEO-only marking as Union meeting - Round 3 (C034).",
+      "Sanitised safety incident E031 is the only related safety record (E031)."
+    ],
+    "access": "ceo-only",
+    "relatedIds": [
+      "E031",
+      "E020"
+    ],
+    "eventId": "C034"
+  },
+  {
+    "id": "BG003",
+    "headline": "TP-6 incident - enquiry findings",
+    "history": [
+      "TP-6 hand injury at Trimming Press TP-6 on 19 Nov 2026: light-curtain bypass key found ON after die change (E020).",
+      "Enquiry findings record that the B-shift supervisor knew the curtain was bypassed and the operator had no documented trimming-press training (E031).",
+      "Monthly light-curtain functional test due 10 Nov was not done, and bypass was possible without the supervisor key on TP-2, TP-9 and TP-11 (E031).",
+      "Curated records keep sanitised safety facts only; injured worker identity and health details are not copied (E020, E031)."
+    ],
+    "commitments": [
+      "Review the sanitised TP-6 enquiry findings and press-safety actions (E031, E020).",
+      "Keep the TP-6 record CEO-only (E031)."
+    ],
+    "openIssues": [
+      "Full incident details are not in curated data; private details are omitted (E031)."
+    ],
+    "talkingPoints": [
+      "TP-6 sanitised safety incident facts: E020 and E031, CEO-only (E020, E031).",
+      "Press-safety controls are covered by the approved Press safety procedures SOP (E031)."
+    ],
+    "access": "ceo-only",
+    "relatedIds": [
+      "E020",
+      "E031"
+    ],
+    "eventId": null
+  },
+  {
+    "id": "BG004",
+    "eventId": "C027",
+    "headline": "Vajra Motors process audit - Chakan, 26 Nov 2026",
+    "history": [
+      "Vajra raised QPR/PTP/26/1187 after three steering knuckles VM-SK-4471 (heat code H2610-417) showed linear crack indications at the steering arm radius in MPI audit; line stoppage 18:40-22:10 on 14 Nov cost 46 vehicles (E004).",
+      "On the 16 Nov escalation call, Vajra reported 430 pieces already consumed, 62 vehicles held in yard and 153 vehicles dispatched to dealers; sorting at Pithampur and a full 8D by 24 Nov were required (M2).",
+      "Vajra's closing audit summary for 26 Nov scored Aravali 81/100, conditionally approved, with two major non-conformities: die-life interlock only on FL-2 with FL-3 finisher die KT-CS-3105-FIN-03 over its life limit, and Level 2 MPI certificates expired for 2 of 9 operators (E042)."
+    ],
+    "commitments": [
+      "Submit the corrective action plan within 7 days, by 3 Dec 2026 (E042).",
+      "Vajra will re-audit within 45 days (E042).",
+      "Vajra required a containment action report by 17 Nov 10:00, 100% sorting at Pithampur, and an 8D report by 24 Nov (E004, M2)."
+    ],
+    "openIssues": [
+      "NC-1 is open: hard stroke-counter interlock is implemented only on FL-2; FL-1 and FL-3 remain on manual registers, and FL-3 finisher die KT-CS-3105-FIN-03 was observed beyond its life limit (E042).",
+      "NC-2 is open: Level 2 certificates of 2 of 9 MPI operators had expired and there was no system to block deployment of uncertified operators (E042).",
+      "Vajra's Product Safety Committee was to decide on field action for the 153 dispatched vehicles; no decision was available on the 16 Nov call (M2).",
+      "Vajra's Prahar 2825 knuckle sourcing committee meets on 10 Dec; Arvind said what happens before the audit affects that decision (M2)."
+    ],
+    "talkingPoints": [
+      "Audit result is 81/100 conditionally approved; corrective action plan is due by 3 Dec and re-audit within 45 days (E042).",
+      "Explain why die-life interlock is only on FL-2 and how over-life risk on FL-1 and FL-3 is controlled (E042).",
+      "Confirm MPI operator certification controls after 2 of 9 Level 2 certificates expired (E042).",
+      "QPR 1187 concerns VM-SK-4471 steering knuckles from heat H2610-417; 153 vehicles were in the field at the time of the 16 Nov escalation call (E004, M2)."
+    ],
+    "access": "business",
+    "relatedIds": [
+      "E042",
+      "E004",
+      "M2"
+    ]
+  },
+  {
+    "id": "BG005",
+    "eventId": "C036",
+    "headline": "Vajra Motors commercial review - 30 Nov 2026",
+    "history": [
+      "Rs 4.20 Cr is pending from Vajra (RK_VAJRA_PAYMENT, DT_VAJRA_PAY).",
+      "The corrective action plan for NC-1 and NC-2 is due 3 Dec 2026 (E042, TK003).",
+      "Vajra audit closure evidence on major NCs is due 7 Dec 2026 (TK011).",
+      "Vajra's Prahar 2825 knuckle sourcing committee meets on 10 Dec (M2, WA:dm_arvind)."
+    ],
+    "commitments": [],
+    "openIssues": [],
+    "talkingPoints": [],
+    "access": "business",
+    "sample": true,
+    "label": "Sample",
+    "relatedIds": [
+      "RK_VAJRA_PAYMENT",
+      "DT_VAJRA_PAY",
+      "E042",
+      "TK003",
+      "TK011",
+      "M2",
+      "WA:dm_arvind"
+    ]
+  }
+]

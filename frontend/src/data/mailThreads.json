@@ -1,0 +1,443 @@
+[
+  {
+    "id": "MT_FL2_PM",
+    "threadId": "T-FL2-PM",
+    "subject": "FL-2 clutch-brake unit PM overdue",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "prakash",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "maintenance",
+      "FL-2"
+    ],
+    "alert": null,
+    "summary": [
+      "FL-2 clutch-brake unit PM overdue - need 16 hour shuttering",
+      "Re: FL-2 clutch-brake unit PM overdue - need 16 hr",
+      "BREAKDOWN - FL-2 (2500T) clutch-brake unit failure",
+      "Quotation HPI/Q/2611/044 - FL-2 clutch-brake spare",
+      "FL-2 breakdown - recovery plan and cost approval",
+      "FL-2 RESTORED - 22 Nov, 14:10"
+    ],
+    "businessImpact": [
+      "FL-2 production line at risk",
+      "2500 t/month production impacted",
+      "Recovery plan approval needed"
+    ],
+    "actionRequired": "Approve PM schedule and spare part procurement",
+    "suggestedReply": "Prakash, please confirm the FL-2 clutch-brake PM slot and share the revised schedule.",
+    "relatedIds": [
+      "E001",
+      "E002",
+      "E006",
+      "E011",
+      "E012",
+      "E029",
+      "WA:dm_prakash",
+      "S002",
+      "S014"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_STEEL",
+    "threadId": "T-STEEL",
+    "subject": "Price revision - alloy steel bars & billets",
+    "priority": "high",
+    "needsCeoDecision": true,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "steel",
+      "offer"
+    ],
+    "alert": "Offer assumes 2,600 t/month for 12 months [E033]. Imran Qureshi advises committing 2,000 t/month and moving 600 t/month of 20MnCr5 to Kalinga [E034]",
+    "summary": [
+      "Price revision - alloy steel bars & billets w.e.f. 1 Dec 2026",
+      "Suryadeep call summary + Kalinga comparison",
+      "Re: Price revision - final offer",
+      "Re: Price revision - final offer - my recommendation"
+    ],
+    "businessImpact": [
+      "Production cost impact Rs 1,140 Cr forging",
+      "Kalinga steel reallocation 20MnCr5",
+      "Margin protection for Q1 2027"
+    ],
+    "actionRequired": "Approve final steel price offer by 30 Nov",
+    "suggestedReply": "Imran, we will proceed with Option 1 on 2,000 t/month and move 600 t/month of 20MnCr5 to Kalinga from January. Confirm the final schedule.",
+    "relatedIds": [
+      "E003",
+      "E015",
+      "E033",
+      "E034",
+      "M3",
+      "C004",
+      "WA:dm_sunita"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_VAJRA_QPR",
+    "threadId": "T-VAJRA-QPR",
+    "subject": "QPR 1187 - Vajra Motors",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "qpr",
+      "vajra"
+    ],
+    "alert": null,
+    "summary": [
+      "QPR/PTP/26/1187 - Crack on Steering Knuckle VM-SK-4471",
+      "MoM - call on QPR 1187 (16.11.2026, 16:00)",
+      "Re: QPR/PTP/26/1187 - Containment Action Report",
+      "Thank you - and our commitments on QPR 1187",
+      "QPR 1187 - sorting closed + preliminary root cause",
+      "8D draft - QPR 1187 - need your sign-off by Tue 12",
+      "8D Report - QPR/PTP/26/1187 - Steering Knuckle VM-SK-4471",
+      "QPR 1187 - field action and commercial settlement",
+      "Process audit at Aravali Chakan, 26.11.2026 - closure"
+    ],
+    "businessImpact": [
+      "QPR 1187 steering knuckle delivery to German customer",
+      "Vajra audit compliance 81/100 score",
+      "Rs 4.20 Cr balance payment pending",
+      "Closure evidence to Pradeep Nambiar"
+    ],
+    "actionRequired": "Follow up Kothari confirmation and Rs 4.20 Cr payment",
+    "suggestedReply": "Pradeep, thank you. We will close the two major non-conformities and send the closure evidence by 7 Dec.",
+    "relatedIds": [
+      "E004",
+      "E005",
+      "E008",
+      "E021",
+      "E025",
+      "E032",
+      "E035",
+      "E039",
+      "E042",
+      "M2",
+      "C027",
+      "WA:dm_arvind",
+      "WA:dm_sunita",
+      "S019",
+      "TK003"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_FL2_BD",
+    "threadId": "T-FL2-BD",
+    "subject": "FL-2 breakdown",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "prakash",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "breakdown",
+      "FL-2"
+    ],
+    "alert": "FL-2 production line stopped; 2500 t/month at risk",
+    "summary": [
+      "BREAKDOWN - FL-2 (2500T) clutch-brake unit failure",
+      "Quotation HPI/Q/2611/044 - FL-2 clutch-brake spare",
+      "FL-2 breakdown - recovery plan and cost approval",
+      "FL-2 RESTORED - 22 Nov, 14:10"
+    ],
+    "businessImpact": [
+      "FL-2 production line stopped",
+      "2500 t/month production at risk",
+      "Recovery and cost approval pending"
+    ],
+    "actionRequired": "Approve recovery plan and spare part procurement",
+    "suggestedReply": "Prakash, please proceed with the recovery plan and spare procurement for the FL-2 clutch-brake unit.",
+    "relatedIds": [
+      "E006",
+      "E011",
+      "E012",
+      "E029"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_KESTREL",
+    "threadId": "T-KESTREL",
+    "subject": "KT-SA-5520 stub axle - supply risk",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "karthik",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "supply",
+      "kestrel"
+    ],
+    "alert": "Stub axle supply risk; premium freight required",
+    "summary": [
+      "KT-SA-5520 stub axle - supply risk, need day-wise",
+      "KT-SA-5520 - premium freight debit intimation"
+    ],
+    "businessImpact": [
+      "FL-2 line dependent on stub axle supply",
+      "Premium freight cost if delay",
+      "Production scheduling risk"
+    ],
+    "actionRequired": "Confirm supplier delivery timeline and freight options",
+    "suggestedReply": "Karthik, please confirm the day-wise KT-SA-5520 stub axle delivery plan and freight impact.",
+    "relatedIds": [
+      "E009",
+      "E030"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_TRAVEL",
+    "threadId": "T-TRAVEL-1",
+    "subject": "Itinerary - Indore / Pithampur",
+    "priority": "medium",
+    "needsCeoDecision": false,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-19",
+    "labels": [
+      "travel"
+    ],
+    "alert": null,
+    "summary": [
+      "Itinerary - Indore / Pithampur, Thu 19 Nov"
+    ],
+    "businessImpact": [
+      "CMO visit to Chakan plant",
+      "Factory tour coordination"
+    ],
+    "actionRequired": "Confirm travel arrangements",
+    "suggestedReply": "Confirmed. Please keep the Indore / Pithampur travel arrangements as planned.",
+    "relatedIds": [
+      "E010"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_BANK",
+    "threadId": "T-BANK",
+    "subject": "Term loan proposal Rs. 45 Cr",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "prakash",
+    "dueDate": "2026-12-03",
+    "labels": [
+      "bank",
+      "term-loan",
+      "FL-4"
+    ],
+    "alert": "Rs 45 Cr term loan for FL-4 press project; documents received, two pending",
+    "summary": [
+      "Term loan proposal Rs. 45 Cr (FL-4) - information",
+      "DCB meeting - summary and what we owe them by Thu",
+      "Re: Term loan proposal - documents received, two pending"
+    ],
+    "businessImpact": [
+      "FL-4 press project funding Rs 45 Cr",
+      "Term loan sanction by 3 Dec 2026",
+      "Working capital for plant expansion"
+    ],
+    "actionRequired": "Review and sanction term loan documentation",
+    "suggestedReply": "Sunita, please share the pending items with DCB before 30 Nov so the 2 Dec credit committee date can hold.",
+    "relatedIds": [
+      "E013",
+      "E026",
+      "E044"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_HARTMANN_VISIT",
+    "threadId": "T-HARTMANN-VISIT",
+    "subject": "Hartmann visit programme",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "tanvi",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "hartmann",
+      "visit"
+    ],
+    "alert": null,
+    "summary": [
+      "Visit programme - 24 & 25 November 2026",
+      "Re: Visit programme - 24 & 25 November 2026",
+      "Thank you - summary of our expectations"
+    ],
+    "businessImpact": [
+      "Hartmann plant visit for quotation finalisation",
+      "PCF data collection for six RFQ parts",
+      "Consultant meeting schedule"
+    ],
+    "actionRequired": "Coordinate Hartmann visit agenda and PCF workstream",
+    "suggestedReply": "Tanvi, thank you. Please coordinate the PCF data collection with the consultant for the six RFQ parts.",
+    "relatedIds": [
+      "E017",
+      "E018",
+      "E040"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_INCIDENT",
+    "threadId": "T-INCIDENT",
+    "subject": "INCIDENT FLASH REPORT - hand injury",
+    "priority": "high",
+    "needsCeoDecision": false,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "safety",
+      "ceo-only"
+    ],
+    "alert": "Sanitised safety incident - enquiry findings under CEO-only access",
+    "summary": [
+      "INCIDENT FLASH REPORT - hand injury at Trimming Press",
+      "TP-6 incident - enquiry findings"
+    ],
+    "businessImpact": [
+      "Safety protocol compliance",
+      "TP-6 incident investigation",
+      "No injured worker identity copied (CEO-only)"
+    ],
+    "actionRequired": "Review sanitised safety incident findings per CEO-only protocol",
+    "suggestedReply": "Please keep TP-6 sealed and share the enquiry findings and press-safety actions.",
+    "relatedIds": [
+      "E020",
+      "E031",
+      "C034"
+    ],
+    "access": "ceo-only"
+  },
+  {
+    "id": "MT_TATTVA",
+    "threadId": "T-TATTVA",
+    "subject": "AI-based die life prediction - Tattva Labs",
+    "priority": "medium",
+    "needsCeoDecision": false,
+    "ownerId": "karthik",
+    "dueDate": "2026-12-15",
+    "labels": [
+      "digital",
+      "die-life",
+      "pilot"
+    ],
+    "alert": null,
+    "summary": [
+      "Demo: AI-based die life prediction - Tattva Labs",
+      "Tattva Labs - pilot proposal after today's demo"
+    ],
+    "businessImpact": [
+      "12-week pilot Rs 18 lakh fixed (50% creditable)",
+      "Die-life prediction and cold-billet/lap risk alerting on FL-2",
+      "Can start first week of January if go-ahead given by 15 Dec"
+    ],
+    "actionRequired": "Review Tattva Labs pilot proposal by 15 Dec",
+    "suggestedReply": "Karthik, thank you. Please keep the Tattva Labs pilot decision due by 15 Dec.",
+    "relatedIds": [
+      "E023",
+      "E037"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_WIFA",
+    "threadId": "T-WIFA",
+    "subject": "WIFA Annual Conclave invitation",
+    "priority": "low",
+    "needsCeoDecision": false,
+    "ownerId": "vikram",
+    "dueDate": "2026-12-11",
+    "labels": [
+      "event",
+      "conclave"
+    ],
+    "alert": null,
+    "summary": [
+      "Invitation to speak - WIFA Annual Conclave, 11 Dec"
+    ],
+    "businessImpact": [
+      "Speaking engagement at WIFA Annual Conclave",
+      "Industry forum visibility"
+    ],
+    "actionRequired": "Confirm participation or decline",
+    "suggestedReply": "Thank you for the invitation. Please share the panel details for the WIFA Annual Conclave on 11 Dec.",
+    "relatedIds": [
+      "E024"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_HARTMANN_PRICE",
+    "threadId": "T-HARTMANN-PRICE",
+    "subject": "Hartmann RFQ HA-RFQ-2026-088 - costing options",
+    "priority": "high",
+    "needsCeoDecision": true,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "hartmann",
+      "price"
+    ],
+    "alert": null,
+    "summary": [
+      "Hartmann RFQ HA-RFQ-2026-088 - costing options for six part numbers",
+      "Re: Hartmann RFQ HA-RFQ-2026-088 - costing options",
+      "Hartmann quotation - final draft for your approval"
+    ],
+    "businessImpact": [
+      "Hartmann quotation HA-RFQ-2026-088 approval",
+      "EUR 13.45 average per piece (six part numbers, 310,000 pcs/yr)",
+      "Annual value about EUR 4.17 M, FCA Mundra"
+    ],
+    "actionRequired": "Approve and send Hartmann quotation",
+    "suggestedReply": "Dear Klaus,\n\nThank you for the discussion. Please find our quotation for HA-RFQ-2026-088: six part numbers, 310,000 pcs/year, average EUR 13.45 per piece, FCA Mundra, tooling EUR 186,000, raw-material index with 2% productivity in years 2-3, currency band +/- 3%, 90 days net, Kalinga steel.\n\nRegards,\nVikram",
+    "relatedIds": [
+      "E027",
+      "E028",
+      "E045",
+      "M7",
+      "C032",
+      "TK001",
+      "WA:dm_rohit"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "MT_MPCB",
+    "threadId": "T-MPCB",
+    "subject": "MPCB consent to operate",
+    "priority": "high",
+    "needsCeoDecision": true,
+    "ownerId": "vikram",
+    "dueDate": "2026-11-30",
+    "labels": [
+      "compliance",
+      "mpcb"
+    ],
+    "alert": "MPCB Consent to Operate for Chakan expires on 30 Nov 2026",
+    "summary": [
+      "MPCB consent to operate (Chakan) - reply to query",
+      "Consent to Operate for Chakan expires on 30 Nov 2026",
+      "The renewal reply on hazardous waste annual returns needs the occupier's signature and upload on the portal by 30 Nov"
+    ],
+    "businessImpact": [
+      "MPCB Consent renewal for Chakan plant",
+      "Hazardous waste annual returns compliance",
+      "Application treated as incomplete if not uploaded by 30 Nov"
+    ],
+    "actionRequired": "Sign and upload MPCB consent renewal reply on portal by 30 Nov",
+    "suggestedReply": "Vinod, the signed renewal reply for MPCB Consent to Operate (Chakan) will be uploaded on the portal today. Please confirm the acknowledgement.",
+    "relatedIds": [
+      "E041",
+      "M6",
+      "WA:dm_deepa"
+    ],
+    "access": "business"
+  }
+]

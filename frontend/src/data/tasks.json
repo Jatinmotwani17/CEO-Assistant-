@@ -1,0 +1,469 @@
+[
+  {
+    "task_id": "TK001",
+    "title": "Approve and send Hartmann quotation HA-RFQ-2026-088",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - quotation to be sent Monday 30 Nov (E045, C032).",
+    "status": "not_started",
+    "priority": "critical",
+    "category": "Commercial",
+    "summary": "Final draft: EUR 13.45 average per piece (six part numbers, 310,000 pcs/yr), annual value about EUR 4.17 M, FCA Mundra; tooling EUR 186,000 (50% at PPAP, balance amortised over first 300,000 pieces); RM index, 2% productivity in years 2-3, currency band +/- 3%, 90 days net, Kalinga steel. Rohit will send Monday 8 AM CET once approved (E045); calendar deadline C032 is 30 Nov 09:00-09:15 IST.",
+    "sourceIds": [
+      "E045",
+      "E040",
+      "C032"
+    ],
+    "relatedIds": [
+      "E045",
+      "E040",
+      "E027",
+      "E028",
+      "M7",
+      "C032",
+      "WA:dm_rohit"
+    ],
+    "blockers": [
+      "Awaiting CEO approval to send; send time is Monday 08:00 CET."
+    ],
+    "dependsOn": [],
+    "nextStep": "Approve the suggested reply and send Hartmann quotation HA-RFQ-2026-088.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK002",
+    "title": "Sign and upload MPCB consent renewal reply for Chakan",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - MPCB renewal reply must be uploaded by the consent expiry date (E041).",
+    "status": "not_started",
+    "priority": "critical",
+    "category": "Compliance",
+    "summary": "MPCB Consent to Operate for Chakan expires on 30 Nov 2026. The renewal reply on hazardous waste annual returns needs the occupier's signature and upload on the portal by 30 Nov; otherwise the application can be treated as incomplete (E041). The physical file was sent to the Baner office.",
+    "sourceIds": [
+      "E041"
+    ],
+    "relatedIds": [
+      "E041",
+      "M6",
+      "WA:dm_deepa"
+    ],
+    "blockers": [
+      "Physical file in transit to Baner office for signature."
+    ],
+    "dependsOn": [],
+    "nextStep": "Sign the renewal reply and upload it on the MPCB portal by 30 Nov.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK003",
+    "title": "Submit Vajra corrective action plan for NC-1 and NC-2",
+    "owner": "Dr. Anjali Menon",
+    "ownerKey": "anjali",
+    "dueDate": "2026-12-03",
+    "dueDateNote": "Due 3 Dec 2026 - corrective action plan required within 7 days by 3 Dec (E042).",
+    "status": "in_progress",
+    "priority": "critical",
+    "category": "Quality",
+    "summary": "Vajra process audit on 26 Nov scored 81/100 (conditionally approved) with two major NCs: die-life interlock only on FL-2 while FL-3 finisher die KT-CS-3105-FIN-03 ran over limit (6,240 against 6,000), and expired Level 2 MPI certificates for 2 of 9 operators. Corrective action plan is due within 7 days, by 3 Dec 2026 (E042, S018).",
+    "sourceIds": [
+      "E042",
+      "S018",
+      "E035",
+      "E032"
+    ],
+    "relatedIds": [
+      "E042",
+      "S018",
+      "C027",
+      "M2",
+      "E004",
+      "TK004"
+    ],
+    "blockers": [
+      "Corrective action plan due within 7 days of the 26 Nov audit."
+    ],
+    "dependsOn": [],
+    "nextStep": "Submit the 7-day corrective action plan for the two major NCs by 3 Dec.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK004",
+    "title": "Review Vajra corrective action plan before it goes to Pradeep Nambiar",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - Vikram asked for the closure plan for both majors to be on his table Monday (WA:leadership, 26 Nov 2026).",
+    "status": "not_started",
+    "priority": "high",
+    "category": "Quality",
+    "summary": "Review Dr. Anjali Menon's corrective action plan for the two Vajra audit major NCs before it is submitted to Pradeep Nambiar. Vikram asked for the closure plan for both majors to be on his table Monday 30 Nov 2026 (WA:leadership, 26 Nov message; E042).",
+    "sourceIds": [
+      "WA:leadership",
+      "E042"
+    ],
+    "relatedIds": [
+      "WA:leadership",
+      "E042",
+      "C027",
+      "M2",
+      "E004",
+      "TK003"
+    ],
+    "blockers": [
+      "Awaiting the Vajra CAP (TK003) from Dr. Anjali Menon."
+    ],
+    "dependsOn": [
+      "TK003"
+    ],
+    "nextStep": "Review the Vajra CAP for both majors before submission to Pradeep Nambiar.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK005",
+    "title": "Decide Suryadeep final alloy steel price offer",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - Suryadeep final offer is valid till 30 Nov 2026 (E033, E034).",
+    "status": "in_progress",
+    "priority": "critical",
+    "category": "Commercial",
+    "summary": "Suryadeep final offer valid till 30 Nov 2026: Option 1 +Rs 2,400/t from 1 Dec with 45 days payment, or Option 2 +Rs 2,100/t with 30 days. Imran recommends Option 1 on 2,000 t/month (not full 2,600 t/month) and moving 600 t/month of 20MnCr5 to Kalinga from January (E033, E034).",
+    "sourceIds": [
+      "E033",
+      "E034",
+      "E015",
+      "M3"
+    ],
+    "relatedIds": [
+      "E033",
+      "E034",
+      "E015",
+      "M3"
+    ],
+    "blockers": [
+      "Offer expires 30 Nov; offer assumes 2,600 t/month while the team advises 2,000 t/month."
+    ],
+    "dependsOn": [],
+    "nextStep": "Decide the Suryadeep final steel offer; team recommends Option 1 on 2,000 t/month.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK006",
+    "title": "Send DCB pending items: Kothari confirmation and third press vendor quotation",
+    "owner": "Sunita Raghavan",
+    "ownerKey": "sunita",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - items 1 and 2 needed latest by Monday 30 Nov to keep the 2 Dec committee date (E044).",
+    "status": "blocked",
+    "priority": "critical",
+    "category": "Banking",
+    "summary": "DCB needs two pending items by Monday 30 Nov to keep the 2 Dec credit committee date: (1) confirmation mail from Vajra Motors (Mr. Kothari) on the Rs 7.3 Cr payment by 30 Nov, and (2) the third press vendor quotation (E044). This task depends on those two inputs and is not tied to arrival of the Rs 4.20 Cr Vajra balance.",
+    "sourceIds": [
+      "E044",
+      "E026",
+      "M5"
+    ],
+    "relatedIds": [
+      "E044",
+      "E026",
+      "M5",
+      "TK015",
+      "TK016"
+    ],
+    "waitingOn": [
+      "Kothari confirmation mail on Rs 7.3 Cr payment by 30 Nov",
+      "Third press vendor quotation"
+    ],
+    "blockers": [
+      "Kothari confirmation mail on the Rs 7.3 Cr payment by 30 Nov (TK015).",
+      "Third press vendor quotation (TK016)."
+    ],
+    "dependsOn": [
+      "TK015",
+      "TK016"
+    ],
+    "nextStep": "Obtain both pending inputs before the 2 Dec DCB credit committee date.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK007",
+    "title": "Confirm and send customer-neutral 8D summary to Hartmann (Lena Vogt)",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-11-27",
+    "dueDateNote": "Due 27 Nov 2026 - derived from M7 (25 Nov 2026) saying the Hartmann 8D summary is wanted 'this week'.",
+    "status": "not_started",
+    "priority": "high",
+    "category": "Quality",
+    "summary": "Hartmann asked for the customer-neutral 8D summary of the knuckle case to be sent to Lena Vogt this week (E040, M7). This task due date of 27 Nov 2026 is derived from the 'this week' wording in M7 (25 Nov 2026). Confirm whether it has already been sent and approve the customer-neutral version before sending; E035 is the separate Vajra 8D report.",
+    "sourceIds": [
+      "E040",
+      "M7"
+    ],
+    "relatedIds": [
+      "E040",
+      "M7",
+      "E035",
+      "TK001"
+    ],
+    "blockers": [
+      "No send record found in curated mail for the Hartmann 8D summary."
+    ],
+    "dependsOn": [],
+    "nextStep": "Confirm whether the customer-neutral 8D summary reached Lena Vogt; send it if not.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK008",
+    "title": "Arrange 6-hour slot for FL-3 centralised lubrication PM",
+    "owner": "Sanjay Deshmukh",
+    "ownerKey": "sanjay",
+    "dueDate": "2026-11-27",
+    "dueDateNote": "Due 27 Nov 2026 - derived from E029 (sent 22 Nov 2026) asking for 6 hours 'this week'.",
+    "status": "blocked",
+    "priority": "critical",
+    "category": "Safety",
+    "summary": "FL-3 centralised lubrication PM (PM-FL3-LUB-11) is overdue since 14 Nov 2026. E029 (sent 22 Nov 2026) asks for 6 hours 'this week' to complete the pending FL-3 PM. This task due date of 27 Nov 2026 (Friday of that week) is derived from that wording in E029 and is separate from the PM overdue date of 14 Nov 2026.",
+    "sourceIds": [
+      "E029",
+      "PM-FL3-LUB-11"
+    ],
+    "relatedIds": [
+      "E029",
+      "PM-FL3-LUB-11",
+      "RK_FL3_PM_OVERDUE",
+      "SOP-PM-DEFFERAL"
+    ],
+    "blockers": [
+      "No production slot released for the 6-hour FL-3 shutdown."
+    ],
+    "dependsOn": [],
+    "nextStep": "Agree a 6-hour FL-3 press slot with production and complete PM-FL3-LUB-11.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK009",
+    "title": "Close Kestrel premium freight debit claim",
+    "owner": "Rohit Bhatia",
+    "ownerKey": "rohit",
+    "dueDate": null,
+    "dueDateNote": "No date set - the source WA:dm_rohit (24 Nov 2026) records the agreed amount but sets no task due date.",
+    "status": "done",
+    "priority": "medium",
+    "category": "Customer",
+    "summary": "Kestrel premium freight claim settled at Rs 3.6 lakh instead of Rs 4.8 lakh on 24 Nov 2026; Gurpreet agreed as goodwill because Aravali informed Kestrel on day one, and the balance 1,300 nos went on 26 Nov (WA:dm_rohit, 24 Nov message; E030, E009).",
+    "sourceIds": [
+      "WA:dm_rohit",
+      "E030",
+      "E009"
+    ],
+    "relatedIds": [
+      "WA:dm_rohit",
+      "E030",
+      "E009"
+    ],
+    "blockers": [],
+    "dependsOn": [],
+    "nextStep": "Complete - settled at Rs 3.6 lakh on 24 Nov 2026 (proof WA:dm_rohit, 24 Nov message).",
+    "access": "business",
+    "proofSourceId": "WA:dm_rohit",
+    "completedAt": "2026-11-24T16:30:12+05:30"
+  },
+  {
+    "task_id": "TK010",
+    "title": "Send Hartmann product carbon footprint for the six RFQ parts",
+    "owner": "Tanvi Joshi",
+    "ownerKey": "tanvi",
+    "dueDate": "2026-12-11",
+    "dueDateNote": "Due 11 Dec 2026 - Hartmann expects product carbon footprint per part number by 11 December (E040).",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "Sustainability",
+    "summary": "Hartmann requires product carbon footprint per part number, cradle to gate, for all six RFQ parts by 11 Dec 2026 (E040, E018, M7). Work has started with a consultant and the 11 Dec date is achievable for all six parts (M7).",
+    "sourceIds": [
+      "E040",
+      "E018",
+      "M7"
+    ],
+    "relatedIds": [
+      "E040",
+      "E018",
+      "M7"
+    ],
+    "blockers": [],
+    "dependsOn": [],
+    "nextStep": "Send product carbon footprint per part number for the six RFQ parts by 11 Dec.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK011",
+    "title": "Send Vajra audit closure evidence on major NCs to Pradeep Nambiar",
+    "owner": "Dr. Anjali Menon",
+    "ownerKey": "anjali",
+    "dueDate": "2026-12-07",
+    "dueDateNote": "Due 7 Dec 2026 - closure evidence promised to reach Pradeep Nambiar by 7 Dec (WA:dm_arvind); Vajra re-audit within 45 days (E042).",
+    "status": "not_started",
+    "priority": "high",
+    "category": "Quality",
+    "summary": "Closure evidence on the two major audit NCs is committed to reach Pradeep Nambiar by 7 Dec 2026 (WA:dm_arvind). Vajra re-audit is within 45 days of the 26 Nov audit (E042).",
+    "sourceIds": [
+      "WA:dm_arvind",
+      "E042"
+    ],
+    "relatedIds": [
+      "WA:dm_arvind",
+      "E042",
+      "TK003"
+    ],
+    "blockers": [
+      "Depends on the Vajra corrective action plan (TK003) being completed first."
+    ],
+    "dependsOn": [
+      "TK003"
+    ],
+    "nextStep": "Send closure evidence on the two major NCs to Pradeep Nambiar by 7 Dec.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK012",
+    "title": "Submit final 8D report for QPR 1187 to Vajra Motors",
+    "owner": "Dr. Anjali Menon",
+    "ownerKey": "anjali",
+    "dueDate": "2026-11-24",
+    "dueDateNote": "Due 24 Nov 2026 - 8D report required by 24 Nov and sent 24 Nov 2026 at 13:05 IST (E004, E035).",
+    "status": "done",
+    "priority": "high",
+    "category": "Quality",
+    "summary": "Final 8D report for QPR/PTP/26/1187 (steering knuckle VM-SK-4471) was sent by Dr. Anjali Menon to Pradeep Nambiar at Vajra Motors on 24 Nov 2026 at 13:05 IST; the report records MD approval (proof: E035).",
+    "sourceIds": [
+      "E035",
+      "E032",
+      "E004"
+    ],
+    "relatedIds": [
+      "E035",
+      "E032",
+      "E004"
+    ],
+    "blockers": [],
+    "dependsOn": [],
+    "nextStep": "Complete - final 8D report sent 24 Nov 2026 at 13:05 IST (proof E035).",
+    "proofSourceId": "E035",
+    "completedAt": "2026-11-24T13:05:00+05:30",
+    "access": "business"
+  },
+  {
+    "task_id": "TK013",
+    "title": "Decide Tattva Labs die-life prediction pilot",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-12-15",
+    "dueDateNote": "Due 15 Dec 2026 - pilot go-ahead needed by 15 December to start first week of January (E037).",
+    "status": "not_started",
+    "priority": "low",
+    "category": "Digital",
+    "summary": "Tattva Labs pilot proposal: 12 weeks, Rs 18 lakh fixed (50% creditable against a rollout), die-life prediction and cold-billet/lap risk alerting on FL-2; can start first week of January if go-ahead is given by 15 Dec 2026 (E037).",
+    "sourceIds": [
+      "E037",
+      "E023",
+      "M6",
+      "C022"
+    ],
+    "relatedIds": [
+      "E037",
+      "E023",
+      "M6",
+      "C022"
+    ],
+    "blockers": [],
+    "dependsOn": [],
+    "nextStep": "Decide the Tattva Labs pilot by 15 Dec.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK014",
+    "title": "Approve machine guarding audit vendor",
+    "owner": "Prakash Kulkarni",
+    "ownerKey": "prakash",
+    "dueDate": "2026-12-01",
+    "dueDateNote": "Due 1 Dec 2026 (Tuesday) - WA:dm_prakash (27 Nov 2026) says the third quote is expected Monday 30 Nov and approval will be put up Tuesday 1 Dec.",
+    "status": "not_started",
+    "priority": "high",
+    "category": "Safety",
+    "summary": "Third-party guarding audit for Chakan and Rajkot: two quotes received (Rs 6.5 lakh and Rs 8.2 lakh for both plants). Third quote expected Monday 30 Nov 2026; approval to be put up Tuesday 1 Dec 2026 (WA:dm_prakash, 27 Nov message).",
+    "sourceIds": [
+      "WA:dm_prakash"
+    ],
+    "relatedIds": [
+      "WA:dm_prakash",
+      "RK_TP6_SAFETY",
+      "SOP-PRESS-SAFETY"
+    ],
+    "blockers": [
+      "Third press/guarding vendor quote expected Monday 30 Nov 2026."
+    ],
+    "dependsOn": [],
+    "nextStep": "Review the three quotes and put the machine guarding audit vendor up for approval on Tuesday 1 Dec.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK015",
+    "title": "Obtain Vajra (Kothari) confirmation mail on Rs 7.3 Cr payment; balance Rs 4.20 Cr pending",
+    "owner": "Sunita Raghavan",
+    "ownerKey": "sunita",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - Kothari confirmation mail and Vajra balance due 30 Nov (E044, S019, WA:dm_sunita).",
+    "status": "in_progress",
+    "priority": "critical",
+    "category": "Banking",
+    "summary": "Obtain Vajra (Kothari) confirmation mail on the Rs 7.3 Cr payment by 30 Nov; Rs 4.20 Cr of the promised amount remains pending after the Rs 3.10 Cr receipt on 27 Nov (E044, S019, WA:dm_sunita).",
+    "sourceIds": [
+      "E044",
+      "WA:dm_sunita",
+      "S019"
+    ],
+    "relatedIds": [
+      "E044",
+      "WA:dm_sunita",
+      "S019",
+      "DT_VAJRA_PAY"
+    ],
+    "blockers": [
+      "Rs 4.20 Cr balance remains pending after the Rs 3.10 Cr receipt; Kothari confirmation mail not yet received."
+    ],
+    "dependsOn": [],
+    "nextStep": "Follow up the Kothari confirmation mail and Rs 4.20 Cr Vajra balance due 30 Nov.",
+    "access": "business"
+  },
+  {
+    "task_id": "TK016",
+    "title": "Obtain third press vendor quotation for FL-4 project report",
+    "owner": "Sunita Raghavan",
+    "ownerKey": "sunita",
+    "dueDate": "2026-11-30",
+    "dueDateNote": "Due 30 Nov 2026 - third press vendor quotation needed latest by Monday 30 Nov for the DCB committee (E044).",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "Capex",
+    "summary": "DCB's FL-4 project report contains only two press vendor quotations; the third press vendor quotation is pending and needed latest by Monday 30 Nov to keep the 2 Dec credit committee date. Owner Sunita Raghavan per E044 and WA:dm_sunita.",
+    "sourceIds": [
+      "E044",
+      "WA:dm_sunita"
+    ],
+    "relatedIds": [
+      "E044",
+      "WA:dm_sunita",
+      "TK006"
+    ],
+    "blockers": [
+      "Third press vendor quotation still awaited from the press vendor."
+    ],
+    "dependsOn": [],
+    "nextStep": "Obtain the third press vendor quotation for the FL-4 project report by 30 Nov.",
+    "access": "business"
+  }
+]

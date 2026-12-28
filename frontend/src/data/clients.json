@@ -1,0 +1,160 @@
+[
+  {
+    "id": "vajra",
+    "name": "Vajra Motors Ltd.",
+    "shortName": "Vajra",
+    "relationship": "customer",
+    "aliases": [
+      "Vajra",
+      "Vajra Motors"
+    ],
+    "organisations": [
+      "Vajra Motors Ltd."
+    ],
+    "domains": [
+      "vajramotors.example"
+    ],
+    "sourceIds": [
+      "M2",
+      "C002",
+      "C027",
+      "E004",
+      "E042",
+      "S019"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "kestrel",
+    "name": "Kestrel Tractors Ltd.",
+    "shortName": "Kestrel",
+    "relationship": "customer",
+    "aliases": [
+      "Kestrel",
+      "Kestrel Tractors"
+    ],
+    "organisations": [
+      "Kestrel Tractors Ltd."
+    ],
+    "domains": [
+      "kestreltractors.example"
+    ],
+    "sourceIds": [
+      "E009",
+      "E030",
+      "TK009"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "hartmann",
+    "name": "Hartmann Antriebstechnik GmbH",
+    "shortName": "Hartmann",
+    "relationship": "customer",
+    "aliases": [
+      "Hartmann"
+    ],
+    "organisations": [
+      "Hartmann Antriebstechnik GmbH"
+    ],
+    "domains": [
+      "hartmann-antrieb.example"
+    ],
+    "sourceIds": [
+      "M7",
+      "C025",
+      "E027",
+      "E028",
+      "E045",
+      "TK001",
+      "C032"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "suryadeep",
+    "name": "Suryadeep Alloys Ltd.",
+    "shortName": "Suryadeep",
+    "relationship": "supplier",
+    "aliases": [
+      "Suryadeep"
+    ],
+    "organisations": [
+      "Suryadeep Alloys Ltd."
+    ],
+    "domains": [
+      "suryadeepalloys.example"
+    ],
+    "sourceIds": [
+      "M3",
+      "C004",
+      "E003",
+      "E015",
+      "E033",
+      "E034"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "deccan-bank",
+    "name": "Deccan Commercial Bank",
+    "shortName": "DCB",
+    "relationship": "bank",
+    "aliases": [
+      "Deccan Commercial Bank",
+      "DCB"
+    ],
+    "organisations": [
+      "Deccan Commercial Bank"
+    ],
+    "domains": [
+      "deccancb.example"
+    ],
+    "sourceIds": [
+      "M5",
+      "C016",
+      "E013",
+      "E026",
+      "E044",
+      "S019"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "tattva-labs",
+    "name": "Tattva Labs",
+    "shortName": "Tattva Labs",
+    "relationship": "vendor",
+    "aliases": [
+      "Tattva Labs"
+    ],
+    "organisations": [
+      "Tattva Labs"
+    ],
+    "domains": [
+      "tattvalabs.example"
+    ],
+    "sourceIds": [
+      "E023",
+      "E037",
+      "TK013",
+      "C022"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "bharat-driveline",
+    "name": "Bharat Driveline Systems",
+    "shortName": "Bharat Driveline",
+    "relationship": "customer",
+    "aliases": [
+      "Bharat Driveline"
+    ],
+    "organisations": [
+      "Bharat Driveline Systems"
+    ],
+    "domains": [],
+    "sourceIds": [],
+    "access": "business"
+  }
+]

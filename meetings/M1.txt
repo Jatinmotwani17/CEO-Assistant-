@@ -1,0 +1,47 @@
+Weekly Operations Review (Week 47)
+2026-11-16 09:30 IST | Boardroom, Chakan Plant + Teams (Rajkot)
+Attendees: Vikram Shekhawat, Prakash Kulkarni, Sanjay Deshmukh, Hitesh Vaghela, Dr. Anjali Menon, Rohit Bhatia, Imran Qureshi, Sunita Raghavan, Meenakshi Iyer, Ganesh Pawar
+
+[00:04] Vikram Shekhawat: Okay, let's start. Hitesh, are you able to hear us from Rajkot?
+[00:10] Hitesh Vaghela: Yes sir, audio is clear. Video is hanging a little but chalega.
+[00:16] Vikram Shekhawat: Fine. Prakash, numbers quickly, then Vajra. I want most of the time on Vajra today.
+[00:23] Prakash Kulkarni: Sure. So last week was the restart week after Diwali shutdown, we started on the 11th. Chakan forging did 880 tonnes against a plan of 1,100. That's 80 percent. Main reason is manpower. Contract labour absenteeism averaged 21 percent, on Wednesday it touched 27.
+[00:42] Meenakshi Iyer: Sir, most of the UP-Bihar batch has stayed back for Chhath. Shivneri Manpower is saying full strength only by the 23rd.
+[00:51] Vikram Shekhawat: Har saal same story hai. Last year we discussed some incentive for reporting back on time. What happened to that?
+[01:00] Meenakshi Iyer: It was discussed but not implemented, sir. I'll put up a note. My proposal is 1,500 rupees attendance incentive for contract workers who report within two days of restart, starting from the Holi shutdown.
+[01:15] Vikram Shekhawat: Send it to me by Wednesday. Hitesh, Rajkot?
+[01:20] Hitesh Vaghela: Rajkot is 96 percent of plan, sir, labour is local so no issue. Only thing, heat treatment furnace 2 burner trouble continues, we lost one shift. And Hartmann people are coming on the 24th, so we have started a 5S drive.
+[01:37] Vikram Shekhawat: Good. October closing, Prakash?
+[01:40] Prakash Kulkarni: October dispatch value was 94.6 crore against a plan of 102. FL-2 OEE was 61 percent, that is the weak one. FL-1 and FL-3 are both above 72.
+[01:52] Vikram Shekhawat: Okay. Vajra. Anjali, start from the beginning, what exactly happened.
+[01:57] Dr. Anjali Menon: On Saturday second shift, Vajra Pithampur found crack indication on three steering knuckles, part VM-SK-4471, at their sub-assembly MPI audit. Location is the arm radius. Their line stopped for three and a half hours. All three pieces are from heat code H2610-417, that lot is 1,840 pieces, dispatched between 3rd and 6th November. This morning we received the formal QPR, number 1187.
+[02:24] Vikram Shekhawat: And what is it? Is it a lap?
+[02:28] Dr. Anjali Menon: We cut one retained sample from the same lot last night. It looks like a forging lap, not a quench crack. Decarb is present inside the defect, so it happened before heat treatment. I'm fairly confident but I'd like the metallurgy report before we put it in writing.
+[02:48] Vikram Shekhawat: Sanjay, how does a lap come on a part we've been making for four years?
+[02:56] Sanjay Deshmukh: Sir, I checked the die history. The blocker die on FL-2 had done around 9,400 strokes. Our norm is 7,000. Before Diwali, Vajra schedule was up 15 percent and die shop had the replacement die still in polishing, so the shift continued with the old one.
+[03:15] Vikram Shekhawat: Who approved running 2,400 strokes over the limit?
+[03:20] Sanjay Deshmukh: Nobody formally approved it, sir. The counter is manual, in a register.
+[03:26] Vikram Shekhawat: So we don't actually know. And MPI? We do 100 percent MPI on knuckles. How did these pass?
+[03:34] Dr. Anjali Menon: That is the second escape. I'm checking the night shift MPI records for 31st October and 1st November. I have a doubt that an untrained contract operator was on the bench because of the pre-Diwali shortage. I'll confirm by tomorrow.
+[03:51] Vikram Shekhawat: Okay. Actions. What's happening at Vajra's end right now?
+[03:56] Dr. Anjali Menon: Six-member sorting team is leaving tonight by road, they will be at Pithampur by tomorrow morning. Here we are doing 100 percent re-MPI of all knuckle stock, finished and WIP. Containment report goes to Vajra by 10 AM tomorrow. 8D is due on the 24th.
+[04:15] Rohit Bhatia: Sir, one more thing. Arvind Saxena's office has asked for a call at four today. He will be on it himself. And remember the Prahar 2825 knuckle is coming up for sourcing next month. That's about 46 crore a year. This is the worst timing.
+[04:34] Vikram Shekhawat: I'll take the call. Anjali, Sanjay, Rohit, you're with me. And Deepa should book me to Indore on Thursday, I'll go and meet Arvind in person. Sanjay, the blocker die?
+[04:48] Sanjay Deshmukh: Changing today in second shift, sir. And I'll put a stroke counter with a hard stop on FL-2, electrical interlock. Two weeks.
+[04:58] Vikram Shekhawat: One week. Ganesh, you wanted to say something.
+[05:02] Ganesh Pawar: Sir, related to FL-2 only. The clutch-brake unit PM is overdue since October. I had sent a mail on 22nd October. Clutch air pressure is dropping and there is abnormal sound from the pinion side. If it fails, we are down for days, not hours.
+[05:21] Sanjay Deshmukh: Ganesh, we discussed this. There was no window. Customer schedule was at peak.
+[05:27] Ganesh Pawar: I understand, but I am putting it on record again.
+[05:33] Vikram Shekhawat: How long do you need?
+[05:36] Ganesh Pawar: Sixteen hours with the OEM engineer. Two shifts.
+[05:40] Vikram Shekhawat: Take it this Sunday, the 22nd. Sanjay, build one day of knuckle and stub axle stock before that. No more postponing.
+[05:50] Sanjay Deshmukh: Okay sir.
+[05:53] Vikram Shekhawat: Imran, steel.
+[05:55] Imran Qureshi: Suryadeep has sent a letter, 3,200 rupees a tonne increase on all alloy grades from 1st December. On our 2,600 tonnes a month from them, that is roughly 83 lakh a month. Our pass-through with Vajra resets only on 1st January, Kestrel is also quarterly. So December is fully on us.
+[06:17] Vikram Shekhawat: Set up a call with Naresh Bansal on Wednesday. And get me a comparative from Kalinga before that.
+[06:25] Imran Qureshi: Wednesday 11 AM I'll fix. Kalinga quote I already have, will send.
+[06:31] Vikram Shekhawat: Sunita?
+[06:34] Sunita Raghavan: Two things. Bank wants the term loan data by the 20th, I'm on it. Second, Vajra overdue beyond 60 days is now 11.8 crore out of total outstanding of 41.2. And with this QPR, their accounts team will get one more excuse to hold payments. CC utilisation is at 92 percent.
+[06:56] Vikram Shekhawat: I'll raise payments with Arvind on Thursday, not on today's call. Today we only listen. Rohit, Hartmann?
+[07:04] Rohit Bhatia: Visit is confirmed, 24th Rajkot, 25th Chakan. Quote is due 30th November. I'll have costing options to you by Friday.
+[07:13] Vikram Shekhawat: And board meeting is on the 27th. Sunita, Nidhi needs the pack to go by the 23rd. Okay. Anything else? No? Thank you. Anjali, stay back for five minutes.

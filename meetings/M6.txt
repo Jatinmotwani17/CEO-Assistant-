@@ -1,0 +1,38 @@
+Weekly Operations Review (Week 48)
+2026-11-23 09:30 IST | Boardroom, Chakan Plant
+Attendees: Vikram Shekhawat, Prakash Kulkarni, Sanjay Deshmukh, Ganesh Pawar, Rohit Bhatia, Dr. Anjali Menon, Sunita Raghavan, Meenakshi Iyer, Karthik Subramanian
+
+[00:04] Vikram Shekhawat: Good morning. Let's go. FL-2 first.
+[00:07] Ganesh Pawar: Sir, FL-2 restarted yesterday, Sunday, at 14:10. Clutch lining kit landed Saturday morning from Busan, Hanseo engineer worked through the night. We replaced the clutch-brake linings, seals and the pinion shaft bearing. Trial strokes okay, air pressure holding at 5.5 bar.
+[00:25] Vikram Shekhawat: Total downtime?
+[00:27] Ganesh Pawar: From 02:40 on the 17th to 14:10 on the 22nd. About 131 hours, five and a half days.
+[00:36] Vikram Shekhawat: For a sixteen-hour PM we didn't do in October. What did it cost us, Prakash?
+[00:43] Prakash Kulkarni: Around 320 tonnes of forging lost on FL-2. Spares and air freight 27.4 lakh. Sahyadri job work and FL-3 overtime about 19 lakh extra. Plus whatever Kestrel debits.
+[00:55] Vikram Shekhawat: I want a one-page note on this for the board. Not to blame anyone. But I want PM compliance reported every Monday in this meeting from now. Sanjay, Ganesh, both of you.
+[01:09] Sanjay Deshmukh: Yes sir.
+[01:12] Vikram Shekhawat: Kestrel.
+[01:15] Rohit Bhatia: Schedule was 4,200 stub axles by today. We've delivered 2,900. Balance 1,300 will go by the 26th. Gurpreet is saying they had to run their line with express trucks and they'll debit premium freight, some 4.8 lakh. He's sent a mail.
+[01:32] Prakash Kulkarni: One issue there. Sahyadri delivered 1,800 forgings, but 140 were rejected at our incoming for underfill.
+[01:40] Vikram Shekhawat: Deduct from their bill. Rohit, negotiate Kestrel's freight, don't fight it. We were at fault. Vajra, Anjali.
+[01:48] Dr. Anjali Menon: Sorting is closed. Out of 1,410 pieces at Pithampur, 17 were found with indication. In the 62 yard vehicles, one knuckle was suspect and was replaced. Here at Chakan, re-MPI of 3,260 pieces of other lots, zero found. So it is confined to that heat code, which matches the die theory.
+[02:10] Vikram Shekhawat: Root cause?
+[02:12] Dr. Anjali Menon: Occurrence: blocker die ran to about 9,400 strokes against a limit of 7,000, with wear at the arm radius, combined with billet temperature going below 1,150 on FL-2 because one induction coil was weak. Low temperature plus worn radius gives the lap. Detection: on the night shifts of 31st October and 1st November, MPI was done by a contract operator who was not Level 2 certified, and the UV light intensity log was not filled.
+[02:43] Vikram Shekhawat: Pradeep said he'll reject retraining as a root cause.
+[02:48] Dr. Anjali Menon: We're not giving that. Corrective actions are systemic. Stroke counter with hard interlock, already installed on FL-2 on Saturday. Pyrometer with auto-reject for cold billets. MPI only by certified permanent operators with a skill matrix displayed. And a second-stage MPI audit, 10 percent, by QA. Draft 8D is ready, I'll send it to you tonight, I need your sign-off by tomorrow noon.
+[03:14] Vikram Shekhawat: Send it. And the 153 vehicles?
+[03:18] Rohit Bhatia: No formal decision yet from their safety committee. Arvind sir said this week.
+[03:24] Vikram Shekhawat: Audit on Thursday. Sanjay, are we ready?
+[03:28] Sanjay Deshmukh: Die management register is digitised for FL-2. FL-1 and FL-3 will be done by Wednesday. Housekeeping is going on.
+[03:37] Meenakshi Iyer: Sir, on manpower, absenteeism is down to 12 percent. On the accident, enquiry is complete. The bypass key was left in the trimming press by the setter during die change, and supervisor Sachin More knew and allowed the shift to run. He is suspended pending enquiry. Statutory accident report was filed on the 20th. And Sanjay's audit found bypass possible on 3 more presses out of 14.
+[04:05] Vikram Shekhawat: Three more. Prakash, all keys to be removed and kept with the shift in-charge under lock, today. And I want a third-party guarding audit, get me quotes.
+[04:17] Prakash Kulkarni: Will do.
+[04:20] Vikram Shekhawat: Hartmann.
+[04:23] Rohit Bhatia: Klaus and Lena land in Rajkot tonight. Tomorrow Rajkot plant, Hitesh is hosting. Wednesday Chakan, plant round in the morning, commercial discussion at 2. Sir, on the price. Sunita and I are not aligned. I want to go at 13.20 euros average. Their target will be under 13.
+[04:43] Sunita Raghavan: At 13.20, with steel going up and 90 days credit, EBITDA is under 14 percent. My floor is 13.85. I've sent the working.
+[04:53] Vikram Shekhawat: We're not settling it here. Both of you, my office at 5 today. Nidhi isn't here, but the board pack. Sunita?
+[05:03] Sunita Raghavan: It was due today. It'll go tomorrow evening, I'm waiting for the Vajra note and the capex annexure.
+[05:11] Vikram Shekhawat: Tomorrow, final. Prakash, anything else?
+[05:14] Prakash Kulkarni: MPCB consent to operate expires 30th November. Renewal application is in since 9th October, but there's a query on hazardous waste returns. Vinod is preparing the reply, it will need your signature.
+[05:28] Vikram Shekhawat: Get it to me by Thursday. Karthik?
+[05:32] Karthik Subramanian: Tattva Labs demo on die-life prediction is tomorrow at 4. Given what just happened it's quite relevant, sir.
+[05:41] Vikram Shekhawat: I'll be in the board pack review. You and Sanjay attend, give me a one-pager. Okay, thank you all.

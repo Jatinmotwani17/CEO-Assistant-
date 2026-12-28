@@ -1,0 +1,235 @@
+{
+  "meeting_id": "M2",
+  "title": "Vajra Motors - Quality Escalation Call (QPR/PTP/26/1187)",
+  "start": "2026-11-16T16:00:00+05:30",
+  "transcript_duration_min": 5.1,
+  "location": "Teams",
+  "source": "Teams recording, auto-transcribed",
+  "language": "en-IN",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Dr. Anjali Menon",
+      "title": "Head - Quality",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Rohit Bhatia",
+      "title": "Head - Sales & Marketing",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sanjay Deshmukh",
+      "title": "Plant Head - Chakan",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Arvind Saxena",
+      "title": "Sr. General Manager - Purchase",
+      "organisation": "Vajra Motors Ltd."
+    },
+    {
+      "name": "Pradeep Nambiar",
+      "title": "Head - Supplier Quality Assurance, Pithampur",
+      "organisation": "Vajra Motors Ltd."
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M2-001",
+      "start_sec": 4.0,
+      "end_sec": 23.2,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Vikram, good afternoon. I'll be direct because I have ten minutes before my own review. This is a safety part. A knuckle crack is not a dimension issue, it's not a rust issue. I had to explain a line stoppage to my plant head on a Saturday night."
+    },
+    {
+      "seg_id": "M2-002",
+      "start_sec": 24.4,
+      "end_sec": 36.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Arvind, I understand completely, and first of all I'm sorry for the trouble this has caused your team. We are treating it at the highest level. I'm on this personally."
+    },
+    {
+      "seg_id": "M2-003",
+      "start_sec": 37.6,
+      "end_sec": 39.6,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Pradeep, give them the facts."
+    },
+    {
+      "seg_id": "M2-004",
+      "start_sec": 40.8,
+      "end_sec": 70.4,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "So, Saturday 14th, B shift, our knuckle sub-assembly MPI audit found three pieces with linear indication at the steering arm radius. All three heat code H2610-417. Line was stopped at 6:40 PM and restarted at 10:10 PM with an older lot. Three and a half hours, 46 vehicles lost. Now the stock position. From that lot of 1,840, we have 1,100 in stores and 310 at line-side. All quarantined. 430 pieces are already consumed."
+    },
+    {
+      "seg_id": "M2-005",
+      "start_sec": 71.6,
+      "end_sec": 74.0,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Pradeep, 430 consumed means 215 vehicles?"
+    },
+    {
+      "seg_id": "M2-006",
+      "start_sec": 75.2,
+      "end_sec": 82.8,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Correct. 62 vehicles are still in our yard, we are holding them. 153 have already been dispatched to dealers."
+    },
+    {
+      "seg_id": "M2-007",
+      "start_sec": 84.0,
+      "end_sec": 89.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Okay. That's... okay. What do you need from us for the yard vehicles?"
+    },
+    {
+      "seg_id": "M2-008",
+      "start_sec": 90.4,
+      "end_sec": 106.4,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Your team does MPI on the 62 vehicles in fitted condition, with our quality engineer. For the 153 in the field, our product safety committee will decide. Could be nothing, could be a service campaign. I can't tell you today."
+    },
+    {
+      "seg_id": "M2-009",
+      "start_sec": 107.6,
+      "end_sec": 117.2,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "And Vikram, if it becomes a campaign, the cost is a different conversation altogether. I'm telling you now so there is no surprise later."
+    },
+    {
+      "seg_id": "M2-010",
+      "start_sec": 118.4,
+      "end_sec": 119.9,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Understood."
+    },
+    {
+      "seg_id": "M2-011",
+      "start_sec": 121.1,
+      "end_sec": 150.7,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Requirements from our side. One, sorting team at Pithampur tomorrow first shift. Two, every OK piece gets a green paint dot and a signed MPI certificate, lot-wise. Three, all fresh supplies 100 percent MPI certified until further notice. Four, containment report tomorrow 10 AM. Five, full 8D by 24th November. Six, we will do a process audit at your Chakan plant on 26th November. Forging, heat treatment, MPI, die management. My team of three."
+    },
+    {
+      "seg_id": "M2-012",
+      "start_sec": 151.9,
+      "end_sec": 167.5,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "All noted. The sorting team of six has already left, they reach by 7 AM. Preliminary finding from our side, it appears to be a forging lap from the blocker stage. I'll share the metallurgical report with the containment."
+    },
+    {
+      "seg_id": "M2-013",
+      "start_sec": 168.7,
+      "end_sec": 180.7,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "A lap means a die problem and an inspection problem both. I'll wait for your 8D, but don't give me operator retraining as the root cause. I will reject it."
+    },
+    {
+      "seg_id": "M2-014",
+      "start_sec": 181.9,
+      "end_sec": 187.9,
+      "speaker": "Sanjay Deshmukh",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "No sir, we are looking at die life control. We are putting a hard interlock."
+    },
+    {
+      "seg_id": "M2-015",
+      "start_sec": 189.1,
+      "end_sec": 201.5,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "On commercials. Line stoppage debit as per the supply agreement is 38.6 lakh. Sorting and rework at our end will be at actuals. Rohit, you'll get the debit note this week."
+    },
+    {
+      "seg_id": "M2-016",
+      "start_sec": 202.7,
+      "end_sec": 211.1,
+      "speaker": "Rohit Bhatia",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Arvind sir, can we request that the debit be kept on hold till the 8D is closed? We'd like to discuss..."
+    },
+    {
+      "seg_id": "M2-017",
+      "start_sec": 212.3,
+      "end_sec": 238.3,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Rohit, not today. Send me whatever you want in writing. Vikram, one last thing, and I'm saying this as someone who has backed Aravali for many years. The Prahar 2825 knuckle goes to our sourcing committee on 10th December. Two months ago you were the obvious choice. Today I cannot say that in the room. What happens between now and the audit will decide it."
+    },
+    {
+      "seg_id": "M2-018",
+      "start_sec": 239.5,
+      "end_sec": 249.1,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "I hear you. I'm coming to Pithampur on Thursday, I'd like half an hour with you and Pradeep. I'll bring the interim findings myself."
+    },
+    {
+      "seg_id": "M2-019",
+      "start_sec": 250.3,
+      "end_sec": 256.7,
+      "speaker": "Arvind Saxena",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "Thursday 11:30 works. Come to the plant, not the Indore office. Okay, I have to drop."
+    },
+    {
+      "seg_id": "M2-020",
+      "start_sec": 257.9,
+      "end_sec": 260.3,
+      "speaker": "Pradeep Nambiar",
+      "speaker_org": "Vajra Motors Ltd.",
+      "text": "I'll send the minutes. Thank you."
+    },
+    {
+      "seg_id": "M2-021",
+      "start_sec": 261.5,
+      "end_sec": 271.5,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Thank you, Pradeep. [external participants left the call] Okay, stay on. Anjali, 153 vehicles in the field. What's our exposure if they do a campaign?"
+    },
+    {
+      "seg_id": "M2-022",
+      "start_sec": 272.7,
+      "end_sec": 290.3,
+      "speaker": "Dr. Anjali Menon",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "If they call the vehicles to dealers for an MPI check and replace suspect parts, I'd guess 8 to 10 thousand rupees a vehicle all-in. So 12 to 15 lakh. If a knuckle actually fails in the field, it's a different order of magnitude."
+    },
+    {
+      "seg_id": "M2-023",
+      "start_sec": 291.5,
+      "end_sec": 301.9,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Rohit, check what our product liability and recall cover says. Talk to Nidhi today. Sanjay, nothing leaves the plant on that part number without Anjali's signature."
+    },
+    {
+      "seg_id": "M2-024",
+      "start_sec": 303.1,
+      "end_sec": 304.6,
+      "speaker": "Sanjay Deshmukh",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Yes sir."
+    }
+  ]
+}

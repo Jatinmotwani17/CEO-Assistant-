@@ -1,0 +1,92 @@
+[
+  {
+    "update_id": "CU01",
+    "competitor_id": "CMP-01",
+    "publishedAt": "2026-11-18",
+    "category": "Capacity",
+    "severity": "medium",
+    "headline": "Sample signal — Kaveri flags tight CV forging capacity",
+    "summary": "Sample update: Kaveri Forgeworks is signalling tight capacity for commercial-vehicle forging programmes in this fictional sample dataset.",
+    "implication": "Sample only: could tighten domestic CV forging availability if it were real; not confirmed.",
+    "action": "Treat as illustrative sample intelligence; check independently before use.",
+    "sourceHref": "/competitor-sources/cu01.html",
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CMP-01"
+    ]
+  },
+  {
+    "update_id": "CU02",
+    "competitor_id": "CMP-02",
+    "publishedAt": "2026-11-21",
+    "category": "Exports",
+    "severity": "medium",
+    "headline": "Sample signal — Vindhya promotes an export gear-blank cell",
+    "summary": "Sample update: Vindhya Drivetrain Components is promoting a dedicated gear-blank machining cell for export programmes in this fictional sample dataset.",
+    "implication": "Sample only: relevant to export gear-blank positioning; not confirmed.",
+    "action": "Use only as illustrative sample intelligence.",
+    "sourceHref": "/competitor-sources/cu02.html",
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CMP-02"
+    ]
+  },
+  {
+    "update_id": "CU03",
+    "competitor_id": "CMP-03",
+    "publishedAt": "2026-11-24",
+    "category": "Lead time",
+    "severity": "low",
+    "headline": "Sample signal — Satpura advertises shorter forging lead times",
+    "summary": "Sample update: Satpura Metallics is advertising shorter standard lead times on selected carbon-steel forgings in this fictional sample dataset.",
+    "implication": "Sample only: illustrative delivery signal, not validated pricing or capacity.",
+    "action": "Monitor as a sample watch item only.",
+    "sourceHref": "/competitor-sources/cu03.html",
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CMP-03"
+    ]
+  },
+  {
+    "update_id": "CU04",
+    "competitor_id": "CMP-01",
+    "publishedAt": "2026-11-25",
+    "category": "Sustainability",
+    "severity": "low",
+    "headline": "Sample signal — Kaveri adds solar capacity at its forging plant",
+    "summary": "Sample update: Kaveri Forgeworks says a solar power contract will cover part of its sample forging plant demand in this fictional dataset.",
+    "implication": "Sample only: illustrative supplier decarbonisation signal.",
+    "action": "Keep as a sample watch item.",
+    "sourceHref": "/competitor-sources/cu04.html",
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CMP-01"
+    ]
+  },
+  {
+    "update_id": "CU05",
+    "competitor_id": "CMP-02",
+    "publishedAt": "2026-11-27",
+    "category": "Growth",
+    "severity": "medium",
+    "headline": "Sample signal — Vindhya cites a European drivetrain enquiry",
+    "summary": "Sample update: Vindhya Drivetrain Components says a European drivetrain customer has issued a sample enquiry for gear blanks in this fictional dataset.",
+    "implication": "Sample only: no confirmed award, volume or value.",
+    "action": "Track as sample intelligence; do not cite externally.",
+    "sourceHref": "/competitor-sources/cu05.html",
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CMP-02"
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "competitor_id": "CMP-01",
+    "name": "Kaveri Forgeworks (sample)",
+    "shortName": "Kaveri",
+    "hq": "Sample location — Pune cluster",
+    "segment": "CV and tractor forgings (sample)",
+    "whyItMatters": "Fictional sample profile: comparable Indian forging supplier for commercial-vehicle and tractor programmes.",
+    "watchItems": [
+      "Capacity tightness (sample)",
+      "Solar power contract (sample)"
+    ],
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CU01",
+      "CU04"
+    ]
+  },
+  {
+    "competitor_id": "CMP-02",
+    "name": "Vindhya Drivetrain Components (sample)",
+    "shortName": "Vindhya",
+    "hq": "Sample location — Indore cluster",
+    "segment": "Forged and machined drivetrain components (sample)",
+    "whyItMatters": "Fictional sample profile: positions itself in export gear blanks and machined drivetrain parts.",
+    "watchItems": [
+      "Export gear-blank cell (sample)",
+      "European drivetrain enquiries (sample)"
+    ],
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CU02",
+      "CU05"
+    ]
+  },
+  {
+    "competitor_id": "CMP-03",
+    "name": "Satpura Metallics (sample)",
+    "shortName": "Satpura",
+    "hq": "Sample location — Nagpur cluster",
+    "segment": "Carbon-steel forgings for CV and industrial use (sample)",
+    "whyItMatters": "Fictional sample profile: low-cost domestic forging supplier used as a lead-time comparator.",
+    "watchItems": [
+      "Shorter standard lead times (sample)"
+    ],
+    "sample": true,
+    "label": "Sample",
+    "access": "business",
+    "relatedIds": [
+      "CU03"
+    ]
+  }
+]

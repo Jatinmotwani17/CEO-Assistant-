@@ -1,0 +1,191 @@
+[
+  {
+    "id": "SL1",
+    "title": "Vajra Motors knuckle crack escalation (QPR 1187)",
+    "summary": "Forging laps on one lot (heat code H2610-417, 1,840 pcs) of steering knuckle VM-SK-4471 stopped Vajra's Pithampur line for 3.5 hours on 14 Nov. Sorting found 17 of 1,410 defective plus 1 on yard vehicles. Root cause: blocker die run to 9,412 strokes against a 7,000 limit, low billet temperature, and MPI by an uncertified operator. 8D submitted 24 Nov, audit on 26 Nov scored 81/100 with 2 major NCs (conditional approval).",
+    "money": {
+      "line_stoppage_debit_lakh": 38.6,
+      "service_campaign_153_vehicles_lakh": 14.2,
+      "sorting_rework_lakh": 2.9,
+      "total_known_lakh": 55.7,
+      "possible_relief": "25% of line stoppage debit (9.65 lakh) may be revisited after re-audit; campaign cost claimable under recall cover less 5 lakh deductible"
+    },
+    "at_stake": "Prahar 2825 knuckle program, about Rs 46 Cr/year, sourcing committee 10 Dec",
+    "state_on_28_nov": "CAP due to Vajra by 3 Dec; Vikram promised closure evidence by 7 Dec; re-audit within 45 days of 26 Nov.",
+    "sources": [
+      "M1",
+      "M2",
+      "M6",
+      "E004",
+      "E005",
+      "E008",
+      "E021",
+      "E025",
+      "E032",
+      "E035",
+      "E039",
+      "E042",
+      "WA:leadership",
+      "WA:dm_arvind"
+    ]
+  },
+  {
+    "id": "SL2",
+    "title": "FL-2 press breakdown after a deferred PM",
+    "summary": "Maintenance asked for a 16-hour clutch-brake PM on 22 Oct (due 12 Oct); production deferred it. It was finally slotted for Sun 22 Nov in the 16 Nov review, but the unit failed at 02:40 on 17 Nov. Restored 14:10 on 22 Nov, 131.5 hours down.",
+    "money": {
+      "spares_and_service_lakh": 27.4,
+      "recovery_cost_lakh": 19.0,
+      "kestrel_premium_freight_lakh": 3.6,
+      "forging_lost_tonnes": 320
+    },
+    "state_on_28_nov": "PM deferment sign-off process promised by COO (draft due). FL-3 lubrication PM (due 14 Nov) and Rajkot HT furnace 2 burner PM (due 5 Nov) still overdue.",
+    "sources": [
+      "E001",
+      "E002",
+      "E006",
+      "E011",
+      "E012",
+      "E029",
+      "M1",
+      "M6",
+      "WA:dm_prakash",
+      "WA:chakan_plant",
+      "plant_data/pm_schedule.csv",
+      "plant_data/daily_production.csv"
+    ]
+  },
+  {
+    "id": "SL3",
+    "title": "Kestrel Tractors stub axle shortfall",
+    "summary": "FL-2 breakdown put the 4,200 pcs KT-SA-5520 schedule (due 23 Nov) at risk. 1,800 forgings were outsourced to Sahyadri Forge (140 rejected for underfill). 2,900 delivered by due date; balance 1,300 dispatched 26 Nov. Premium freight claim of 4.8 lakh settled at 3.6 lakh.",
+    "state_on_28_nov": "Closed.",
+    "sources": [
+      "E009",
+      "E012",
+      "E030",
+      "M6",
+      "WA:dm_rohit",
+      "WA:chakan_plant"
+    ]
+  },
+  {
+    "id": "SL4",
+    "title": "Suryadeep Alloys steel price increase",
+    "summary": "Supplier asked +3,200/t from 1 Dec on 2,600 t/month (83.2 lakh/month). Final offer: +2,400 at 45 days credit, or +2,100 at 30 days; valid till 30 Nov. Supply chain and CFO recommend option 1, commit only 2,000 t and move 600 t of 20MnCr5 to Kalinga. Hartmann separately requires Kalinga (approved mill) for its parts.",
+    "state_on_28_nov": "Decision pending with Vikram; offer expires 30 Nov. Also: lift about 1,560 t before 4 Dec because of the supplier bar mill shutdown 5-12 Dec.",
+    "sources": [
+      "E003",
+      "E015",
+      "E033",
+      "E034",
+      "M1",
+      "M3",
+      "M7",
+      "WA:leadership",
+      "WA:dm_sunita",
+      "plant_data/steel_prices.csv"
+    ]
+  },
+  {
+    "id": "SL5",
+    "title": "Hartmann export RFQ (HA-RFQ-2026-088)",
+    "summary": "Six gear blank part numbers, 310,000 pcs/year, about EUR 4.2 M/year, SOP July 2027. Customer target EUR 12.90, Turkish competitor at 13.05. Sales wanted 13.20, CFO floor 13.85; Vikram settled on 13.45 with RM index, 2% productivity, 50% tooling at PPAP, +/- 3% currency band.",
+    "state_on_28_nov": "Quote draft awaiting Vikram's approval, to be sent Mon 30 Nov 08:00 CET. Owed: customer-neutral 8D summary to Lena (\"this week\" - no evidence it was sent), PCF per part by 11 Dec, PPAP samples by end March 2027. Nomination expected by 18 Dec.",
+    "sources": [
+      "E017",
+      "E018",
+      "E027",
+      "E028",
+      "E040",
+      "E045",
+      "M6",
+      "M7",
+      "WA:dm_rohit",
+      "WA:dm_sunita"
+    ]
+  },
+  {
+    "id": "SL6",
+    "title": "Term loan for FL-4 and working capital squeeze",
+    "summary": "Rs 45 Cr term loan for the Rs 62 Cr FL-4 press line goes to DCB credit committee on 2 Dec (next slot 16 Dec). Bank concerns: Vajra concentration, Rs 11.8 Cr overdue above 60 days, DSCR 1.31 vs 1.25. Vajra promised Rs 7.3 Cr by 30 Nov; Rs 3.10 Cr arrived 27 Nov.",
+    "state_on_28_nov": "Bank still needs Kothari confirmation mail and third press vendor quote by Mon 30 Nov. Rate approved at 9.20%; 9.10% and release of Chairman PG referred to head office. Rs 4.20 Cr still due from Vajra by 30 Nov. CC utilisation about 94%.",
+    "sources": [
+      "E013",
+      "E026",
+      "E044",
+      "M5",
+      "WA:dm_sunita",
+      "WA:dm_arvind",
+      "S019",
+      "plant_data/receivables_ageing.csv"
+    ]
+  },
+  {
+    "id": "SL7",
+    "title": "TP-6 hand injury and machine guarding",
+    "summary": "On 19 Nov a contract workman lost part of a fingertip on trimming press TP-6 with the light curtain bypassed. Enquiry: setter left the bypass key in, supervisor knowingly ran the shift, operator untrained, monthly light curtain test missed. Three more presses (TP-2, TP-9, TP-11) allowed bypass.",
+    "state_on_28_nov": "Vikram to formally decide ex-gratia of Rs 3 lakh and absorption on company rolls (board supportive; he told the Chairman he will do both). Third-party guarding audit due by 27 Dec; two quotes in (6.5 and 8.2 lakh), third expected Monday.",
+    "sources": [
+      "E020",
+      "E031",
+      "E043",
+      "M4",
+      "M6",
+      "WA:leadership",
+      "WA:chakan_plant",
+      "WA:dm_prakash",
+      "WA:dm_mahendra"
+    ]
+  },
+  {
+    "id": "SL8",
+    "title": "Wage settlement with the union",
+    "summary": "Settlement expires 31 Dec. Union demand Rs 11,500 over three years; company offer Rs 7,200 (1,500 productivity-linked). Union president privately signalled a floor of 9,500. Board mandate: up to Rs 9,000 and regularisation of up to 20 contract workmen in year one.",
+    "state_on_28_nov": "Round 3 on 4 Dec. Gap between mandate and union floor is Rs 500.",
+    "sources": [
+      "M4",
+      "E031",
+      "E043",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "SL9",
+    "title": "Board meeting of 27 Nov",
+    "summary": "Board pack went a day late (24 Nov). Decisions: Q2 results approved; FL-4 approved subject to loan sanction and export order visibility; wage mandate; independent guarding audit; monthly Vajra update; quarterly PM compliance report.",
+    "sources": [
+      "E022",
+      "E036",
+      "E038",
+      "E043",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "SL10",
+    "title": "Compliance and smaller threads",
+    "summary": "MPCB consent to operate for Chakan expires 30 Nov; reply to a hazardous-waste query needs Vikram's signature and was still unsigned on 28 Nov. Attendance incentive note (18 Nov) has no recorded decision. Tattva Labs pilot proposal (Rs 18 lakh, go-ahead needed by 15 Dec). WIFA panel accepted for 11 Dec.",
+    "sources": [
+      "E041",
+      "E016",
+      "E023",
+      "E037",
+      "E024",
+      "M6",
+      "WA:dm_deepa"
+    ]
+  },
+  {
+    "id": "SL11",
+    "title": "Personal and family",
+    "summary": "Daughter's annual day on 20 Nov clashed with the union meeting and a customer call request; wedding anniversary dinner 22 Nov; puja at the plant 28 Nov; call with sister on 29 Nov about parents' 50th anniversary (14 Feb).",
+    "sources": [
+      "WA:family",
+      "WA:dm_deepa",
+      "WA:dm_mahendra",
+      "E019",
+      "calendar/events.json"
+    ]
+  }
+]

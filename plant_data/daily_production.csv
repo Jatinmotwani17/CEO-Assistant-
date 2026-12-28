@@ -1,0 +1,141 @@
+date,plant,line,plan_tonnes,actual_tonnes,attainment,oee_pct,downtime_min,rejection_pct,contract_absenteeism_pct,remarks
+2026-11-01,Chakan,FL-1,0,0,,,0,,,Weekly off
+2026-11-01,Chakan,FL-2,0,0,,,0,,,Weekly off
+2026-11-01,Chakan,FL-3,0,0,,,0,,,Weekly off
+2026-11-01,Rajkot,RJK-RR,0,0,,,0,,,Weekly off
+2026-11-01,Rajkot,RJK-HT,0,0,,,0,,,Weekly off
+2026-11-02,Chakan,FL-1,45,41.6,0.924,73.9,49,0.86,9,
+2026-11-02,Chakan,FL-2,65,53.6,0.825,61.0,113,1.31,9,
+2026-11-02,Chakan,FL-3,110,103.5,0.941,75.3,38,0.84,9,
+2026-11-02,Rajkot,RJK-RR,40,37.3,0.932,74.6,44,0.85,,
+2026-11-02,Rajkot,RJK-HT,55,51.2,0.931,74.5,45,0.66,,
+2026-11-03,Chakan,FL-1,45,41.3,0.918,73.4,53,1.18,9,
+2026-11-03,Chakan,FL-2,65,53.8,0.828,61.3,111,1.43,9,
+2026-11-03,Chakan,FL-3,110,107.1,0.974,77.9,17,1.14,9,
+2026-11-03,Rajkot,RJK-RR,40,38.8,0.97,77.6,19,0.74,,
+2026-11-03,Rajkot,RJK-HT,55,53.2,0.967,77.4,21,0.82,,
+2026-11-04,Chakan,FL-1,45,43.5,0.967,77.4,21,0.62,10,
+2026-11-04,Chakan,FL-2,65,53.1,0.817,60.5,119,1.51,10,
+2026-11-04,Chakan,FL-3,110,104.3,0.948,75.8,34,0.93,10,
+2026-11-04,Rajkot,RJK-RR,40,39.3,0.982,78.6,12,0.74,,
+2026-11-04,Rajkot,RJK-HT,55,54.4,0.989,79.1,7,1.15,,
+2026-11-05,Chakan,FL-1,45,40.6,0.902,72.2,64,0.8,11,
+2026-11-05,Chakan,FL-2,65,53.1,0.817,60.5,119,1.33,11,
+2026-11-05,Chakan,FL-3,110,103.8,0.944,75.5,36,0.75,11,
+2026-11-05,Rajkot,RJK-RR,40,39.0,0.975,78.0,16,1.13,,
+2026-11-05,Rajkot,RJK-HT,55,54.7,0.995,79.6,3,1.11,,
+2026-11-06,Chakan,FL-1,45,41.2,0.916,73.3,54,1.05,13,
+2026-11-06,Chakan,FL-2,65,55.7,0.857,63.4,93,1.46,13,
+2026-11-06,Chakan,FL-3,110,104.9,0.954,76.3,30,0.77,13,
+2026-11-06,Rajkot,RJK-RR,40,39.4,0.985,78.8,10,0.74,,
+2026-11-06,Rajkot,RJK-HT,55,53.3,0.969,77.5,20,0.76,,
+2026-11-07,Chakan,FL-1,0,0,,,0,,,Diwali shutdown
+2026-11-07,Chakan,FL-2,0,0,,,0,,,Diwali shutdown
+2026-11-07,Chakan,FL-3,0,0,,,0,,,Diwali shutdown
+2026-11-07,Rajkot,RJK-RR,0,0,,,0,,,Diwali shutdown
+2026-11-07,Rajkot,RJK-HT,0,0,,,0,,,Diwali shutdown
+2026-11-08,Chakan,FL-1,0,0,,,0,,,Diwali shutdown
+2026-11-08,Chakan,FL-2,0,0,,,0,,,Diwali shutdown
+2026-11-08,Chakan,FL-3,0,0,,,0,,,Diwali shutdown
+2026-11-08,Rajkot,RJK-RR,0,0,,,0,,,Diwali shutdown
+2026-11-08,Rajkot,RJK-HT,0,0,,,0,,,Diwali shutdown
+2026-11-09,Chakan,FL-1,0,0,,,0,,,Diwali shutdown
+2026-11-09,Chakan,FL-2,0,0,,,0,,,Diwali shutdown
+2026-11-09,Chakan,FL-3,0,0,,,0,,,Diwali shutdown
+2026-11-09,Rajkot,RJK-RR,0,0,,,0,,,Diwali shutdown
+2026-11-09,Rajkot,RJK-HT,0,0,,,0,,,Diwali shutdown
+2026-11-10,Chakan,FL-1,0,0,,,0,,,Diwali shutdown
+2026-11-10,Chakan,FL-2,0,0,,,0,,,Diwali shutdown
+2026-11-10,Chakan,FL-3,0,0,,,0,,,Diwali shutdown
+2026-11-10,Rajkot,RJK-RR,0,0,,,0,,,Diwali shutdown
+2026-11-10,Rajkot,RJK-HT,0,0,,,0,,,Diwali shutdown
+2026-11-11,Chakan,FL-1,45,31.5,0.7,56.0,194,0.92,27,Post-Diwali contract labour shortage
+2026-11-11,Chakan,FL-2,65,45.5,0.7,51.8,194,1.12,27,Post-Diwali contract labour shortage
+2026-11-11,Chakan,FL-3,110,77.0,0.7,56.0,194,0.79,27,Post-Diwali contract labour shortage
+2026-11-11,Rajkot,RJK-RR,40,38.4,0.96,76.8,26,1.07,,
+2026-11-11,Rajkot,RJK-HT,55,52.8,0.96,76.8,26,0.76,,
+2026-11-12,Chakan,FL-1,45,35.1,0.78,62.4,143,1.04,22,Post-Diwali contract labour shortage
+2026-11-12,Chakan,FL-2,65,50.7,0.78,57.7,143,1.58,22,Post-Diwali contract labour shortage
+2026-11-12,Chakan,FL-3,110,85.8,0.78,62.4,143,0.96,22,Post-Diwali contract labour shortage
+2026-11-12,Rajkot,RJK-RR,40,38.4,0.96,76.8,26,0.98,,
+2026-11-12,Rajkot,RJK-HT,55,52.8,0.96,76.8,26,0.72,,
+2026-11-13,Chakan,FL-1,45,36.9,0.82,65.6,117,0.89,20,Post-Diwali contract labour shortage
+2026-11-13,Chakan,FL-2,65,53.3,0.82,60.7,117,1.68,20,Post-Diwali contract labour shortage
+2026-11-13,Chakan,FL-3,110,90.2,0.82,65.6,117,1.19,20,Post-Diwali contract labour shortage
+2026-11-13,Rajkot,RJK-RR,40,38.4,0.96,76.8,26,0.93,,
+2026-11-13,Rajkot,RJK-HT,55,52.8,0.96,76.8,26,0.87,,
+2026-11-14,Chakan,FL-1,45,37.8,0.84,67.2,104,1.19,19,Post-Diwali contract labour shortage
+2026-11-14,Chakan,FL-2,65,54.6,0.84,62.2,104,1.43,19,Post-Diwali contract labour shortage
+2026-11-14,Chakan,FL-3,110,92.4,0.84,67.2,104,1.08,19,Post-Diwali contract labour shortage
+2026-11-14,Rajkot,RJK-RR,40,38.4,0.96,76.8,26,0.65,,
+2026-11-14,Rajkot,RJK-HT,55,52.8,0.96,76.8,26,0.76,,
+2026-11-15,Chakan,FL-1,45,38.7,0.86,68.8,91,1.09,17,Post-Diwali contract labour shortage
+2026-11-15,Chakan,FL-2,65,55.9,0.86,63.6,91,1.43,17,Post-Diwali contract labour shortage
+2026-11-15,Chakan,FL-3,110,94.6,0.86,68.8,91,1.07,17,Post-Diwali contract labour shortage
+2026-11-15,Rajkot,RJK-RR,40,38.4,0.96,76.8,26,0.86,,
+2026-11-15,Rajkot,RJK-HT,55,52.8,0.96,76.8,26,1.15,,
+2026-11-16,Chakan,FL-1,45,40.6,0.902,72.2,64,0.76,16,
+2026-11-16,Chakan,FL-2,65,52.0,0.8,59.2,130,1.49,16,Blocker die change in B shift
+2026-11-16,Chakan,FL-3,110,103.5,0.941,75.3,38,1.0,16,
+2026-11-16,Rajkot,RJK-RR,40,38.5,0.963,77.0,24,1.02,,
+2026-11-16,Rajkot,RJK-HT,55,54.2,0.985,78.8,10,0.79,,
+2026-11-17,Chakan,FL-1,45,40.6,0.902,72.2,64,0.75,15,
+2026-11-17,Chakan,FL-2,65,5.0,0.077,5.7,1196,1.31,15,BREAKDOWN 02:40 clutch-brake unit
+2026-11-17,Chakan,FL-3,110,107.7,0.979,78.3,14,1.17,15,
+2026-11-17,Rajkot,RJK-RR,40,39.1,0.978,78.2,14,0.71,,
+2026-11-17,Rajkot,RJK-HT,55,54.7,0.995,79.6,3,0.68,,
+2026-11-18,Chakan,FL-1,45,40.9,0.909,72.7,59,1.07,14,
+2026-11-18,Chakan,FL-2,65,0,0.0,0.0,1296,,14,"BREAKDOWN clutch-brake unit, awaiting spares"
+2026-11-18,Chakan,FL-3,110,118.8,1.08,86.4,0,0.81,14,Overtime; VM-SK-4471 shifted from FL-2
+2026-11-18,Rajkot,RJK-RR,40,38.3,0.957,76.6,28,0.76,,
+2026-11-18,Rajkot,RJK-HT,55,51.2,0.931,74.5,45,0.67,,
+2026-11-19,Chakan,FL-1,45,40.7,0.904,72.3,62,0.61,13,
+2026-11-19,Chakan,FL-2,65,0,0.0,0.0,1296,,13,"BREAKDOWN clutch-brake unit, awaiting spares"
+2026-11-19,Chakan,FL-3,110,118.8,1.08,86.4,0,0.63,13,Overtime; VM-SK-4471 shifted from FL-2
+2026-11-19,Rajkot,RJK-RR,40,37.7,0.943,75.4,37,0.91,,
+2026-11-19,Rajkot,RJK-HT,55,53.0,0.964,77.1,23,1.07,,
+2026-11-20,Chakan,FL-1,45,43.1,0.958,76.6,27,0.92,13,
+2026-11-20,Chakan,FL-2,65,0,0.0,0.0,1296,,13,"BREAKDOWN clutch-brake unit, awaiting spares"
+2026-11-20,Chakan,FL-3,110,118.8,1.08,86.4,0,0.94,13,Overtime; VM-SK-4471 shifted from FL-2
+2026-11-20,Rajkot,RJK-RR,40,37.2,0.93,74.4,45,0.64,,
+2026-11-20,Rajkot,RJK-HT,55,54.4,0.989,79.1,7,1.15,,
+2026-11-21,Chakan,FL-1,45,41.6,0.924,73.9,49,1.12,12,
+2026-11-21,Chakan,FL-2,65,0,0.0,0.0,1296,,12,"BREAKDOWN clutch-brake unit, awaiting spares"
+2026-11-21,Chakan,FL-3,110,118.8,1.08,86.4,0,1.13,12,Overtime; VM-SK-4471 shifted from FL-2
+2026-11-21,Rajkot,RJK-RR,40,37.9,0.948,75.8,34,0.64,,
+2026-11-21,Rajkot,RJK-HT,55,51.6,0.938,75.0,40,0.65,,
+2026-11-22,Chakan,FL-1,0,0,,,0,,,Weekly off
+2026-11-22,Chakan,FL-2,0,18.0,,,0,1.13,,Restarted 14:10 after clutch-brake repair (unplanned Sunday running)
+2026-11-22,Chakan,FL-3,0,0,,,0,,,Weekly off
+2026-11-22,Rajkot,RJK-RR,0,0,,,0,,,Weekly off
+2026-11-22,Rajkot,RJK-HT,0,0,,,0,,,Weekly off
+2026-11-23,Chakan,FL-1,45,42.2,0.938,75.0,40,0.74,12,
+2026-11-23,Chakan,FL-2,65,61.4,0.945,69.9,36,1.42,12,
+2026-11-23,Chakan,FL-3,110,103.8,0.944,75.5,36,1.06,12,
+2026-11-23,Rajkot,RJK-RR,40,38.9,0.972,77.8,18,1.19,,
+2026-11-23,Rajkot,RJK-HT,55,51.5,0.936,74.9,41,0.89,,
+2026-11-24,Chakan,FL-1,45,42.3,0.94,75.2,39,1.17,11,
+2026-11-24,Chakan,FL-2,65,59.8,0.92,68.1,52,1.31,11,
+2026-11-24,Chakan,FL-3,110,101.7,0.925,74.0,49,1.11,11,
+2026-11-24,Rajkot,RJK-RR,40,38.6,0.965,77.2,23,0.68,,
+2026-11-24,Rajkot,RJK-HT,55,54.9,0.998,79.8,1,0.67,,
+2026-11-25,Chakan,FL-1,45,42.0,0.933,74.6,43,1.07,11,
+2026-11-25,Chakan,FL-2,65,61.2,0.942,69.7,38,1.36,11,
+2026-11-25,Chakan,FL-3,110,104.0,0.945,75.6,36,1.06,11,
+2026-11-25,Rajkot,RJK-RR,40,37.4,0.935,74.8,42,1.07,,
+2026-11-25,Rajkot,RJK-HT,55,54.2,0.985,78.8,10,0.89,,
+2026-11-26,Chakan,FL-1,45,40.9,0.909,72.7,59,0.75,10,
+2026-11-26,Chakan,FL-2,65,61.1,0.94,69.6,39,1.2,10,
+2026-11-26,Chakan,FL-3,110,93.5,0.85,68.0,97,0.61,10,Customer audit; die change C shift
+2026-11-26,Rajkot,RJK-RR,40,37.5,0.938,75.0,40,0.88,,
+2026-11-26,Rajkot,RJK-HT,55,52.9,0.962,77.0,25,0.77,,
+2026-11-27,Chakan,FL-1,45,42.2,0.938,75.0,40,1.02,10,
+2026-11-27,Chakan,FL-2,65,61.5,0.946,70.0,35,1.68,10,
+2026-11-27,Chakan,FL-3,110,100.7,0.915,73.2,55,1.01,10,
+2026-11-27,Rajkot,RJK-RR,40,37.3,0.932,74.6,44,0.76,,
+2026-11-27,Rajkot,RJK-HT,55,53.0,0.964,77.1,23,0.64,,
+2026-11-28,Chakan,FL-1,45,43.0,0.956,76.5,29,1.13,9,
+2026-11-28,Chakan,FL-2,65,60.8,0.935,69.2,42,1.46,9,
+2026-11-28,Chakan,FL-3,110,103.7,0.943,75.4,37,1.07,9,
+2026-11-28,Rajkot,RJK-RR,40,38.8,0.97,77.6,19,0.85,,
+2026-11-28,Rajkot,RJK-HT,55,53.8,0.978,78.2,14,1.14,,

@@ -1,0 +1,212 @@
+{
+  "meeting_id": "M5",
+  "title": "Deccan Commercial Bank - Term Loan Discussion (FL-4 project)",
+  "start": "2026-11-21T10:30:00+05:30",
+  "transcript_duration_min": 4.3,
+  "location": "MD's office, Corporate Office, Baner (Pune)",
+  "source": "Phone voice recorder, transcribed",
+  "language": "en-IN",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sunita Raghavan",
+      "title": "Chief Financial Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Abhishek Rao",
+      "title": "AVP - Corporate Banking",
+      "organisation": "Deccan Commercial Bank"
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M5-001",
+      "start_sec": 4.0,
+      "end_sec": 14.4,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "Thank you for making time on a Saturday, sir. I wanted to do this in person before the proposal goes to credit committee on 2nd December."
+    },
+    {
+      "seg_id": "M5-002",
+      "start_sec": 15.6,
+      "end_sec": 18.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Of course. Tell me where we stand."
+    },
+    {
+      "seg_id": "M5-003",
+      "start_sec": 19.6,
+      "end_sec": 38.0,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "The proposal is a term loan of 45 crore against project cost of 62 crore for the 6,300 tonne line, FL-4. Seven-year tenor, one year moratorium. Internally my zonal head is supportive. But three points will come up in committee and I want to be ready."
+    },
+    {
+      "seg_id": "M5-004",
+      "start_sec": 39.2,
+      "end_sec": 40.7,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Go ahead."
+    },
+    {
+      "seg_id": "M5-005",
+      "start_sec": 41.9,
+      "end_sec": 56.3,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "One, customer concentration. Vajra Motors is 34 percent of revenue. And sir, frankly, market mein baat hai that there's a quality issue going on with them. I got a call from my own zonal office asking."
+    },
+    {
+      "seg_id": "M5-006",
+      "start_sec": 57.5,
+      "end_sec": 84.3,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "News travels fast. Yes, there is an issue on one lot of one part. It's contained, the 8D goes on the 24th, and they're auditing us on the 26th. I'd rather you hear it from me. And that concentration is exactly why we want FL-4. It lets us do larger export parts. We're in final discussions with a German customer for about 4.2 million euros a year."
+    },
+    {
+      "seg_id": "M5-007",
+      "start_sec": 85.5,
+      "end_sec": 91.9,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "If there's an LOI or nomination letter, even an email, it would help my note enormously."
+    },
+    {
+      "seg_id": "M5-008",
+      "start_sec": 93.1,
+      "end_sec": 101.5,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Nomination will be by 18th December at best. Before the 2nd I can give you the RFQ and the visit correspondence."
+    },
+    {
+      "seg_id": "M5-009",
+      "start_sec": 102.7,
+      "end_sec": 115.5,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "That works. Two, receivables. Vajra overdue above 60 days, 11.8 crore. Committee will ask why we should fund capex when working capital is stretched. CC utilisation is 92 percent on 85 crore."
+    },
+    {
+      "seg_id": "M5-010",
+      "start_sec": 116.7,
+      "end_sec": 129.5,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Abhishek, the overdue is not a dispute, it's their quarter-end cash management. 7.3 crore of that is promised by 30th November. I have it in writing from their accounts head, Mr. Kothari."
+    },
+    {
+      "seg_id": "M5-011",
+      "start_sec": 130.7,
+      "end_sec": 144.3,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "Please share that mail. Also sir, have you considered TReDS or our own sales bill discounting for Vajra invoices? We can do it at around 8.4 percent, non-recourse if Vajra accepts on the platform."
+    },
+    {
+      "seg_id": "M5-012",
+      "start_sec": 145.5,
+      "end_sec": 152.3,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Vajra has been reluctant to accept on TReDS for vendors our size. But I'll push it again."
+    },
+    {
+      "seg_id": "M5-013",
+      "start_sec": 153.5,
+      "end_sec": 165.1,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "Three, covenants. DSCR is 1.31 against covenant of 1.25. With the new loan and Q2 EBITDA at 13.9 percent, it's thin. We'll need Q2 limited review numbers, not provisional."
+    },
+    {
+      "seg_id": "M5-014",
+      "start_sec": 166.3,
+      "end_sec": 173.5,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Limited review will be signed on the 27th, after the board meeting. You'll have it the same evening."
+    },
+    {
+      "seg_id": "M5-015",
+      "start_sec": 174.7,
+      "end_sec": 191.5,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "Okay. So my list. Q2 limited review results. Stock and book debts statement for October. Vajra ageing with that confirmation mail. FL-4 project report with the three press vendor quotes. And continuation of personal guarantee, sir, of yourself and Mr. Mahendra Shekhawat."
+    },
+    {
+      "seg_id": "M5-016",
+      "start_sec": 192.7,
+      "end_sec": 202.7,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Abhishek, on the PG. We've been with DCB for nineteen years. My father is 74. I'd like his guarantee released on this facility. Mine continues."
+    },
+    {
+      "seg_id": "M5-017",
+      "start_sec": 203.9,
+      "end_sec": 210.7,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "I'll put it up, sir, but I can't promise. Committee is conservative on promoter guarantees right now."
+    },
+    {
+      "seg_id": "M5-018",
+      "start_sec": 211.9,
+      "end_sec": 217.5,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "And pricing. You've indicated 9.35. We have an offer from another bank at 9.05."
+    },
+    {
+      "seg_id": "M5-019",
+      "start_sec": 218.7,
+      "end_sec": 231.9,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "9.35 is one-year MCLR plus 45 basis points. I can try for 9.20 if the full CC and forex business stays with us. Below that I will need to go to head office."
+    },
+    {
+      "seg_id": "M5-020",
+      "start_sec": 233.1,
+      "end_sec": 237.5,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Try for 9.10. And Chairman's PG. Those are my two asks."
+    },
+    {
+      "seg_id": "M5-021",
+      "start_sec": 238.7,
+      "end_sec": 248.7,
+      "speaker": "Abhishek Rao",
+      "speaker_org": "Deccan Commercial Bank",
+      "text": "Noted. I need everything by Thursday 26th, except the limited review which comes on the 27th. If papers slip, the next committee is 16th December."
+    },
+    {
+      "seg_id": "M5-022",
+      "start_sec": 249.9,
+      "end_sec": 251.5,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "They won't slip. Sunita?"
+    },
+    {
+      "seg_id": "M5-023",
+      "start_sec": 252.7,
+      "end_sec": 254.2,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Thursday is fine."
+    }
+  ]
+}

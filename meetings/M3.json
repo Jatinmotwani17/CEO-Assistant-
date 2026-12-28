@@ -1,0 +1,217 @@
+{
+  "meeting_id": "M3",
+  "title": "Suryadeep Alloys - Steel Price Revision Call",
+  "start": "2026-11-18T11:00:00+05:30",
+  "transcript_duration_min": 3.9,
+  "location": "Teams",
+  "source": "Teams recording, auto-transcribed",
+  "language": "en-IN with Hindi code-switching",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Imran Qureshi",
+      "title": "Head - Supply Chain",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sunita Raghavan",
+      "title": "Chief Financial Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Naresh Bansal",
+      "title": "Director - Sales",
+      "organisation": "Suryadeep Alloys Ltd."
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M3-001",
+      "start_sec": 4.0,
+      "end_sec": 7.2,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Vikram ji, namaskar. Kaise hain? Diwali kaisi rahi?"
+    },
+    {
+      "seg_id": "M3-002",
+      "start_sec": 8.4,
+      "end_sec": 14.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Namaskar Naresh ji. Diwali was good, but your letter came as the gift after Diwali."
+    },
+    {
+      "seg_id": "M3-003",
+      "start_sec": 15.6,
+      "end_sec": 33.2,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "[laughs] Arre, kya karein. Believe me, I held it for one full month. Ferro-moly is up 18 percent since August, coking coal has gone up again, and our power tariff in Raipur was revised in October. This is across the board, not only Aravali."
+    },
+    {
+      "seg_id": "M3-004",
+      "start_sec": 34.4,
+      "end_sec": 46.4,
+      "speaker": "Imran Qureshi",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Naresh ji, across the board theek hai, but 3,200 in one shot with 18 days' notice is not workable. Our OEM contracts reset quarterly. December poora hamare upar aata hai."
+    },
+    {
+      "seg_id": "M3-005",
+      "start_sec": 47.6,
+      "end_sec": 52.8,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Imran bhai, I understand the lag. But I also cannot sell below cost."
+    },
+    {
+      "seg_id": "M3-006",
+      "start_sec": 54.0,
+      "end_sec": 67.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Let me put it simply. We lift 2,600 tonnes a month from you. Fourteen years. Kalinga has given us a written quote that is 1,100 rupees below even your current price on 42CrMo4."
+    },
+    {
+      "seg_id": "M3-007",
+      "start_sec": 68.4,
+      "end_sec": 90.8,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Vikram ji, with respect, Kalinga ka rate paper pe hai. Ask them for the UT class and inclusion rating you take from us for knuckle and axle beam grades. And Vajra's approved mill list, Kalinga is not approved for safety parts, you know it better than me. Source change approval will take you six months minimum."
+    },
+    {
+      "seg_id": "M3-008",
+      "start_sec": 92.0,
+      "end_sec": 100.0,
+      "speaker": "Imran Qureshi",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "For safety parts, agreed. But 20MnCr5 for gear blanks, about 600 tonnes a month, I can move in 60 days."
+    },
+    {
+      "seg_id": "M3-009",
+      "start_sec": 101.2,
+      "end_sec": 105.2,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "[pause] Theek hai. Tell me what you have in mind."
+    },
+    {
+      "seg_id": "M3-010",
+      "start_sec": 106.4,
+      "end_sec": 110.0,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "1,500 from 1st January. Aligned with our customer reset."
+    },
+    {
+      "seg_id": "M3-011",
+      "start_sec": 111.2,
+      "end_sec": 124.4,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Not possible, sir. Mera MD mujhe nikal dega. Look, I can do two things. 2,400 from 1st December with your current 45 days credit. Or 2,100 if you come to 30 days payment."
+    },
+    {
+      "seg_id": "M3-012",
+      "start_sec": 125.6,
+      "end_sec": 136.4,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Naresh ji, 30 days is a 15-day hit on roughly 21 crore of monthly purchase. That's not a discount, that's you financing yourself on our CC limit."
+    },
+    {
+      "seg_id": "M3-013",
+      "start_sec": 137.6,
+      "end_sec": 140.0,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Madam, cash is tight for everyone."
+    },
+    {
+      "seg_id": "M3-014",
+      "start_sec": 141.2,
+      "end_sec": 154.0,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Naresh ji, these are both far from where I am. Take 1,500 from January back to your MD. If you want to show him something, I'm open to a twelve-month volume commitment."
+    },
+    {
+      "seg_id": "M3-015",
+      "start_sec": 155.2,
+      "end_sec": 174.0,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "Volume commitment is interesting. Let me speak to him. I'll come back by Monday. One more thing, please plan for it. Our bar mill is on annual shutdown from 5th to 12th December. Your December quantity, at least 60 percent, you'll have to lift before the 4th."
+    },
+    {
+      "seg_id": "M3-016",
+      "start_sec": 175.2,
+      "end_sec": 180.8,
+      "speaker": "Imran Qureshi",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "That's 1,500-plus tonnes in the first four days. Stock and payment both get front-loaded."
+    },
+    {
+      "seg_id": "M3-017",
+      "start_sec": 182.0,
+      "end_sec": 185.6,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "And at whichever price applies from 1st December. Convenient."
+    },
+    {
+      "seg_id": "M3-018",
+      "start_sec": 186.8,
+      "end_sec": 192.0,
+      "speaker": "Naresh Bansal",
+      "speaker_org": "Suryadeep Alloys Ltd.",
+      "text": "[laughs] Madam, shutdown date was fixed in June. Chaliye, I'll revert by Monday."
+    },
+    {
+      "seg_id": "M3-019",
+      "start_sec": 193.2,
+      "end_sec": 198.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Thank you Naresh ji. [external participant left the call] Imran, how real is Kalinga?"
+    },
+    {
+      "seg_id": "M3-020",
+      "start_sec": 200.0,
+      "end_sec": 212.0,
+      "speaker": "Imran Qureshi",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "For gear blank grade, very real, sir. For knuckle and axle beam, Naresh is right, we need Vajra's source approval. I'd use it as leverage, and actually shift 10 percent."
+    },
+    {
+      "seg_id": "M3-021",
+      "start_sec": 213.2,
+      "end_sec": 214.7,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Sunita, your view?"
+    },
+    {
+      "seg_id": "M3-022",
+      "start_sec": 215.9,
+      "end_sec": 224.7,
+      "speaker": "Sunita Raghavan",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Whatever number we land on, don't give away credit days. We don't have the headroom. I'd rather pay 300 more per tonne."
+    },
+    {
+      "seg_id": "M3-023",
+      "start_sec": 225.9,
+      "end_sec": 231.9,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Okay. Wait for his Monday offer. Imran, in parallel start the Kalinga trial for 20MnCr5."
+    }
+  ]
+}

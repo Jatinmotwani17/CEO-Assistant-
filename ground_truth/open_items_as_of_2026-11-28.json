@@ -1,0 +1,258 @@
+[
+  {
+    "id": "A01",
+    "item": "Approve and send Hartmann quotation (EUR 13.45 average)",
+    "owner": "Vikram to approve; Rohit to send",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "E045",
+      "E040",
+      "WA:dm_rohit"
+    ]
+  },
+  {
+    "id": "A02",
+    "item": "Decide on Suryadeep final offer (option 1 vs 2, volume commitment)",
+    "owner": "Vikram",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "E033",
+      "E034"
+    ]
+  },
+  {
+    "id": "A03",
+    "item": "Sign MPCB query reply and get it uploaded; consent expires 30 Nov",
+    "owner": "Vikram; Vinod to upload",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "E041",
+      "WA:dm_deepa"
+    ]
+  },
+  {
+    "id": "A04",
+    "item": "Bank: get Kothari confirmation mail and third press vendor quote to DCB",
+    "owner": "Sunita",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "E044",
+      "WA:dm_sunita"
+    ]
+  },
+  {
+    "id": "A05",
+    "item": "Follow up Vajra balance payment of Rs 4.20 Cr (of 7.3 Cr promised)",
+    "owner": "Sunita; Vikram via Arvind",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "WA:dm_sunita",
+      "WA:dm_arvind",
+      "S019"
+    ]
+  },
+  {
+    "id": "A06",
+    "item": "Review closure plan for the two major audit NCs",
+    "owner": "Anjali and Sanjay to Vikram",
+    "due": "2026-11-30",
+    "priority": "high",
+    "sources": [
+      "WA:leadership",
+      "E042"
+    ]
+  },
+  {
+    "id": "A07",
+    "item": "Corrective action plan to Vajra",
+    "owner": "Anjali",
+    "due": "2026-12-03",
+    "priority": "high",
+    "sources": [
+      "E042"
+    ]
+  },
+  {
+    "id": "A08",
+    "item": "Closure evidence for both majors to Pradeep (Vikram's personal commitment to Arvind)",
+    "owner": "Anjali; Vikram accountable",
+    "due": "2026-12-07",
+    "priority": "high",
+    "sources": [
+      "WA:dm_arvind"
+    ]
+  },
+  {
+    "id": "A09",
+    "item": "Customer-neutral 8D summary to Lena Vogt; promised \"this week\" on 25 Nov, no evidence of sending",
+    "owner": "Anjali",
+    "due": "2026-11-28",
+    "priority": "high",
+    "status": "possibly overdue",
+    "sources": [
+      "M7",
+      "E040"
+    ]
+  },
+  {
+    "id": "A10",
+    "item": "Product carbon footprint for six Hartmann parts",
+    "owner": "Tanvi",
+    "due": "2026-12-11",
+    "priority": "medium",
+    "sources": [
+      "M7",
+      "E040"
+    ]
+  },
+  {
+    "id": "A11",
+    "item": "Decide ex-gratia (Rs 3 lakh) and absorption of Ramesh Yadav on company rolls; reply to union",
+    "owner": "Vikram",
+    "due": "2026-12-04",
+    "priority": "medium",
+    "sources": [
+      "E031",
+      "M4",
+      "E043"
+    ]
+  },
+  {
+    "id": "A12",
+    "item": "Union meeting round 3; mandate up to Rs 9,000, union floor signalled at 9,500",
+    "owner": "Vikram, Meenakshi",
+    "due": "2026-12-04",
+    "priority": "high",
+    "sources": [
+      "M4",
+      "E043",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "A13",
+    "item": "Third-party machine guarding audit of both plants; approve vendor (third quote expected Monday)",
+    "owner": "Prakash",
+    "due": "2026-12-27",
+    "priority": "medium",
+    "sources": [
+      "E043",
+      "WA:dm_prakash"
+    ]
+  },
+  {
+    "id": "A14",
+    "item": "PM deferment sign-off process and weekly PM compliance reporting",
+    "owner": "Prakash, Sanjay, Ganesh",
+    "due": "2026-11-30",
+    "priority": "medium",
+    "sources": [
+      "WA:dm_prakash",
+      "M6",
+      "E043"
+    ]
+  },
+  {
+    "id": "A15",
+    "item": "Give maintenance a slot for the overdue FL-3 lubrication PM (due 14 Nov) and fix Rajkot HT furnace 2 burner (due 5 Nov)",
+    "owner": "Sanjay, Hitesh",
+    "due": "overdue",
+    "priority": "high",
+    "sources": [
+      "E029",
+      "plant_data/pm_schedule.csv"
+    ]
+  },
+  {
+    "id": "A16",
+    "item": "Stroke counter interlocks on FL-1 and FL-3; meanwhile watch VM-AB-2290-FIN-01 (98% of life) and BD-CR-1180-FIN-02 (92%)",
+    "owner": "Sanjay",
+    "due": "2026-12-15",
+    "priority": "high",
+    "sources": [
+      "E032",
+      "E042",
+      "plant_data/die_life_register.csv"
+    ]
+  },
+  {
+    "id": "A17",
+    "item": "Lift about 1,560 t of December steel before 4 Dec (supplier mill shutdown 5-12 Dec) and plan the cash for it",
+    "owner": "Imran, Sunita",
+    "due": "2026-12-04",
+    "priority": "medium",
+    "sources": [
+      "M3",
+      "E015",
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "A18",
+    "item": "Approve or reject contract labour attendance incentive (note of 18 Nov, no response on record)",
+    "owner": "Vikram",
+    "due": "none set",
+    "priority": "low",
+    "sources": [
+      "E016"
+    ]
+  },
+  {
+    "id": "A19",
+    "item": "Tattva Labs pilot (Rs 18 lakh, 12 weeks on FL-2): one-pager from Karthik not yet received; vendor needs go-ahead by 15 Dec",
+    "owner": "Karthik, then Vikram",
+    "due": "2026-12-15",
+    "priority": "low",
+    "sources": [
+      "M6",
+      "E037"
+    ]
+  },
+  {
+    "id": "A20",
+    "item": "Insurance intimation for service campaign under recall extension (asked 25 Nov; no confirmation it was lodged)",
+    "owner": "Nidhi",
+    "due": "2026-11-25",
+    "priority": "medium",
+    "sources": [
+      "WA:leadership"
+    ]
+  },
+  {
+    "id": "A21",
+    "item": "Monthly Vajra update and quarterly PM compliance report to the Board",
+    "owner": "Anjali, Prakash",
+    "due": "recurring",
+    "priority": "low",
+    "sources": [
+      "E043"
+    ]
+  },
+  {
+    "id": "A22",
+    "item": "Call with Ritu about parents' 50th anniversary",
+    "owner": "Vikram",
+    "due": "2026-11-29 11:00",
+    "priority": "personal",
+    "sources": [
+      "WA:family",
+      "WA:dm_deepa"
+    ]
+  },
+  {
+    "id": "A23",
+    "item": "WIFA panel on 11 Dec, 3-4 pm (accepted)",
+    "owner": "Vikram",
+    "due": "2026-12-11",
+    "priority": "low",
+    "sources": [
+      "E024",
+      "WA:dm_deepa"
+    ]
+  }
+]

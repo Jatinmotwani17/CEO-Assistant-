@@ -1,0 +1,232 @@
+[
+  {
+    "call_id": "CL001",
+    "datetime": "2026-11-14T19:43:00+05:30",
+    "direction": "outgoing",
+    "contact": "Rohit Bhatia",
+    "phone": "+91 70000 11296",
+    "duration_sec": 540,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL002",
+    "datetime": "2026-11-14T21:50:00+05:30",
+    "direction": "incoming",
+    "contact": "Dr. Anjali Menon",
+    "phone": "+91 70000 11259",
+    "duration_sec": 380,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL003",
+    "datetime": "2026-11-16T15:40:00+05:30",
+    "direction": "outgoing",
+    "contact": "Dr. Anjali Menon",
+    "phone": "+91 70000 11259",
+    "duration_sec": 240,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL004",
+    "datetime": "2026-11-17T06:00:00+05:30",
+    "direction": "incoming",
+    "contact": "Prakash Kulkarni",
+    "phone": "+91 70000 11111",
+    "duration_sec": 720,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL005",
+    "datetime": "2026-11-17T06:25:00+05:30",
+    "direction": "outgoing",
+    "contact": "Ganesh Pawar",
+    "phone": "+91 70000 11407",
+    "duration_sec": 300,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL006",
+    "datetime": "2026-11-17T10:30:00+05:30",
+    "direction": "outgoing",
+    "contact": "Rohit Bhatia",
+    "phone": "+91 70000 11296",
+    "duration_sec": 180,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL008",
+    "datetime": "2026-11-18T20:40:00+05:30",
+    "direction": "outgoing",
+    "contact": "Dr. Anjali Menon",
+    "phone": "+91 70000 11259",
+    "duration_sec": 660,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL009",
+    "datetime": "2026-11-19T14:46:00+05:30",
+    "direction": "missed",
+    "contact": "Prakash Kulkarni",
+    "phone": "+91 70000 11111",
+    "duration_sec": 0,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL010",
+    "datetime": "2026-11-19T14:52:00+05:30",
+    "direction": "missed",
+    "contact": "Meenakshi Iyer",
+    "phone": "+91 70000 11370",
+    "duration_sec": 0,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL011",
+    "datetime": "2026-11-19T16:33:00+05:30",
+    "direction": "outgoing",
+    "contact": "Prakash Kulkarni",
+    "phone": "+91 70000 11111",
+    "duration_sec": 840,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL012",
+    "datetime": "2026-11-19T16:50:00+05:30",
+    "direction": "outgoing",
+    "contact": "Meenakshi Iyer",
+    "phone": "+91 70000 11370",
+    "duration_sec": 300,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL013",
+    "datetime": "2026-11-19T17:10:00+05:30",
+    "direction": "incoming",
+    "contact": "Sanjay Deshmukh",
+    "phone": "+91 70000 11185",
+    "duration_sec": 360,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL017",
+    "datetime": "2026-11-20T19:46:00+05:30",
+    "direction": "incoming",
+    "contact": "Arvind Saxena",
+    "phone": "+91 70000 11740",
+    "duration_sec": 1560,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL018",
+    "datetime": "2026-11-20T20:25:00+05:30",
+    "direction": "outgoing",
+    "contact": "Rohit Bhatia",
+    "phone": "+91 70000 11296",
+    "duration_sec": 420,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL019",
+    "datetime": "2026-11-21T09:40:00+05:30",
+    "direction": "incoming",
+    "contact": "Sunita Raghavan",
+    "phone": "+91 70000 11148",
+    "duration_sec": 200,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL020",
+    "datetime": "2026-11-22T09:10:00+05:30",
+    "direction": "incoming",
+    "contact": "Prakash Kulkarni",
+    "phone": "+91 70000 11111",
+    "duration_sec": 150,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL021",
+    "datetime": "2026-11-23T20:30:00+05:30",
+    "direction": "missed",
+    "contact": "Naresh Bansal",
+    "phone": "+91 70000 11925",
+    "duration_sec": 0,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL022",
+    "datetime": "2026-11-23T20:55:00+05:30",
+    "direction": "outgoing",
+    "contact": "Naresh Bansal",
+    "phone": "+91 70000 11925",
+    "duration_sec": 480,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL023",
+    "datetime": "2026-11-24T09:00:00+05:30",
+    "direction": "outgoing",
+    "contact": "Imran Qureshi",
+    "phone": "+91 70000 11333",
+    "duration_sec": 300,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL024",
+    "datetime": "2026-11-25T11:15:00+05:30",
+    "direction": "incoming",
+    "contact": "Rohit Bhatia",
+    "phone": "+91 70000 11296",
+    "duration_sec": 240,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL025",
+    "datetime": "2026-11-26T18:10:00+05:30",
+    "direction": "incoming",
+    "contact": "Dr. Anjali Menon",
+    "phone": "+91 70000 11259",
+    "duration_sec": 600,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL026",
+    "datetime": "2026-11-26T19:25:00+05:30",
+    "direction": "outgoing",
+    "contact": "Sunita Raghavan",
+    "phone": "+91 70000 11148",
+    "duration_sec": 240,
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "call_id": "CL027",
+    "datetime": "2026-11-27T09:15:00+05:30",
+    "direction": "incoming",
+    "contact": "Abhishek Rao",
+    "phone": "+91 70000 11962",
+    "duration_sec": 420,
+    "access": "business",
+    "relatedIds": []
+  }
+]

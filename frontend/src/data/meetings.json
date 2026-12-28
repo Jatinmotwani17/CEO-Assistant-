@@ -1,0 +1,1587 @@
+[
+  {
+    "meeting_id": "M1",
+    "title": "Weekly Operations Review (Week 47)",
+    "start": "2026-11-16T09:30:00+05:30",
+    "transcript_duration_min": 7.4,
+    "location": "Boardroom, Chakan Plant + Teams (Rajkot)",
+    "source": "Teams recording, auto-transcribed",
+    "language": "en-IN with Hindi code-switching",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "title": "Chief Operating Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "title": "Plant Head - Chakan",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Hitesh Vaghela",
+        "title": "Plant Head - Rajkot",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "title": "Head - Quality",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Rohit Bhatia",
+        "title": "Head - Sales & Marketing",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Imran Qureshi",
+        "title": "Head - Supply Chain",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sunita Raghavan",
+        "title": "Chief Financial Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Meenakshi Iyer",
+        "title": "Chief Human Resources Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Ganesh Pawar",
+        "title": "Head - Maintenance, Chakan",
+        "organisation": "Aravali Forge & Precision Ltd."
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M1-001",
+        "start_sec": 4,
+        "end_sec": 8.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay, let's start. Hitesh, are you able to hear us from Rajkot?"
+      },
+      {
+        "seg_id": "M1-002",
+        "start_sec": 10,
+        "end_sec": 14.8,
+        "speaker": "Hitesh Vaghela",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Yes sir, audio is clear. Video is hanging a little but chalega."
+      },
+      {
+        "seg_id": "M1-003",
+        "start_sec": 16,
+        "end_sec": 22,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Fine. Prakash, numbers quickly, then Vajra. I want most of the time on Vajra today."
+      },
+      {
+        "seg_id": "M1-004",
+        "start_sec": 23.2,
+        "end_sec": 40.8,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sure. So last week was the restart week after Diwali shutdown, we started on the 11th. Chakan forging did 880 tonnes against a plan of 1,100. That's 80 percent. Main reason is manpower. Contract labour absenteeism averaged 21 percent, on Wednesday it touched 27."
+      },
+      {
+        "seg_id": "M1-005",
+        "start_sec": 42,
+        "end_sec": 50.4,
+        "speaker": "Meenakshi Iyer",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sir, most of the UP-Bihar batch has stayed back for Chhath. Shivneri Manpower is saying full strength only by the 23rd."
+      },
+      {
+        "seg_id": "M1-008",
+        "start_sec": 75.6,
+        "end_sec": 78.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Send it to me by Wednesday. Hitesh, Rajkot?"
+      },
+      {
+        "seg_id": "M1-009",
+        "start_sec": 80,
+        "end_sec": 96.4,
+        "speaker": "Hitesh Vaghela",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Rajkot is 96 percent of plan, sir, labour is local so no issue. Only thing, heat treatment furnace 2 burner trouble continues, we lost one shift. And Hartmann people are coming on the 24th, so we have started a 5S drive."
+      },
+      {
+        "seg_id": "M1-010",
+        "start_sec": 97.6,
+        "end_sec": 99.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Good. October closing, Prakash?"
+      },
+      {
+        "seg_id": "M1-011",
+        "start_sec": 100.4,
+        "end_sec": 111.6,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "October dispatch value was 94.6 crore against a plan of 102. FL-2 OEE was 61 percent, that is the weak one. FL-1 and FL-3 are both above 72."
+      },
+      {
+        "seg_id": "M1-012",
+        "start_sec": 112.8,
+        "end_sec": 116.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay. Vajra. Anjali, start from the beginning, what exactly happened."
+      },
+      {
+        "seg_id": "M1-013",
+        "start_sec": 118,
+        "end_sec": 142.8,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "On Saturday second shift, Vajra Pithampur found crack indication on three steering knuckles, part VM-SK-4471, at their sub-assembly MPI audit. Location is the arm radius. Their line stopped for three and a half hours. All three pieces are from heat code H2610-417, that lot is 1,840 pieces, dispatched between 3rd and 6th November. This morning we received the formal QPR, number 1187."
+      },
+      {
+        "seg_id": "M1-014",
+        "start_sec": 144,
+        "end_sec": 147.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "And what is it? Is it a lap?"
+      },
+      {
+        "seg_id": "M1-015",
+        "start_sec": 148.4,
+        "end_sec": 167.6,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "We cut one retained sample from the same lot last night. It looks like a forging lap, not a quench crack. Decarb is present inside the defect, so it happened before heat treatment. I'm fairly confident but I'd like the metallurgy report before we put it in writing."
+      },
+      {
+        "seg_id": "M1-016",
+        "start_sec": 168.8,
+        "end_sec": 174.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sanjay, how does a lap come on a part we've been making for four years?"
+      },
+      {
+        "seg_id": "M1-017",
+        "start_sec": 176,
+        "end_sec": 194.4,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sir, I checked the die history. The blocker die on FL-2 had done around 9,400 strokes. Our norm is 7,000. Before Diwali, Vajra schedule was up 15 percent and die shop had the replacement die still in polishing, so the shift continued with the old one."
+      },
+      {
+        "seg_id": "M1-018",
+        "start_sec": 195.6,
+        "end_sec": 198.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Who approved running 2,400 strokes over the limit?"
+      },
+      {
+        "seg_id": "M1-019",
+        "start_sec": 200,
+        "end_sec": 204.8,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Nobody formally approved it, sir. The counter is manual, in a register."
+      },
+      {
+        "seg_id": "M1-020",
+        "start_sec": 206,
+        "end_sec": 213.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "So we don't actually know. And MPI? We do 100 percent MPI on knuckles. How did these pass?"
+      },
+      {
+        "seg_id": "M1-021",
+        "start_sec": 214.4,
+        "end_sec": 230.4,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "That is the second escape. I'm checking the night shift MPI records for 31st October and 1st November. I have a doubt that an untrained contract operator was on the bench because of the pre-Diwali shortage. I'll confirm by tomorrow."
+      },
+      {
+        "seg_id": "M1-022",
+        "start_sec": 231.6,
+        "end_sec": 235.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay. Actions. What's happening at Vajra's end right now?"
+      },
+      {
+        "seg_id": "M1-023",
+        "start_sec": 236.4,
+        "end_sec": 254.4,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Six-member sorting team is leaving tonight by road, they will be at Pithampur by tomorrow morning. Here we are doing 100 percent re-MPI of all knuckle stock, finished and WIP. Containment report goes to Vajra by 10 AM tomorrow. 8D is due on the 24th."
+      },
+      {
+        "seg_id": "M1-024",
+        "start_sec": 255.6,
+        "end_sec": 273.6,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sir, one more thing. Arvind Saxena's office has asked for a call at four today. He will be on it himself. And remember the Prahar 2825 knuckle is coming up for sourcing next month. That's about 46 crore a year. This is the worst timing."
+      },
+      {
+        "seg_id": "M1-025",
+        "start_sec": 274.8,
+        "end_sec": 286.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I'll take the call. Anjali, Sanjay, Rohit, you're with me. And Deepa should book me to Indore on Thursday, I'll go and meet Arvind in person. Sanjay, the blocker die?"
+      },
+      {
+        "seg_id": "M1-026",
+        "start_sec": 288,
+        "end_sec": 296.8,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Changing today in second shift, sir. And I'll put a stroke counter with a hard stop on FL-2, electrical interlock. Two weeks."
+      },
+      {
+        "seg_id": "M1-027",
+        "start_sec": 298,
+        "end_sec": 301.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "One week. Ganesh, you wanted to say something."
+      },
+      {
+        "seg_id": "M1-028",
+        "start_sec": 302.4,
+        "end_sec": 320.4,
+        "speaker": "Ganesh Pawar",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sir, related to FL-2 only. The clutch-brake unit PM is overdue since October. I had sent a mail on 22nd October. Clutch air pressure is dropping and there is abnormal sound from the pinion side. If it fails, we are down for days, not hours."
+      },
+      {
+        "seg_id": "M1-029",
+        "start_sec": 321.6,
+        "end_sec": 326.8,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Ganesh, we discussed this. There was no window. Customer schedule was at peak."
+      },
+      {
+        "seg_id": "M1-030",
+        "start_sec": 328,
+        "end_sec": 332,
+        "speaker": "Ganesh Pawar",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I understand, but I am putting it on record again."
+      },
+      {
+        "seg_id": "M1-031",
+        "start_sec": 333.2,
+        "end_sec": 335.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "How long do you need?"
+      },
+      {
+        "seg_id": "M1-032",
+        "start_sec": 336.4,
+        "end_sec": 339.6,
+        "speaker": "Ganesh Pawar",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sixteen hours with the OEM engineer. Two shifts."
+      },
+      {
+        "seg_id": "M1-033",
+        "start_sec": 340.8,
+        "end_sec": 349.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Take it this Sunday, the 22nd. Sanjay, build one day of knuckle and stub axle stock before that. No more postponing."
+      },
+      {
+        "seg_id": "M1-034",
+        "start_sec": 350.4,
+        "end_sec": 351.9,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay sir."
+      },
+      {
+        "seg_id": "M1-035",
+        "start_sec": 353.1,
+        "end_sec": 354.6,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Imran, steel."
+      },
+      {
+        "seg_id": "M1-036",
+        "start_sec": 355.8,
+        "end_sec": 376.2,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Suryadeep has sent a letter, 3,200 rupees a tonne increase on all alloy grades from 1st December. On our 2,600 tonnes a month from them, that is roughly 83 lakh a month. Our pass-through with Vajra resets only on 1st January, Kestrel is also quarterly. So December is fully on us."
+      },
+      {
+        "seg_id": "M1-037",
+        "start_sec": 377.4,
+        "end_sec": 384.6,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Set up a call with Naresh Bansal on Wednesday. And get me a comparative from Kalinga before that."
+      },
+      {
+        "seg_id": "M1-038",
+        "start_sec": 385.8,
+        "end_sec": 390.6,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Wednesday 11 AM I'll fix. Kalinga quote I already have, will send."
+      },
+      {
+        "seg_id": "M1-039",
+        "start_sec": 391.8,
+        "end_sec": 393.3,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sunita?"
+      },
+      {
+        "seg_id": "M1-040",
+        "start_sec": 394.5,
+        "end_sec": 414.9,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Two things. Bank wants the term loan data by the 20th, I'm on it. Second, Vajra overdue beyond 60 days is now 11.8 crore out of total outstanding of 41.2. And with this QPR, their accounts team will get one more excuse to hold payments. CC utilisation is at 92 percent."
+      },
+      {
+        "seg_id": "M1-041",
+        "start_sec": 416.1,
+        "end_sec": 422.9,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I'll raise payments with Arvind on Thursday, not on today's call. Today we only listen. Rohit, Hartmann?"
+      },
+      {
+        "seg_id": "M1-042",
+        "start_sec": 424.1,
+        "end_sec": 432.1,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Visit is confirmed, 24th Rajkot, 25th Chakan. Quote is due 30th November. I'll have costing options to you by Friday."
+      },
+      {
+        "seg_id": "M1-043",
+        "start_sec": 433.3,
+        "end_sec": 444.9,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "And board meeting is on the 27th. Sunita, Nidhi needs the pack to go by the 23rd. Okay. Anything else? No? Thank you. Anjali, stay back for five minutes."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C001"
+    ]
+  },
+  {
+    "meeting_id": "M2",
+    "title": "Vajra Motors - Quality Escalation Call (QPR/PTP/26/1187)",
+    "start": "2026-11-16T16:00:00+05:30",
+    "transcript_duration_min": 5.1,
+    "location": "Teams",
+    "source": "Teams recording, auto-transcribed",
+    "language": "en-IN",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "title": "Head - Quality",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Rohit Bhatia",
+        "title": "Head - Sales & Marketing",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "title": "Plant Head - Chakan",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Arvind Saxena",
+        "title": "Sr. General Manager - Purchase",
+        "organisation": "Vajra Motors Ltd."
+      },
+      {
+        "name": "Pradeep Nambiar",
+        "title": "Head - Supplier Quality Assurance, Pithampur",
+        "organisation": "Vajra Motors Ltd."
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M2-001",
+        "start_sec": 4,
+        "end_sec": 23.2,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Vikram, good afternoon. I'll be direct because I have ten minutes before my own review. This is a safety part. A knuckle crack is not a dimension issue, it's not a rust issue. I had to explain a line stoppage to my plant head on a Saturday night."
+      },
+      {
+        "seg_id": "M2-002",
+        "start_sec": 24.4,
+        "end_sec": 36.4,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Arvind, I understand completely, and first of all I'm sorry for the trouble this has caused your team. We are treating it at the highest level. I'm on this personally."
+      },
+      {
+        "seg_id": "M2-003",
+        "start_sec": 37.6,
+        "end_sec": 39.6,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Pradeep, give them the facts."
+      },
+      {
+        "seg_id": "M2-004",
+        "start_sec": 40.8,
+        "end_sec": 70.4,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "So, Saturday 14th, B shift, our knuckle sub-assembly MPI audit found three pieces with linear indication at the steering arm radius. All three heat code H2610-417. Line was stopped at 6:40 PM and restarted at 10:10 PM with an older lot. Three and a half hours, 46 vehicles lost. Now the stock position. From that lot of 1,840, we have 1,100 in stores and 310 at line-side. All quarantined. 430 pieces are already consumed."
+      },
+      {
+        "seg_id": "M2-005",
+        "start_sec": 71.6,
+        "end_sec": 74,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Pradeep, 430 consumed means 215 vehicles?"
+      },
+      {
+        "seg_id": "M2-006",
+        "start_sec": 75.2,
+        "end_sec": 82.8,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Correct. 62 vehicles are still in our yard, we are holding them. 153 have already been dispatched to dealers."
+      },
+      {
+        "seg_id": "M2-007",
+        "start_sec": 84,
+        "end_sec": 89.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay. That's... okay. What do you need from us for the yard vehicles?"
+      },
+      {
+        "seg_id": "M2-008",
+        "start_sec": 90.4,
+        "end_sec": 106.4,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Your team does MPI on the 62 vehicles in fitted condition, with our quality engineer. For the 153 in the field, our product safety committee will decide. Could be nothing, could be a service campaign. I can't tell you today."
+      },
+      {
+        "seg_id": "M2-009",
+        "start_sec": 107.6,
+        "end_sec": 117.2,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "And Vikram, if it becomes a campaign, the cost is a different conversation altogether. I'm telling you now so there is no surprise later."
+      },
+      {
+        "seg_id": "M2-010",
+        "start_sec": 118.4,
+        "end_sec": 119.9,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Understood."
+      },
+      {
+        "seg_id": "M2-011",
+        "start_sec": 121.1,
+        "end_sec": 150.7,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Requirements from our side. One, sorting team at Pithampur tomorrow first shift. Two, every OK piece gets a green paint dot and a signed MPI certificate, lot-wise. Three, all fresh supplies 100 percent MPI certified until further notice. Four, containment report tomorrow 10 AM. Five, full 8D by 24th November. Six, we will do a process audit at your Chakan plant on 26th November. Forging, heat treatment, MPI, die management. My team of three."
+      },
+      {
+        "seg_id": "M2-012",
+        "start_sec": 151.9,
+        "end_sec": 167.5,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "All noted. The sorting team of six has already left, they reach by 7 AM. Preliminary finding from our side, it appears to be a forging lap from the blocker stage. I'll share the metallurgical report with the containment."
+      },
+      {
+        "seg_id": "M2-013",
+        "start_sec": 168.7,
+        "end_sec": 180.7,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "A lap means a die problem and an inspection problem both. I'll wait for your 8D, but don't give me operator retraining as the root cause. I will reject it."
+      },
+      {
+        "seg_id": "M2-014",
+        "start_sec": 181.9,
+        "end_sec": 187.9,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "No sir, we are looking at die life control. We are putting a hard interlock."
+      },
+      {
+        "seg_id": "M2-015",
+        "start_sec": 189.1,
+        "end_sec": 201.5,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "On commercials. Line stoppage debit as per the supply agreement is 38.6 lakh. Sorting and rework at our end will be at actuals. Rohit, you'll get the debit note this week."
+      },
+      {
+        "seg_id": "M2-016",
+        "start_sec": 202.7,
+        "end_sec": 211.1,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Arvind sir, can we request that the debit be kept on hold till the 8D is closed? We'd like to discuss..."
+      },
+      {
+        "seg_id": "M2-017",
+        "start_sec": 212.3,
+        "end_sec": 238.3,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Rohit, not today. Send me whatever you want in writing. Vikram, one last thing, and I'm saying this as someone who has backed Aravali for many years. The Prahar 2825 knuckle goes to our sourcing committee on 10th December. Two months ago you were the obvious choice. Today I cannot say that in the room. What happens between now and the audit will decide it."
+      },
+      {
+        "seg_id": "M2-018",
+        "start_sec": 239.5,
+        "end_sec": 249.1,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I hear you. I'm coming to Pithampur on Thursday, I'd like half an hour with you and Pradeep. I'll bring the interim findings myself."
+      },
+      {
+        "seg_id": "M2-019",
+        "start_sec": 250.3,
+        "end_sec": 256.7,
+        "speaker": "Arvind Saxena",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "Thursday 11:30 works. Come to the plant, not the Indore office. Okay, I have to drop."
+      },
+      {
+        "seg_id": "M2-020",
+        "start_sec": 257.9,
+        "end_sec": 260.3,
+        "speaker": "Pradeep Nambiar",
+        "speaker_org": "Vajra Motors Ltd.",
+        "text": "I'll send the minutes. Thank you."
+      },
+      {
+        "seg_id": "M2-021",
+        "start_sec": 261.5,
+        "end_sec": 271.5,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Thank you, Pradeep. [external participants left the call] Okay, stay on. Anjali, 153 vehicles in the field. What's our exposure if they do a campaign?"
+      },
+      {
+        "seg_id": "M2-022",
+        "start_sec": 272.7,
+        "end_sec": 290.3,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "If they call the vehicles to dealers for an MPI check and replace suspect parts, I'd guess 8 to 10 thousand rupees a vehicle all-in. So 12 to 15 lakh. If a knuckle actually fails in the field, it's a different order of magnitude."
+      },
+      {
+        "seg_id": "M2-023",
+        "start_sec": 291.5,
+        "end_sec": 301.9,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Rohit, check what our product liability and recall cover says. Talk to Nidhi today. Sanjay, nothing leaves the plant on that part number without Anjali's signature."
+      },
+      {
+        "seg_id": "M2-024",
+        "start_sec": 303.1,
+        "end_sec": 304.6,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Yes sir."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C002"
+    ]
+  },
+  {
+    "meeting_id": "M3",
+    "title": "Suryadeep Alloys - Steel Price Revision Call",
+    "start": "2026-11-18T11:00:00+05:30",
+    "transcript_duration_min": 3.9,
+    "location": "Teams",
+    "source": "Teams recording, auto-transcribed",
+    "language": "en-IN with Hindi code-switching",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Imran Qureshi",
+        "title": "Head - Supply Chain",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sunita Raghavan",
+        "title": "Chief Financial Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Naresh Bansal",
+        "title": "Director - Sales",
+        "organisation": "Suryadeep Alloys Ltd."
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M3-001",
+        "start_sec": 4,
+        "end_sec": 7.2,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Vikram ji, namaskar. Kaise hain? Diwali kaisi rahi?"
+      },
+      {
+        "seg_id": "M3-002",
+        "start_sec": 8.4,
+        "end_sec": 14.4,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Namaskar Naresh ji. Diwali was good, but your letter came as the gift after Diwali."
+      },
+      {
+        "seg_id": "M3-003",
+        "start_sec": 15.6,
+        "end_sec": 33.2,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "[laughs] Arre, kya karein. Believe me, I held it for one full month. Ferro-moly is up 18 percent since August, coking coal has gone up again, and our power tariff in Raipur was revised in October. This is across the board, not only Aravali."
+      },
+      {
+        "seg_id": "M3-004",
+        "start_sec": 34.4,
+        "end_sec": 46.4,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Naresh ji, across the board theek hai, but 3,200 in one shot with 18 days' notice is not workable. Our OEM contracts reset quarterly. December poora hamare upar aata hai."
+      },
+      {
+        "seg_id": "M3-005",
+        "start_sec": 47.6,
+        "end_sec": 52.8,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Imran bhai, I understand the lag. But I also cannot sell below cost."
+      },
+      {
+        "seg_id": "M3-006",
+        "start_sec": 54,
+        "end_sec": 67.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Let me put it simply. We lift 2,600 tonnes a month from you. Fourteen years. Kalinga has given us a written quote that is 1,100 rupees below even your current price on 42CrMo4."
+      },
+      {
+        "seg_id": "M3-007",
+        "start_sec": 68.4,
+        "end_sec": 90.8,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Vikram ji, with respect, Kalinga ka rate paper pe hai. Ask them for the UT class and inclusion rating you take from us for knuckle and axle beam grades. And Vajra's approved mill list, Kalinga is not approved for safety parts, you know it better than me. Source change approval will take you six months minimum."
+      },
+      {
+        "seg_id": "M3-008",
+        "start_sec": 92,
+        "end_sec": 100,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "For safety parts, agreed. But 20MnCr5 for gear blanks, about 600 tonnes a month, I can move in 60 days."
+      },
+      {
+        "seg_id": "M3-009",
+        "start_sec": 101.2,
+        "end_sec": 105.2,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "[pause] Theek hai. Tell me what you have in mind."
+      },
+      {
+        "seg_id": "M3-010",
+        "start_sec": 106.4,
+        "end_sec": 110,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "1,500 from 1st January. Aligned with our customer reset."
+      },
+      {
+        "seg_id": "M3-011",
+        "start_sec": 111.2,
+        "end_sec": 124.4,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Not possible, sir. Mera MD mujhe nikal dega. Look, I can do two things. 2,400 from 1st December with your current 45 days credit. Or 2,100 if you come to 30 days payment."
+      },
+      {
+        "seg_id": "M3-012",
+        "start_sec": 125.6,
+        "end_sec": 136.4,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Naresh ji, 30 days is a 15-day hit on roughly 21 crore of monthly purchase. That's not a discount, that's you financing yourself on our CC limit."
+      },
+      {
+        "seg_id": "M3-013",
+        "start_sec": 137.6,
+        "end_sec": 140,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Madam, cash is tight for everyone."
+      },
+      {
+        "seg_id": "M3-014",
+        "start_sec": 141.2,
+        "end_sec": 154,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Naresh ji, these are both far from where I am. Take 1,500 from January back to your MD. If you want to show him something, I'm open to a twelve-month volume commitment."
+      },
+      {
+        "seg_id": "M3-015",
+        "start_sec": 155.2,
+        "end_sec": 174,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "Volume commitment is interesting. Let me speak to him. I'll come back by Monday. One more thing, please plan for it. Our bar mill is on annual shutdown from 5th to 12th December. Your December quantity, at least 60 percent, you'll have to lift before the 4th."
+      },
+      {
+        "seg_id": "M3-016",
+        "start_sec": 175.2,
+        "end_sec": 180.8,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "That's 1,500-plus tonnes in the first four days. Stock and payment both get front-loaded."
+      },
+      {
+        "seg_id": "M3-017",
+        "start_sec": 182,
+        "end_sec": 185.6,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "And at whichever price applies from 1st December. Convenient."
+      },
+      {
+        "seg_id": "M3-018",
+        "start_sec": 186.8,
+        "end_sec": 192,
+        "speaker": "Naresh Bansal",
+        "speaker_org": "Suryadeep Alloys Ltd.",
+        "text": "[laughs] Madam, shutdown date was fixed in June. Chaliye, I'll revert by Monday."
+      },
+      {
+        "seg_id": "M3-019",
+        "start_sec": 193.2,
+        "end_sec": 198.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Thank you Naresh ji. [external participant left the call] Imran, how real is Kalinga?"
+      },
+      {
+        "seg_id": "M3-020",
+        "start_sec": 200,
+        "end_sec": 212,
+        "speaker": "Imran Qureshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "For gear blank grade, very real, sir. For knuckle and axle beam, Naresh is right, we need Vajra's source approval. I'd use it as leverage, and actually shift 10 percent."
+      },
+      {
+        "seg_id": "M3-021",
+        "start_sec": 213.2,
+        "end_sec": 214.7,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sunita, your view?"
+      },
+      {
+        "seg_id": "M3-022",
+        "start_sec": 215.9,
+        "end_sec": 224.7,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Whatever number we land on, don't give away credit days. We don't have the headroom. I'd rather pay 300 more per tonne."
+      },
+      {
+        "seg_id": "M3-023",
+        "start_sec": 225.9,
+        "end_sec": 231.9,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Okay. Wait for his Monday offer. Imran, in parallel start the Kalinga trial for 20MnCr5."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C004"
+    ]
+  },
+  {
+    "meeting_id": "M5",
+    "title": "Deccan Commercial Bank - Term Loan Discussion (FL-4 project)",
+    "start": "2026-11-21T10:30:00+05:30",
+    "transcript_duration_min": 4.3,
+    "location": "MD's office, Corporate Office, Baner (Pune)",
+    "source": "Phone voice recorder, transcribed",
+    "language": "en-IN",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sunita Raghavan",
+        "title": "Chief Financial Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Abhishek Rao",
+        "title": "AVP - Corporate Banking",
+        "organisation": "Deccan Commercial Bank"
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M5-001",
+        "start_sec": 4,
+        "end_sec": 14.4,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "Thank you for making time on a Saturday, sir. I wanted to do this in person before the proposal goes to credit committee on 2nd December."
+      },
+      {
+        "seg_id": "M5-002",
+        "start_sec": 15.6,
+        "end_sec": 18.4,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Of course. Tell me where we stand."
+      },
+      {
+        "seg_id": "M5-003",
+        "start_sec": 19.6,
+        "end_sec": 38,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "The proposal is a term loan of 45 crore against project cost of 62 crore for the 6,300 tonne line, FL-4. Seven-year tenor, one year moratorium. Internally my zonal head is supportive. But three points will come up in committee and I want to be ready."
+      },
+      {
+        "seg_id": "M5-004",
+        "start_sec": 39.2,
+        "end_sec": 40.7,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Go ahead."
+      },
+      {
+        "seg_id": "M5-005",
+        "start_sec": 41.9,
+        "end_sec": 56.3,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "One, customer concentration. Vajra Motors is 34 percent of revenue. And sir, frankly, market mein baat hai that there's a quality issue going on with them. I got a call from my own zonal office asking."
+      },
+      {
+        "seg_id": "M5-006",
+        "start_sec": 57.5,
+        "end_sec": 84.3,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "News travels fast. Yes, there is an issue on one lot of one part. It's contained, the 8D goes on the 24th, and they're auditing us on the 26th. I'd rather you hear it from me. And that concentration is exactly why we want FL-4. It lets us do larger export parts. We're in final discussions with a German customer for about 4.2 million euros a year."
+      },
+      {
+        "seg_id": "M5-007",
+        "start_sec": 85.5,
+        "end_sec": 91.9,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "If there's an LOI or nomination letter, even an email, it would help my note enormously."
+      },
+      {
+        "seg_id": "M5-008",
+        "start_sec": 93.1,
+        "end_sec": 101.5,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Nomination will be by 18th December at best. Before the 2nd I can give you the RFQ and the visit correspondence."
+      },
+      {
+        "seg_id": "M5-009",
+        "start_sec": 102.7,
+        "end_sec": 115.5,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "That works. Two, receivables. Vajra overdue above 60 days, 11.8 crore. Committee will ask why we should fund capex when working capital is stretched. CC utilisation is 92 percent on 85 crore."
+      },
+      {
+        "seg_id": "M5-010",
+        "start_sec": 116.7,
+        "end_sec": 129.5,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Abhishek, the overdue is not a dispute, it's their quarter-end cash management. 7.3 crore of that is promised by 30th November. I have it in writing from their accounts head, Mr. Kothari."
+      },
+      {
+        "seg_id": "M5-011",
+        "start_sec": 130.7,
+        "end_sec": 144.3,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "Please share that mail. Also sir, have you considered TReDS or our own sales bill discounting for Vajra invoices? We can do it at around 8.4 percent, non-recourse if Vajra accepts on the platform."
+      },
+      {
+        "seg_id": "M5-012",
+        "start_sec": 145.5,
+        "end_sec": 152.3,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Vajra has been reluctant to accept on TReDS for vendors our size. But I'll push it again."
+      },
+      {
+        "seg_id": "M5-013",
+        "start_sec": 153.5,
+        "end_sec": 165.1,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "Three, covenants. DSCR is 1.31 against covenant of 1.25. With the new loan and Q2 EBITDA at 13.9 percent, it's thin. We'll need Q2 limited review numbers, not provisional."
+      },
+      {
+        "seg_id": "M5-014",
+        "start_sec": 166.3,
+        "end_sec": 173.5,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Limited review will be signed on the 27th, after the board meeting. You'll have it the same evening."
+      },
+      {
+        "seg_id": "M5-018",
+        "start_sec": 211.9,
+        "end_sec": 217.5,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "And pricing. You've indicated 9.35. We have an offer from another bank at 9.05."
+      },
+      {
+        "seg_id": "M5-019",
+        "start_sec": 218.7,
+        "end_sec": 231.9,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "9.35 is one-year MCLR plus 45 basis points. I can try for 9.20 if the full CC and forex business stays with us. Below that I will need to go to head office."
+      },
+      {
+        "seg_id": "M5-020",
+        "start_sec": 233.1,
+        "end_sec": 237.5,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Try for 9.10. And Chairman's PG. Those are my two asks."
+      },
+      {
+        "seg_id": "M5-021",
+        "start_sec": 238.7,
+        "end_sec": 248.7,
+        "speaker": "Abhishek Rao",
+        "speaker_org": "Deccan Commercial Bank",
+        "text": "Noted. I need everything by Thursday 26th, except the limited review which comes on the 27th. If papers slip, the next committee is 16th December."
+      },
+      {
+        "seg_id": "M5-022",
+        "start_sec": 249.9,
+        "end_sec": 251.5,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "They won't slip. Sunita?"
+      },
+      {
+        "seg_id": "M5-023",
+        "start_sec": 252.7,
+        "end_sec": 254.2,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Thursday is fine."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C016"
+    ]
+  },
+  {
+    "meeting_id": "M6",
+    "title": "Weekly Operations Review (Week 48)",
+    "start": "2026-11-23T09:30:00+05:30",
+    "transcript_duration_min": 5.8,
+    "location": "Boardroom, Chakan Plant",
+    "source": "Teams recording, auto-transcribed",
+    "language": "en-IN",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Prakash Kulkarni",
+        "title": "Chief Operating Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sanjay Deshmukh",
+        "title": "Plant Head - Chakan",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Ganesh Pawar",
+        "title": "Head - Maintenance, Chakan",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Rohit Bhatia",
+        "title": "Head - Sales & Marketing",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "title": "Head - Quality",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sunita Raghavan",
+        "title": "Chief Financial Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Meenakshi Iyer",
+        "title": "Chief Human Resources Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Karthik Subramanian",
+        "title": "Head - IT & Digital",
+        "organisation": "Aravali Forge & Precision Ltd."
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M6-001",
+        "start_sec": 4,
+        "end_sec": 6.4,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Good morning. Let's go. FL-2 first."
+      },
+      {
+        "seg_id": "M6-002",
+        "start_sec": 7.6,
+        "end_sec": 24,
+        "speaker": "Ganesh Pawar",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sir, FL-2 restarted yesterday, Sunday, at 14:10. Clutch lining kit landed Saturday morning from Busan, Hanseo engineer worked through the night. We replaced the clutch-brake linings, seals and the pinion shaft bearing. Trial strokes okay, air pressure holding at 5.5 bar."
+      },
+      {
+        "seg_id": "M6-003",
+        "start_sec": 25.2,
+        "end_sec": 26.7,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Total downtime?"
+      },
+      {
+        "seg_id": "M6-004",
+        "start_sec": 27.9,
+        "end_sec": 35.1,
+        "speaker": "Ganesh Pawar",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "From 02:40 on the 17th to 14:10 on the 22nd. About 131 hours, five and a half days."
+      },
+      {
+        "seg_id": "M6-005",
+        "start_sec": 36.3,
+        "end_sec": 42.3,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "For a sixteen-hour PM we didn't do in October. What did it cost us, Prakash?"
+      },
+      {
+        "seg_id": "M6-006",
+        "start_sec": 43.5,
+        "end_sec": 54.7,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Around 320 tonnes of forging lost on FL-2. Spares and air freight 27.4 lakh. Sahyadri job work and FL-3 overtime about 19 lakh extra. Plus whatever Kestrel debits."
+      },
+      {
+        "seg_id": "M6-007",
+        "start_sec": 55.9,
+        "end_sec": 68.7,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I want a one-page note on this for the board. Not to blame anyone. But I want PM compliance reported every Monday in this meeting from now. Sanjay, Ganesh, both of you."
+      },
+      {
+        "seg_id": "M6-008",
+        "start_sec": 69.9,
+        "end_sec": 71.4,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Yes sir."
+      },
+      {
+        "seg_id": "M6-009",
+        "start_sec": 72.6,
+        "end_sec": 74.1,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Kestrel."
+      },
+      {
+        "seg_id": "M6-010",
+        "start_sec": 75.3,
+        "end_sec": 91.7,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Schedule was 4,200 stub axles by today. We've delivered 2,900. Balance 1,300 will go by the 26th. Gurpreet is saying they had to run their line with express trucks and they'll debit premium freight, some 4.8 lakh. He's sent a mail."
+      },
+      {
+        "seg_id": "M6-011",
+        "start_sec": 92.9,
+        "end_sec": 99.3,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "One issue there. Sahyadri delivered 1,800 forgings, but 140 were rejected at our incoming for underfill."
+      },
+      {
+        "seg_id": "M6-012",
+        "start_sec": 100.5,
+        "end_sec": 107.3,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Deduct from their bill. Rohit, negotiate Kestrel's freight, don't fight it. We were at fault. Vajra, Anjali."
+      },
+      {
+        "seg_id": "M6-013",
+        "start_sec": 108.5,
+        "end_sec": 128.9,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Sorting is closed. Out of 1,410 pieces at Pithampur, 17 were found with indication. In the 62 yard vehicles, one knuckle was suspect and was replaced. Here at Chakan, re-MPI of 3,260 pieces of other lots, zero found. So it is confined to that heat code, which matches the die theory."
+      },
+      {
+        "seg_id": "M6-014",
+        "start_sec": 130.1,
+        "end_sec": 131.6,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Root cause?"
+      },
+      {
+        "seg_id": "M6-015",
+        "start_sec": 132.8,
+        "end_sec": 162.8,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Occurrence: blocker die ran to about 9,400 strokes against a limit of 7,000, with wear at the arm radius, combined with billet temperature going below 1,150 on FL-2 because one induction coil was weak. Low temperature plus worn radius gives the lap. Detection: on the night shifts of 31st October and 1st November, MPI was done by a contract operator who was not Level 2 certified, and the UV light intensity log was not filled."
+      },
+      {
+        "seg_id": "M6-016",
+        "start_sec": 164,
+        "end_sec": 167.6,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Pradeep said he'll reject retraining as a root cause."
+      },
+      {
+        "seg_id": "M6-017",
+        "start_sec": 168.8,
+        "end_sec": 193.6,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "We're not giving that. Corrective actions are systemic. Stroke counter with hard interlock, already installed on FL-2 on Saturday. Pyrometer with auto-reject for cold billets. MPI only by certified permanent operators with a skill matrix displayed. And a second-stage MPI audit, 10 percent, by QA. Draft 8D is ready, I'll send it to you tonight, I need your sign-off by tomorrow noon."
+      },
+      {
+        "seg_id": "M6-018",
+        "start_sec": 194.8,
+        "end_sec": 197.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Send it. And the 153 vehicles?"
+      },
+      {
+        "seg_id": "M6-019",
+        "start_sec": 198.4,
+        "end_sec": 203.6,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "No formal decision yet from their safety committee. Arvind sir said this week."
+      },
+      {
+        "seg_id": "M6-020",
+        "start_sec": 204.8,
+        "end_sec": 207.6,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Audit on Thursday. Sanjay, are we ready?"
+      },
+      {
+        "seg_id": "M6-021",
+        "start_sec": 208.8,
+        "end_sec": 216.4,
+        "speaker": "Sanjay Deshmukh",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Die management register is digitised for FL-2. FL-1 and FL-3 will be done by Wednesday. Housekeeping is going on."
+      },
+      {
+        "seg_id": "M6-024",
+        "start_sec": 257.6,
+        "end_sec": 259.1,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Will do."
+      },
+      {
+        "seg_id": "M6-025",
+        "start_sec": 260.3,
+        "end_sec": 261.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Hartmann."
+      },
+      {
+        "seg_id": "M6-026",
+        "start_sec": 263,
+        "end_sec": 282.2,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Klaus and Lena land in Rajkot tonight. Tomorrow Rajkot plant, Hitesh is hosting. Wednesday Chakan, plant round in the morning, commercial discussion at 2. Sir, on the price. Sunita and I are not aligned. I want to go at 13.20 euros average. Their target will be under 13."
+      },
+      {
+        "seg_id": "M6-027",
+        "start_sec": 283.4,
+        "end_sec": 292.6,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "At 13.20, with steel going up and 90 days credit, EBITDA is under 14 percent. My floor is 13.85. I've sent the working."
+      },
+      {
+        "seg_id": "M6-028",
+        "start_sec": 293.8,
+        "end_sec": 302.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "We're not settling it here. Both of you, my office at 5 today. Nidhi isn't here, but the board pack. Sunita?"
+      },
+      {
+        "seg_id": "M6-029",
+        "start_sec": 303.4,
+        "end_sec": 310.6,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "It was due today. It'll go tomorrow evening, I'm waiting for the Vajra note and the capex annexure."
+      },
+      {
+        "seg_id": "M6-030",
+        "start_sec": 311.8,
+        "end_sec": 313.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Tomorrow, final. Prakash, anything else?"
+      },
+      {
+        "seg_id": "M6-031",
+        "start_sec": 315,
+        "end_sec": 327.8,
+        "speaker": "Prakash Kulkarni",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "MPCB consent to operate expires 30th November. Renewal application is in since 9th October, but there's a query on hazardous waste returns. Vinod is preparing the reply, it will need your signature."
+      },
+      {
+        "seg_id": "M6-032",
+        "start_sec": 329,
+        "end_sec": 331.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Get it to me by Thursday. Karthik?"
+      },
+      {
+        "seg_id": "M6-033",
+        "start_sec": 333,
+        "end_sec": 340.2,
+        "speaker": "Karthik Subramanian",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Tattva Labs demo on die-life prediction is tomorrow at 4. Given what just happened it's quite relevant, sir."
+      },
+      {
+        "seg_id": "M6-034",
+        "start_sec": 341.4,
+        "end_sec": 349,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "I'll be in the board pack review. You and Sanjay attend, give me a one-pager. Okay, thank you all."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C019"
+    ]
+  },
+  {
+    "meeting_id": "M7",
+    "title": "Hartmann Antriebstechnik - Technical and Commercial Discussion (HA-RFQ-2026-088)",
+    "start": "2026-11-25T14:00:00+05:30",
+    "transcript_duration_min": 4.4,
+    "location": "Boardroom, Chakan Plant",
+    "source": "Teams Rooms recording, auto-transcribed",
+    "language": "en",
+    "attendees": [
+      {
+        "name": "Vikram Shekhawat",
+        "title": "Managing Director & CEO",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Rohit Bhatia",
+        "title": "Head - Sales & Marketing",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Tanvi Joshi",
+        "title": "Manager - Exports",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Dr. Anjali Menon",
+        "title": "Head - Quality",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Sunita Raghavan",
+        "title": "Chief Financial Officer",
+        "organisation": "Aravali Forge & Precision Ltd."
+      },
+      {
+        "name": "Klaus Brenner",
+        "title": "Head of Global Sourcing",
+        "organisation": "Hartmann Antriebstechnik GmbH"
+      },
+      {
+        "name": "Lena Vogt",
+        "title": "Supplier Quality Engineer",
+        "organisation": "Hartmann Antriebstechnik GmbH"
+      }
+    ],
+    "segments": [
+      {
+        "seg_id": "M7-001",
+        "start_sec": 4,
+        "end_sec": 14.4,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "First, thank you for the hospitality. Rajkot yesterday and the plant tour this morning. And the lunch, I must say, was dangerous for the afternoon meeting."
+      },
+      {
+        "seg_id": "M7-002",
+        "start_sec": 15.6,
+        "end_sec": 20.8,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "[laughs] That was the plan, Klaus. We negotiate better after a Maharashtrian thali."
+      },
+      {
+        "seg_id": "M7-003",
+        "start_sec": 22,
+        "end_sec": 25.2,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Lena, maybe you start with the technical impressions."
+      },
+      {
+        "seg_id": "M7-004",
+        "start_sec": 26.4,
+        "end_sec": 52,
+        "speaker": "Lena Vogt",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Yes. Rajkot, very positive. Heat treatment is well controlled, the furnace charts and hardness traceability were good. The 5S was, I think, quite fresh, but good. Chakan, the 4,000 tonne line is impressive. Two observations. Die storage near FL-2 was not organized, dies on the floor without identification. And I saw a quarantine cage with many red-tagged steering knuckles. May I ask what happened?"
+      },
+      {
+        "seg_id": "M7-005",
+        "start_sec": 53.2,
+        "end_sec": 76.8,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Of course. We had a forging lap escape on one lot to a domestic commercial vehicle customer two weeks ago. Root cause was die life overrun combined with low billet temperature, and a detection gap at MPI on two night shifts. The 8D was submitted yesterday. The stroke-counter interlock you saw on FL-2 is one of the corrective actions."
+      },
+      {
+        "seg_id": "M7-006",
+        "start_sec": 78,
+        "end_sec": 88.8,
+        "speaker": "Lena Vogt",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Thank you for the direct answer. Could you share the 8D summary with us? Not to judge the defect. I want to see how you solve problems."
+      },
+      {
+        "seg_id": "M7-007",
+        "start_sec": 90,
+        "end_sec": 93.2,
+        "speaker": "Dr. Anjali Menon",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Yes, I'll send a customer-neutral version this week."
+      },
+      {
+        "seg_id": "M7-008",
+        "start_sec": 94.4,
+        "end_sec": 108.8,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Good. Commercial. The package is six part numbers, 310,000 pieces per year, start of production July 2027. PPAP samples we need by end of March. Our target price is 12.90 euros average per piece, FCA Mundra."
+      },
+      {
+        "seg_id": "M7-009",
+        "start_sec": 110,
+        "end_sec": 118.4,
+        "speaker": "Rohit Bhatia",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Klaus, 12.90 is a tough number for 20MnCr5 with isothermal annealing and your UT requirement. Our working is closer to mid-13s."
+      },
+      {
+        "seg_id": "M7-010",
+        "start_sec": 119.6,
+        "end_sec": 131.2,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "I know. But I have a Turkish supplier at 13.05 with ten days' sea freight instead of thirty-five. To justify India to my board, I need a clear gap."
+      },
+      {
+        "seg_id": "M7-011",
+        "start_sec": 132.4,
+        "end_sec": 148,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Klaus, let me be open. We will not be at 12.90. But we will give you a number on Monday that makes the decision easy, along with a raw material index formula so neither of us gambles on steel."
+      },
+      {
+        "seg_id": "M7-012",
+        "start_sec": 149.2,
+        "end_sec": 163.6,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "An index formula is welcome. We also expect productivity, 3 percent per year in years two and three. Payment 90 days net. And tooling, about 186,000 euros in your estimate, we prefer amortized in piece price."
+      },
+      {
+        "seg_id": "M7-013",
+        "start_sec": 164.8,
+        "end_sec": 177.6,
+        "speaker": "Sunita Raghavan",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "On tooling, we'd request at least 50 percent upfront on PPAP approval. And on currency, we'd like a band, plus or minus 3 percent around the reference rate, beyond which we share."
+      },
+      {
+        "seg_id": "M7-014",
+        "start_sec": 178.8,
+        "end_sec": 186.4,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Currency band, possible. Tooling, 50 percent at PPAP, let me check. 90 days is group policy, I cannot move."
+      },
+      {
+        "seg_id": "M7-015",
+        "start_sec": 187.6,
+        "end_sec": 200.8,
+        "speaker": "Lena Vogt",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "On sustainability. We need the product carbon footprint per part number, cradle to gate, by 11th December. And EcoVadis, you are Bronze today. We require Silver by end of 2027 for strategic suppliers."
+      },
+      {
+        "seg_id": "M7-016",
+        "start_sec": 202,
+        "end_sec": 212.8,
+        "speaker": "Tanvi Joshi",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "PCF we've started with a consultant, the 11th is achievable for all six parts. For renewable share, Chakan is at 38 percent solar through open access today."
+      },
+      {
+        "seg_id": "M7-017",
+        "start_sec": 214,
+        "end_sec": 225.2,
+        "speaker": "Lena Vogt",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Good. One more important point. Steel must come from our approved mill list. I checked, your main supplier Suryadeep is not on it. Kalinga Special Steels is approved."
+      },
+      {
+        "seg_id": "M7-018",
+        "start_sec": 226.4,
+        "end_sec": 231.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "That's useful. We are already starting trials with Kalinga on this grade."
+      },
+      {
+        "seg_id": "M7-019",
+        "start_sec": 232.4,
+        "end_sec": 248.4,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "Then timing. Your quotation by Monday 30th. We decide before Christmas, nomination letter by 18th December if all goes well. Vikram, honestly, technically you are in the top two. It is now price and my confidence in your problem solving."
+      },
+      {
+        "seg_id": "M7-020",
+        "start_sec": 249.6,
+        "end_sec": 261.2,
+        "speaker": "Vikram Shekhawat",
+        "speaker_org": "Aravali Forge & Precision Ltd.",
+        "text": "Fair. You'll have the quote Monday, the 8D summary this week, PCF by the 11th. And Klaus, come back in March for the PPAP run. Lunch will be lighter."
+      },
+      {
+        "seg_id": "M7-021",
+        "start_sec": 262.4,
+        "end_sec": 264.4,
+        "speaker": "Klaus Brenner",
+        "speaker_org": "Hartmann Antriebstechnik GmbH",
+        "text": "[laughs] No, keep the lunch."
+      }
+    ],
+    "access": "business",
+    "relatedIds": [
+      "C025"
+    ]
+  }
+]

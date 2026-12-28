@@ -1,0 +1,203 @@
+{
+  "meeting_id": "M4",
+  "title": "Wage Settlement - Union Meeting (Round 2)",
+  "start": "2026-11-20T15:00:00+05:30",
+  "transcript_duration_min": 4.2,
+  "location": "Conference Room 2, Chakan Plant",
+  "source": "Phone voice recorder, transcribed (Hindi in Roman script)",
+  "language": "hi-IN (Roman) with English and Marathi words",
+  "attendees": [
+    {
+      "name": "Vikram Shekhawat",
+      "title": "Managing Director & CEO",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Meenakshi Iyer",
+      "title": "Chief Human Resources Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Prakash Kulkarni",
+      "title": "Chief Operating Officer",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Sanjay Deshmukh",
+      "title": "Plant Head - Chakan",
+      "organisation": "Aravali Forge & Precision Ltd."
+    },
+    {
+      "name": "Dattatray Shinde",
+      "title": "President",
+      "organisation": "Aravali Kamgar Sanghatana (union)"
+    },
+    {
+      "name": "Santosh Gaikwad",
+      "title": "General Secretary",
+      "organisation": "Aravali Kamgar Sanghatana (union)"
+    }
+  ],
+  "segments": [
+    {
+      "seg_id": "M4-001",
+      "start_sec": 4.0,
+      "end_sec": 10.4,
+      "speaker": "Meenakshi Iyer",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Shinde saheb, Gaikwad ji, namaskar. Aaj ka agenda wage settlement ka second round hai. Pehle hum..."
+    },
+    {
+      "seg_id": "M4-002",
+      "start_sec": 11.6,
+      "end_sec": 27.2,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Madam, agenda baad mein. Pehle kal ke accident ki baat hogi. Ramesh Yadav ki ungli gayi hai. Contract ka ladka, teen mahine pehle aaya, usko trimming press pe akela daal diya. Light curtain bypass tha. Yeh kiski zimmedari hai?"
+    },
+    {
+      "seg_id": "M4-003",
+      "start_sec": 28.4,
+      "end_sec": 48.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Shinde saheb, aap bilkul sahi jagah se shuru kar rahe hain. Main kal raat hospital gaya tha, Ramesh se aur uske bhai se mila. Jo hua woh galat hua, aur zimmedari company ki hai. Treatment ka poora kharcha company uthayegi, aur jab tak woh kaam pe nahi lautta, poori wages milegi."
+    },
+    {
+      "seg_id": "M4-004",
+      "start_sec": 50.0,
+      "end_sec": 62.8,
+      "speaker": "Santosh Gaikwad",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Sir, kharcha toh dena hi hai, kanoon hai. Sawaal yeh hai ki bypass key machine mein kyun lagi thi? Supervisor ko pata tha. Production ke pressure mein safety band kar dete hain."
+    },
+    {
+      "seg_id": "M4-005",
+      "start_sec": 64.0,
+      "end_sec": 75.6,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Gaikwad ji, enquiry chal rahi hai. Vinod Salunkhe aur HR saath mein kar rahe hain. Mangalwar tak report aayegi. Jo bhi responsible hai, action hoga, supervisor ho ya manager."
+    },
+    {
+      "seg_id": "M4-006",
+      "start_sec": 76.8,
+      "end_sec": 92.8,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Mangalwar tak hum wait karenge. Lekin hamari teen maang hai. Ek, Ramesh ko compensation, ESIC ke upar. Do, theek hone ke baad usko company roll pe lena. Teen, sab trimming press ka safety audit, union ka ek aadmi saath mein."
+    },
+    {
+      "seg_id": "M4-007",
+      "start_sec": 94.0,
+      "end_sec": 107.2,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Teesri baat aaj se hi maan li. Sanjay, kal se audit shuru karo, union ka representative saath rahega. Pehli do pe main enquiry report ke baad jawab dunga, lekin mera irada positive hai."
+    },
+    {
+      "seg_id": "M4-008",
+      "start_sec": 108.4,
+      "end_sec": 114.0,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Theek hai. Ab settlement. Hamara demand aapke paas hai. 11,500 rupaye, teen saal mein."
+    },
+    {
+      "seg_id": "M4-009",
+      "start_sec": 115.2,
+      "end_sec": 125.6,
+      "speaker": "Meenakshi Iyer",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Shinde saheb, pichhla settlement 6,800 ka tha. Company ka offer 7,200 hai, aur usmein se 1,500 productivity se linked. Pieces per man-shift mein 6 percent improvement."
+    },
+    {
+      "seg_id": "M4-010",
+      "start_sec": 126.8,
+      "end_sec": 138.0,
+      "speaker": "Santosh Gaikwad",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Madam, mehangai dekho. Chakan mein kamre ka kiraya do saal mein dedh guna ho gaya. Aur bagal mein Vajra ke doosre vendor ne pichhle saal 10,000 diya hai."
+    },
+    {
+      "seg_id": "M4-011",
+      "start_sec": 139.2,
+      "end_sec": 150.0,
+      "speaker": "Prakash Kulkarni",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Unka base bhi alag hai aur unka product mix bhi. Hamara margin is saal neeche hai, steel ka rate badh raha hai, yeh aap bhi jaante ho."
+    },
+    {
+      "seg_id": "M4-012",
+      "start_sec": 151.2,
+      "end_sec": 161.2,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Sahab, margin ka hisaab hum nahi dekhte. Naya 62 crore ka press line lag raha hai, uske liye paisa hai. Kamgar ke liye nahi hai?"
+    },
+    {
+      "seg_id": "M4-013",
+      "start_sec": 162.4,
+      "end_sec": 182.4,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Shinde saheb, naya press line lagega toh hi agle das saal kaam rahega, aapke logon ke liye bhi. Main yeh nahi keh raha ki 7,200 final hai. Lekin 11,500 pe main board ke paas ja hi nahi sakta. 27 tareekh ko board meeting hai, main wahan se mandate leke aaunga."
+    },
+    {
+      "seg_id": "M4-014",
+      "start_sec": 183.6,
+      "end_sec": 192.0,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Aur contract workers ka? 40 log hain jinko paanch saal se zyada ho gaya. Wahi kaam, aadhi pagar. Unko permanent karo."
+    },
+    {
+      "seg_id": "M4-015",
+      "start_sec": 193.2,
+      "end_sec": 195.6,
+      "speaker": "Meenakshi Iyer",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "40 ek saath possible nahi hai..."
+    },
+    {
+      "seg_id": "M4-016",
+      "start_sec": 196.8,
+      "end_sec": 204.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Pehle saal mein 15, skill test ke basis pe. Baaki ka roadmap settlement mein likhenge. Yeh main soch sakta hoon."
+    },
+    {
+      "seg_id": "M4-017",
+      "start_sec": 206.0,
+      "end_sec": 220.8,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "15 kam hai. Lekin chalo, aapne number bola toh. Sahab, ek baat seedhi bol deta hoon. Sanghatana ko go-slow nahi karna hai. Lekin 31 December ke baad purana settlement khatam. Uske baad ladke mera bhi nahi sunenge."
+    },
+    {
+      "seg_id": "M4-018",
+      "start_sec": 222.0,
+      "end_sec": 236.8,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Samajh gaya. Agli meeting 4 December ko rakhte hain, tab tak main board se baat karke aata hoon. Aur Shinde saheb, 26 tareekh ko Vajra ka audit hai plant mein. Uss din mujhe aapka poora support chahiye."
+    },
+    {
+      "seg_id": "M4-019",
+      "start_sec": 238.0,
+      "end_sec": 243.6,
+      "speaker": "Dattatray Shinde",
+      "speaker_org": "Aravali Kamgar Sanghatana (union)",
+      "text": "Customer ke saamne Aravali ka naam kharab nahi hone denge. Woh alag baat hai."
+    },
+    {
+      "seg_id": "M4-020",
+      "start_sec": 244.8,
+      "end_sec": 250.0,
+      "speaker": "Vikram Shekhawat",
+      "speaker_org": "Aravali Forge & Precision Ltd.",
+      "text": "Dhanyavaad. Mujhe abhi nikalna padega, Meenakshi aur Prakash baaki points note kar lenge."
+    }
+  ]
+}

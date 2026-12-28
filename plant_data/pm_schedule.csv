@@ -1,0 +1,10 @@
+snapshot,pm_id,plant,equipment,task,criticality,due_date,status,done_date,remarks
+2026-11-28,PM-FL2-CB-Q3,Chakan,FL-2 2500T press,Clutch-brake unit quarterly overhaul,A,2026-10-12,DONE AS BREAKDOWN REPAIR,2026-11-22,Deferred by production (mail 23 Oct). Failed 17 Nov 02:40.
+2026-11-28,PM-FL3-LUB-11,Chakan,FL-3 4000T press,Centralised lubrication system service,A,2026-11-14,OVERDUE,,Maintenance asked for 6 hrs on 22 Nov; no slot given yet
+2026-11-28,PM-FL3-CB-Q4,Chakan,FL-3 4000T press,Clutch-brake unit inspection,A,2026-12-06,SCHEDULED,,
+2026-11-28,PM-FL1-TR-11,Chakan,FL-1 1600T press,Tie rod pre-load check,A,2026-11-30,SCHEDULED,,
+2026-11-28,PM-TP-LC-11,Chakan,Trimming presses TP-1 to TP-14,Monthly light curtain functional test,A,2026-11-10,DONE LATE,2026-11-21,Missed in restart week; done during post-incident audit
+2026-11-28,PM-IH2-COIL,Chakan,FL-2 induction heater,Coil no. 3 replacement,B,2026-11-18,DONE,2026-11-21,Low billet temperature linked to QPR 1187
+2026-11-28,PM-CMP2-11,Chakan,Air compressor 2,Service,B,2026-11-25,DONE,2026-11-25,
+2026-11-28,PM-RJK-HT2-BRN,Rajkot,Heat treatment furnace 2,Burner overhaul,A,2026-11-05,OVERDUE,,Burner trouble continuing; one shift lost in week 46; noted by Hartmann SQE
+2026-11-28,PM-RJK-RR-GB,Rajkot,Ring rolling mill,Gearbox oil change,B,2026-12-10,SCHEDULED,,

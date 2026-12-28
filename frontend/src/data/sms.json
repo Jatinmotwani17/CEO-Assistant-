@@ -1,0 +1,157 @@
+[
+  {
+    "sms_id": "S001",
+    "datetime": "2026-11-16T13:22:00+05:30",
+    "sender_id": "AX-INDIGO",
+    "text": "IndiGo: Booking confirmed. PNR ZK4T9Q. 6E 6291 PNQ-IDR 19NOV 07:10 and 6E 6294 IDR-PNQ 19NOV 18:40. Web check-in opens 48 hrs before departure.",
+    "access": "business",
+    "relatedIds": [
+      "E010",
+      "C006"
+    ]
+  },
+  {
+    "sms_id": "S002",
+    "datetime": "2026-11-17T02:58:00+05:30",
+    "sender_id": "VM-AFPLAN",
+    "text": "AFPL-ANDON: FL-2 BREAKDOWN logged 02:40. Category: Mechanical (clutch-brake). Escalation level L3. Shift in-charge: N Kale.",
+    "access": "business",
+    "relatedIds": [
+      "E006"
+    ]
+  },
+  {
+    "sms_id": "S003",
+    "datetime": "2026-11-17T09:05:00+05:30",
+    "sender_id": "AD-DCBANK",
+    "text": "DCB: Your CC a/c XX4471 utilisation is 92% of sanctioned limit as on 16-NOV-26. For queries contact your RM.",
+    "access": "business",
+    "relatedIds": [
+      "M5",
+      "E026"
+    ]
+  },
+  {
+    "sms_id": "S004",
+    "datetime": "2026-11-17T18:30:00+05:30",
+    "sender_id": "JM-GSTIND",
+    "text": "GSTIN 27XXXXX0000X1Z5: GSTR-3B for October 2026 is due on 20-11-2026. Please file on time to avoid late fee and interest.",
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "sms_id": "S005",
+    "datetime": "2026-11-18T07:40:00+05:30",
+    "sender_id": "AX-INDIGO",
+    "text": "IndiGo: Web check-in is now open for PNR ZK4T9Q, 6E 6291 PNQ-IDR 19NOV.",
+    "access": "business",
+    "relatedIds": [
+      "E010",
+      "C006"
+    ]
+  },
+  {
+    "sms_id": "S007",
+    "datetime": "2026-11-19T05:10:00+05:30",
+    "sender_id": "AX-INDIGO",
+    "text": "IndiGo: 6E 6291 PNQ-IDR is on time. Boarding gate 4 closes at 06:45.",
+    "access": "business",
+    "relatedIds": [
+      "E010",
+      "C006"
+    ]
+  },
+  {
+    "sms_id": "S008",
+    "datetime": "2026-11-19T14:23:00+05:30",
+    "sender_id": "VM-AFPLAN",
+    "text": "AFPL-ANDON: SAFETY INCIDENT logged at TP-6, Forge Shop, 14:20. Category: Injury. Escalation level L4 (MD).",
+    "access": "business",
+    "relatedIds": [
+      "E020"
+    ]
+  },
+  {
+    "sms_id": "S009",
+    "datetime": "2026-11-19T17:48:00+05:30",
+    "sender_id": "AX-INDIGO",
+    "text": "IndiGo: Your flight 6E 6294 IDR-PNQ on 19NOV is rescheduled. New departure 19:55, arrival 21:15. We regret the inconvenience.",
+    "access": "business",
+    "relatedIds": [
+      "E010",
+      "C010"
+    ]
+  },
+  {
+    "sms_id": "S011",
+    "datetime": "2026-11-20T12:05:00+05:30",
+    "sender_id": "AD-DCBANK",
+    "text": "DCB: Rs 6,42,18,500.00 debited from CC a/c XX4471 on 20-NOV-26 towards GST payment. CPIN ending 7731.",
+    "access": "business",
+    "relatedIds": []
+  },
+  {
+    "sms_id": "S012",
+    "datetime": "2026-11-21T07:52:00+05:30",
+    "sender_id": "VM-AFPLAN",
+    "text": "AFPL-STORES: GRN 26/11/3391 - Clutch-brake lining kit, Hanseo Presstech - received at Chakan main gate 07:50.",
+    "access": "business",
+    "relatedIds": [
+      "E011",
+      "S014"
+    ]
+  },
+  {
+    "sms_id": "S014",
+    "datetime": "2026-11-22T14:12:00+05:30",
+    "sender_id": "VM-AFPLAN",
+    "text": "AFPL-ANDON: FL-2 RESTORED 14:10. Downtime 131.5 hrs. Closed by: G Pawar.",
+    "access": "business",
+    "relatedIds": [
+      "E029",
+      "S002"
+    ]
+  },
+  {
+    "sms_id": "S015",
+    "datetime": "2026-11-23T09:02:00+05:30",
+    "sender_id": "AD-MSEDCL",
+    "text": "MSEDCL: HT consumer 1706XXXXXX90 (Chakan). Bill for Oct-2026 Rs 2,86,40,310. Due date 28-11-2026.",
+    "access": "business",
+    "relatedIds": [
+      "WA:dm_sunita"
+    ]
+  },
+  {
+    "sms_id": "S018",
+    "datetime": "2026-11-26T23:15:00+05:30",
+    "sender_id": "VM-AFPLAN",
+    "text": "AFPL-DIESHOP: Die KT-CS-3105-FIN-03 (FL-3) withdrawn at 6,240 strokes, limit 6,000. Reason code: OVER LIFE / customer audit NC.",
+    "access": "business",
+    "relatedIds": [
+      "E042"
+    ]
+  },
+  {
+    "sms_id": "S019",
+    "datetime": "2026-11-27T15:12:00+05:30",
+    "sender_id": "AD-DCBANK",
+    "text": "DCB: Rs 3,10,00,000.00 credited to CC a/c XX4471 on 27-NOV-26 by NEFT from VAJRA MOTORS LTD. Avl limit Rs 7.96 Cr.",
+    "access": "business",
+    "relatedIds": [
+      "WA:dm_sunita",
+      "E044"
+    ]
+  },
+  {
+    "sms_id": "S020",
+    "datetime": "2026-11-28T12:14:00+05:30",
+    "sender_id": "AD-DCBANK",
+    "text": "DCB: Rs 2,86,40,310.00 debited from CC a/c XX4471 on 28-NOV-26 towards MSEDCL bill payment.",
+    "access": "business",
+    "relatedIds": [
+      "WA:dm_sunita",
+      "S015"
+    ]
+  }
+]

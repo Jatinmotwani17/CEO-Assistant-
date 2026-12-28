@@ -1,0 +1,62 @@
+[
+  {
+    "record_id": "SCH-2026-11-28-KT-SA-5520",
+    "as_on": "2026-11-28",
+    "customer": "Kestrel Tractors",
+    "part_no": "KT-SA-5520",
+    "part": "Stub axle",
+    "schedule_qty": 4200,
+    "due_date": "2026-11-23",
+    "dispatched_qty": 4200,
+    "status": "Closed late on 26 Nov (2,900 by due date)",
+    "access": "business"
+  },
+  {
+    "record_id": "SCH-2026-11-28-KT-CS-3105",
+    "as_on": "2026-11-28",
+    "customer": "Kestrel Tractors",
+    "part_no": "KT-CS-3105",
+    "part": "Crankshaft",
+    "schedule_qty": 2600,
+    "due_date": "2026-11-30",
+    "dispatched_qty": 2310,
+    "status": "On track",
+    "access": "business"
+  },
+  {
+    "record_id": "SCH-2026-11-28-VM-SK-4471",
+    "as_on": "2026-11-28",
+    "customer": "Vajra Motors",
+    "part_no": "VM-SK-4471",
+    "part": "Steering knuckle",
+    "schedule_qty": 9800,
+    "due_date": "2026-11-30",
+    "dispatched_qty": 8150,
+    "status": "At risk; 100% MPI certification in force; replacement of lot H2610-417 pending",
+    "access": "business"
+  },
+  {
+    "record_id": "SCH-2026-11-28-VM-AB-2290",
+    "as_on": "2026-11-28",
+    "customer": "Vajra Motors",
+    "part_no": "VM-AB-2290",
+    "part": "Front axle beam",
+    "schedule_qty": 3100,
+    "due_date": "2026-11-30",
+    "dispatched_qty": 2890,
+    "status": "On track",
+    "access": "business"
+  },
+  {
+    "record_id": "SCH-2026-11-28-BD-CR-1180",
+    "as_on": "2026-11-28",
+    "customer": "Bharat Driveline Systems",
+    "part_no": "BD-CR-1180",
+    "part": "Connecting rod",
+    "schedule_qty": 42000,
+    "due_date": "2026-11-30",
+    "dispatched_qty": 38400,
+    "status": "On track",
+    "access": "business"
+  }
+]

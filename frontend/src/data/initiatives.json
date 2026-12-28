@@ -1,0 +1,187 @@
+[
+  {
+    "id": "INIT_FL4",
+    "type": "project",
+    "title": "FL-4 6,300T press line",
+    "status": "Financing documents pending",
+    "owner": "Sunita Raghavan",
+    "ownerKey": "sunita",
+    "dueDate": "2026-12-02",
+    "meta": "Rs 62 Cr project · Rs 45 Cr term loan",
+    "milestones": [
+      {
+        "id": "FL4_REPORT",
+        "label": "FL-4 project report received by DCB",
+        "done": true,
+        "date": "2026-11-27",
+        "sourceIds": [
+          "E044"
+        ]
+      },
+      {
+        "id": "FL4_PRESS_QUOTE",
+        "label": "Third press vendor quotation",
+        "done": false,
+        "dueDate": "2026-11-30",
+        "sourceIds": [
+          "TK016",
+          "E044"
+        ]
+      },
+      {
+        "id": "FL4_VAJRA_CONFIRM",
+        "label": "Vajra Rs 7.3 Cr payment confirmation",
+        "done": false,
+        "dueDate": "2026-11-30",
+        "sourceIds": [
+          "TK015",
+          "E044"
+        ]
+      },
+      {
+        "id": "FL4_CREDIT_COMMITTEE",
+        "label": "Credit committee",
+        "done": false,
+        "dueDate": "2026-12-02",
+        "sourceIds": [
+          "E026",
+          "E044"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "E044",
+      "TK016",
+      "TK015",
+      "M5",
+      "E013",
+      "E026",
+      "TK006"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "INIT_TATTVA",
+    "type": "project",
+    "title": "Tattva Labs die-life pilot",
+    "status": "Decision due",
+    "owner": "Vikram Shekhawat",
+    "ownerKey": "vikram",
+    "dueDate": "2026-12-15",
+    "meta": "12-week pilot · Rs 18 lakh fixed · 50% creditable",
+    "milestones": [
+      {
+        "id": "TATTVA_DEMO",
+        "label": "Demo and pilot proposal received",
+        "done": true,
+        "date": "2026-11-24",
+        "sourceIds": [
+          "E037",
+          "C022"
+        ]
+      },
+      {
+        "id": "TATTVA_DECISION",
+        "label": "Pilot go/no-go decision",
+        "done": false,
+        "dueDate": "2026-12-15",
+        "sourceIds": [
+          "TK013",
+          "E037"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "E037",
+      "TK013",
+      "E023",
+      "C022"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "INIT_GUARDING",
+    "type": "project",
+    "title": "Machine guarding audit vendor",
+    "status": "Approval due",
+    "owner": "Prakash Kulkarni",
+    "ownerKey": "prakash",
+    "dueDate": "2026-12-01",
+    "meta": "Audit vendor approval",
+    "milestones": [
+      {
+        "id": "GUARD_VENDOR",
+        "label": "Approve machine guarding audit vendor",
+        "done": false,
+        "dueDate": "2026-12-01",
+        "sourceIds": [
+          "TK014"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "TK014",
+      "WA:dm_prakash"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "INIT_ERP",
+    "type": "erp",
+    "title": "ERP integration",
+    "status": "Steering scheduled",
+    "owner": "Karthik Subramanian",
+    "dueDate": "2026-12-01",
+    "meta": "Next steering committee · Tue 1 Dec, 10:00",
+    "progress": {
+      "pct": 45,
+      "label": "Sample",
+      "sample": true
+    },
+    "milestones": [],
+    "sourceIds": [
+      "C033",
+      "C007",
+      "WA:dm_deepa",
+      "E010"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "ACH_8D",
+    "type": "achievement",
+    "title": "Final 8D report sent to Vajra Motors",
+    "date": "2026-11-24",
+    "meta": "Sent 24 Nov 2026, 13:05 IST",
+    "sourceIds": [
+      "E035",
+      "TK012"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "ACH_KESTREL",
+    "type": "achievement",
+    "title": "Kestrel premium freight claim closed at Rs 3.6 lakh",
+    "date": "2026-11-24",
+    "meta": "Agreed 24 Nov against Rs 4.8 lakh claim",
+    "sourceIds": [
+      "WA:dm_rohit",
+      "TK009",
+      "E030"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "ACH_INTERLOCK",
+    "type": "achievement",
+    "title": "FL-2 stroke-counter interlock installed",
+    "date": "2026-11-21",
+    "meta": "Hard interlock on FL-2",
+    "sourceIds": [
+      "E032",
+      "M6"
+    ],
+    "access": "business"
+  }
+]

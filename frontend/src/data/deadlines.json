@@ -1,0 +1,109 @@
+[
+  {
+    "id": "DT_HARTMANN",
+    "title": "Hartmann quotation due",
+    "label": "deadline",
+    "date": "2026-11-30",
+    "severity": "high",
+    "threadId": "T-HARTMANN-PRICE",
+    "calendarEventId": "C032",
+    "ownerId": "vikram",
+    "taskId": "TK001",
+    "sourceIds": [
+      "E045",
+      "E040"
+    ],
+    "relatedIds": [
+      "E045",
+      "E040",
+      "C032",
+      "TK001"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "DT_STEEL",
+    "title": "Suryadeep offer expires",
+    "label": "deadline",
+    "date": "2026-11-30",
+    "severity": "high",
+    "threadId": "T-STEEL",
+    "calendarEventId": null,
+    "ownerId": "vikram",
+    "taskId": "TK005",
+    "sourceIds": [
+      "E033",
+      "E034"
+    ],
+    "relatedIds": [
+      "E033",
+      "E034",
+      "TK005"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "DT_MPCB",
+    "title": "MPCB consent expires",
+    "label": "deadline",
+    "date": "2026-11-30",
+    "severity": "high",
+    "threadId": "T-MPCB",
+    "calendarEventId": null,
+    "ownerId": "vikram",
+    "taskId": "TK002",
+    "sourceIds": [
+      "E041"
+    ],
+    "relatedIds": [
+      "E041",
+      "M6",
+      "WA:dm_deepa"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "DT_BANK",
+    "title": "Bank documents due; owner Sunita",
+    "label": "deadline",
+    "date": "2026-11-30",
+    "severity": "high",
+    "threadId": "T-BANK",
+    "calendarEventId": null,
+    "ownerId": "sunita",
+    "taskId": "TK006",
+    "sourceIds": [
+      "E044"
+    ],
+    "relatedIds": [
+      "E044",
+      "E026",
+      "M5",
+      "TK015"
+    ],
+    "access": "business"
+  },
+  {
+    "id": "DT_VAJRA_PAY",
+    "title": "Vajra balance Rs 4.20 Cr due",
+    "label": "deadline",
+    "date": "2026-11-30",
+    "severity": "high",
+    "threadId": "T-VAJRA-QPR",
+    "calendarEventId": null,
+    "ownerId": "sunita",
+    "taskId": "TK015",
+    "sourceIds": [
+      "S019",
+      "WA:dm_sunita",
+      "E044"
+    ],
+    "relatedIds": [
+      "S019",
+      "WA:dm_sunita",
+      "E044",
+      "TK012"
+    ],
+    "access": "business"
+  }
+]

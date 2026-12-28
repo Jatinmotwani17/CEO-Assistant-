@@ -1,0 +1,266 @@
+[
+  {
+    "id": "SOP-DIE-LIFE",
+    "title": "Die life prediction and monitoring",
+    "department": "Safety",
+    "owner": "Prakash Kulkarni",
+    "plant": "Chakan",
+    "version": "1.0",
+    "status": "approved",
+    "effectiveDate": "2026-11-25",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "steps": [
+          "Monitor die life status across all plant lines",
+          "Flag over-life dies before they affect product quality",
+          "Maintain die life register with stroke counts"
+        ]
+      },
+      {
+        "heading": "Life limit thresholds",
+        "steps": [
+          "FL-2 dies: life limit 7000-9000 strokes (per plantDieLife.json)",
+          "FL-3 dies: life limit 5000-6000 strokes (per plantDieLife.json)",
+          "When strokes_done exceeds life_limit_strokes, flag for replacement"
+        ]
+      },
+      {
+        "heading": "Alert workflow",
+        "steps": [
+          "Automated flag when die reaches 80% of life limit",
+          "Maintenance team reviews flagged dies at weekly meeting",
+          "Replace die if condition monitoring shows degradation"
+        ]
+      },
+      {
+        "heading": "Related risk",
+        "steps": [
+          "RK-FL3-PM-OVERDUE: FL-3 finisher die KT-CS-3105-FIN-03 over life (6,240 against 6,000)",
+          "RK-VAJRA-AUDIT: audit scored 81/100 with die-life NCs"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "RK_VAJRA_AUDIT",
+      "MT_VAJRA_QPR",
+      "C027"
+    ],
+    "label": "Sample SOP, not company policy"
+  },
+  {
+    "id": "SOP-PM-DEFFERAL",
+    "title": "Preventive maintenance deferral procedure",
+    "department": "Safety",
+    "owner": "Prakash Kulkarni",
+    "plant": "Chakan",
+    "version": "1.1",
+    "status": "draft",
+    "effectiveDate": "2026-12-01",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "steps": [
+          "Define criteria for deferring preventive maintenance without compromising safety",
+          "Establish approval workflow for maintenance deferrals"
+        ]
+      },
+      {
+        "heading": "Deferral Criteria",
+        "steps": [
+          "Equipment can operate beyond rated life if condition monitoring shows no degradation",
+          "Third-party audit confirms structural integrity",
+          "Production impact assessment completed"
+        ]
+      },
+      {
+        "heading": "Approval Workflow",
+        "steps": [
+          "Plant manager submits deferral request with supporting evidence",
+          "Safety officer reviews and validates condition monitoring data",
+          "Maintenance engineering confirms no safety risk",
+          "MD & CEO sign-off required for deferrals beyond 30 days"
+        ]
+      },
+      {
+        "heading": "FL-3 lubrication PM",
+        "steps": [
+          "FL-3 centralised lubrication service (PM-FL3-LUB-11) is critical to press safety and cannot be deferred without the approval workflow above",
+          "The overdue FL-3 lubrication PM must be scheduled with a confirmed shutdown slot before any further deferral is requested"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "TK008",
+      "RK_FL3_PM_OVERDUE",
+      "MT_FL2_PM"
+    ],
+    "label": "Sample SOP, not company policy"
+  },
+  {
+    "id": "SOP-MPI-QUALIFICATION",
+    "title": "MPI operator qualification",
+    "department": "Safety",
+    "owner": "Prakash Kulkarni",
+    "plant": "Chakan",
+    "version": "1.0",
+    "status": "approved",
+    "effectiveDate": "2026-11-25",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "steps": [
+          "Ensure all MPI operators are qualified and certified",
+          "Maintain records of MPI training and certification dates",
+          "Prefer certified operators for critical die inspections"
+        ]
+      },
+      {
+        "heading": "Qualification criteria",
+        "steps": [
+          "Complete approved MPI training course",
+          "Pass practical assessment on MPI equipment",
+          "Certification valid for 12 months, then renewal required",
+          "Record certification in employee training file"
+        ]
+      },
+      {
+        "heading": "Inspection protocol",
+        "steps": [
+          "Use MPI to detect surface cracks on forgings and dies",
+          "Document all findings in the inspection register",
+          "Remove from service any component with detected cracks"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "RK_VAJRA_AUDIT",
+      "MT_VAJRA_QPR",
+      "C027"
+    ],
+    "label": "Sample SOP, not company policy"
+  },
+  {
+    "id": "SOP-PRESS-SAFETY",
+    "title": "Press safety procedures",
+    "department": "Safety",
+    "owner": "Prakash Kulkarni",
+    "plant": "Chakan",
+    "version": "1.0",
+    "status": "approved",
+    "effectiveDate": "2026-11-25",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "steps": [
+          "Ensure safe operation of hydraulic and mechanical presses",
+          "Prevent accidents from press operation, setup, or maintenance",
+          "Maintain press safety records for compliance"
+        ]
+      },
+      {
+        "heading": "Safety checks",
+        "steps": [
+          "Daily: verify press guards and emergency stops are functional",
+          "Weekly: check hydraulic fluid levels and leaks",
+          "Monthly: conduct full safety audit of press area"
+        ]
+      },
+      {
+        "heading": "Incident reporting",
+        "steps": [
+          "Report any press-related incident immediately to plant manager",
+          "Document incident in the safety register",
+          "Conduct root cause analysis for all reportable incidents"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "RK_VAJRA_AUDIT",
+      "RK_TP6_SAFETY",
+      "MT_INCIDENT",
+      "TK014"
+    ],
+    "label": "Sample SOP, not company policy"
+  },
+  {
+    "id": "SOP-PROCUREMENT-APPROVAL",
+    "title": "Procurement approval procedure",
+    "department": "Purchasing",
+    "owner": "Prakash Kulkarni",
+    "plant": "Chakan",
+    "version": "1.0",
+    "status": "approved",
+    "effectiveDate": "2026-11-25",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Purpose",
+        "steps": [
+          "Ensure all procurement purchases follow approved approval workflow",
+          "Maintain purchase order records for audit and compliance",
+          "Prevent unauthorized purchases that could affect plant operations"
+        ]
+      },
+      {
+        "heading": "Approval workflow",
+        "steps": [
+          "Requestor submits purchase request with justification and budget code",
+          "Department head reviews and approves or rejects request",
+          "Purchasing department issues purchase order upon approval",
+          "MD & CEO sign-off required for purchases over Rs 25 Cr"
+        ]
+      },
+      {
+        "heading": "Purchase order tracking",
+        "steps": [
+          "Track PO status from initiation to delivery",
+          "Verify receipt against PO terms and quality standards",
+          "Close PO in system upon satisfactory receipt and inspection"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "TK016"
+    ],
+    "label": "Sample SOP, not company policy"
+  },
+  {
+    "id": "SOP-PM-OUTDATED",
+    "title": "Old preventive maintenance procedure (retired)",
+    "department": "Safety",
+    "owner": "Prakash Kulkarni",
+    "plant": "Rajkot",
+    "version": "0.5",
+    "status": "outdated",
+    "effectiveDate": "2024-01-01",
+    "access": "business",
+    "sections": [
+      {
+        "heading": "Previous PM schedule",
+        "steps": [
+          "FL-3 centralised lubrication system service (old interval)",
+          "Monthly PM checklist for all machine guards",
+          "Quarterly die life review"
+        ]
+      },
+      {
+        "heading": "Retired",
+        "steps": [
+          "Replaced by SOP-PM-DEFFERAL (draft) and SOP-PM-APPROVED (approved)",
+          "Do not use for new maintenance decisions"
+        ]
+      }
+    ],
+    "relatedIds": [
+      "TK008",
+      "RK_FL3_PM_OVERDUE",
+      "MT_FL2_PM"
+    ],
+    "label": "Sample SOP, not company policy"
+  }
+]

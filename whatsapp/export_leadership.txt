@@ -1,0 +1,46 @@
+[14/11/26, 7:25:09 PM] Rohit Bhatia: Heads up team. Vajra Pithampur line stopped at 6:40 pm. Crack indication found on 3 knuckles VM-SK-4471. Pradeep Nambiar just called me.
+[14/11/26, 7:31:13 PM] Dr. Anjali Menon: Getting heat code details. Asking QA to pull retained samples of all lots dispatched this month.
+[14/11/26, 7:40:41 PM] Vikram Shekhawat: Rohit call me now.
+[14/11/26, 10:20:16 PM] Rohit Bhatia: Line restarted 10:10 pm with an older lot. Stoppage 3.5 hrs. Formal QPR will come Monday.
+[15/11/26, 10:05:45 AM] Dr. Anjali Menon: All 3 pcs are from heat code H2610-417. Lot size 1,840. Dispatched 3-6 Nov. Holding all knuckle FG + WIP at Chakan till re-MPI.
+[15/11/26, 10:12:57 AM] Vikram Shekhawat: Ok. Sorting team should be ready to move the moment they ask. Don't wait for the QPR.
+[16/11/26, 8:20:49 AM] Prakash Kulkarni: Reminder: ops review 9:30 boardroom. Hitesh on Teams.
+[16/11/26, 5:10:37 PM] Vikram Shekhawat: Vajra call done. Summary: 430 pcs already consumed = 215 vehicles, 153 already at dealers. Debit 38.6L for line stoppage. Audit at Chakan on 26th. I'm going to Pithampur Thursday. This is priority no. 1 for everyone till the audit.
+[16/11/26, 5:14:44 PM] Sunita Raghavan: 153 in the field 😟 Nidhi pls check the recall cover wording tonight.
+[16/11/26, 9:02:08 PM] Nidhi Agarwal: Checked. Policy has a product recall extension, sub-limit 2 Cr, deductible 5L. Need to confirm with the broker whether an OEM-initiated service campaign is covered. Will call them tomorrow.
+[17/11/26, 6:02:07 AM] Prakash Kulkarni: FL-2 down since 2:40 am. Clutch-brake failure. Ganesh's team has opened it. Looks bad. Details by 8.
+[17/11/26, 6:20:10 AM] Vikram Shekhawat: The same clutch Ganesh flagged yesterday?
+[17/11/26, 6:21:36 AM] Prakash Kulkarni: Yes.
+[17/11/26, 8:15:51 AM] Prakash Kulkarni: Update: clutch linings + seals gone, pinion shaft bearing damaged. Bearing available with Hanseo's Pune agent. Lining kit has to come from Busan. Realistic restart 21st-22nd.
+[17/11/26, 8:22:22 AM] Rohit Bhatia: That hits Kestrel stub axle (4,200 due 23rd) and the Vajra knuckle replacement both 🙈
+[17/11/26, 8:30:08 AM] Vikram Shekhawat: Prakash - recovery plan by 4 pm. Outsource, FL-3 overtime, whatever it takes. Rohit - call Kestrel today itself, tell them before they find out.
+[17/11/26, 4:52:29 PM] Prakash Kulkarni: Plan mailed. Sahyadri Forge Bhosari can do 1,800 stub axle forgings on their 2500T. Knuckle moves to FL-3 after die trial. Extra cost ~19L. Need your ok.
+[17/11/26, 5:05:02 PM] Vikram Shekhawat: Approved. Go.
+[18/11/26, 12:10:09 PM] Imran Qureshi: Suryadeep call done. They are at +2,400 from 1 Dec (45 days) or +2,100 (30 days). We countered +1,500 from 1 Jan. Naresh will revert Monday. Also their bar mill is shut 5-12 Dec, we must lift 60% of Dec qty by the 4th.
+[18/11/26, 12:15:03 PM] Sunita Raghavan: Front-loading ~1,560 t means about 12.5 Cr of payables bunching in mid Jan. Noted for cash flow.
+[18/11/26, 7:40:19 PM] Dr. Anjali Menon: Sorting status Pithampur: 1,212 checked, 11 found with indication. Balance tomorrow and day after.
+[19/11/26, 2:41:41 PM] Sanjay Deshmukh: Accident on trimming press TP-6, B shift. Contract operator Ramesh Yadav, left index finger crush injury. Taken to hospital in company ambulance. Vinod is with him.
+[19/11/26, 2:43:13 PM] Meenakshi Iyer: Leaving for the hospital now.
+[19/11/26, 2:50:39 PM] Prakash Kulkarni: MD is inside Vajra plant, phone will be off. I've messaged him separately. TP-6 sealed.
+[19/11/26, 4:35:23 PM] Vikram Shekhawat: Just saw this. How is he? I land late evening, will go straight to the hospital. Nobody touches that press till Vinod finishes.
+[19/11/26, 4:40:51 PM] Meenakshi Iyer: Stable. Doctors say partial amputation of the fingertip could not be avoided. Family informed, his brother is here.
+[20/11/26, 9:30:29 AM] Nidhi Agarwal: Board meeting notice issued for 27 Nov 11 am. Pack inputs to me by Sat 21st EOD please: Sunita (Q2 + capex), Rohit (Hartmann, Vajra commercial), Anjali (quality note), Meenakshi (wage settlement + safety), Prakash (FL-2 note).
+[20/11/26, 7:05:17 PM] Dr. Anjali Menon: Sorting closed at Pithampur. 17 of 1,410. Yard vehicles: 1 knuckle of 124 suspect, replaced.
+[21/11/26, 12:45:50 PM] Sunita Raghavan: DCB meeting done. Credit committee 2 Dec. All papers by Thu 26th. They have heard about the Vajra issue from the market btw.
+[22/11/26, 2:15:03 PM] Prakash Kulkarni: FL-2 running. First stroke 14:10. 🙏
+[22/11/26, 2:18:10 PM] Vikram Shekhawat: Good. Thank the maintenance team from my side. Ganesh gets to say I told you so exactly once.
+[23/11/26, 9:10:11 PM] Nidhi Agarwal: Board pack: still waiting for the Vajra note (Anjali) and capex annexure (Sunita). Will circulate tomorrow evening, 1 day late. Have informed the directors.
+[24/11/26, 10:55:58 AM] Imran Qureshi: Suryadeep final: +2,400 from 1 Dec with 45 days or +2,100 with 30 days. Valid till 30 Nov. No movement on Jan start. Recommendation mailed.
+[24/11/26, 1:10:32 PM] Dr. Anjali Menon: 8D submitted to Vajra.
+[24/11/26, 8:15:38 PM] Hitesh Vaghela: Hartmann Rajkot visit went well. Lena spent 2 hrs in HT, appreciated traceability. Only remark was furnace 2 burner. They have left for Pune, landing 9:40 pm.
+[25/11/26, 11:20:33 AM] Rohit Bhatia: Vajra safety committee decision: service campaign for all 153 vehicles at dealers. Est cost 14.2L, will be debited. Mail from Arvind sir.
+[25/11/26, 11:26:09 AM] Vikram Shekhawat: Expected. Accept it without argument. Nidhi - lodge the insurance intimation today.
+[25/11/26, 11:40:37 AM] Nidhi Agarwal: Will do. Broker says campaign cost is claimable under the recall extension but with the 5L deductible, and line stoppage debit is NOT covered.
+[25/11/26, 5:30:19 PM] Rohit Bhatia: Hartmann commercial done. Target 12.90, Turkish quote at 13.05. Quote due Monday. Nomination by 18 Dec. And they want Kalinga steel. Suryadeep is not on their approved list!
+[25/11/26, 5:34:29 PM] Imran Qureshi: That changes my Suryadeep negotiation nicely 🙂
+[26/11/26, 6:20:49 PM] Dr. Anjali Menon: Vajra audit closing meeting over. Score 81/100. 2 major NCs: (1) die life interlock not yet on FL-1/FL-3, and they caught one FL-3 finisher die over limit (2) MPI operator qualification. Conditional approval, re-audit in 45 days. CAP due in 7 days.
+[26/11/26, 6:24:58 PM] Vikram Shekhawat: 81 is not what I wanted but it's honest. Closure plan for both majors on my table Monday. Sanjay - that FL-3 die comes off tonight.
+[26/11/26, 6:31:23 PM] Sanjay Deshmukh: Already removed sir. Replacement die loaded in C shift.
+[27/11/26, 2:40:42 PM] Nidhi Agarwal: Board outcomes: Q2 results approved. FL-4 capex approved subject to term loan sanction + export order visibility. Wage settlement mandate up to 9,000. Third-party machine guarding audit within 30 days. Summary on mail.
+[27/11/26, 3:20:31 PM] Sunita Raghavan: 3.10 Cr received from Vajra today. Balance 4.20 Cr of the promised 7.3 is still pending for the 30th.
+[28/11/26, 11:45:49 AM] Vikram Shekhawat: Good fortnight's work in a bad fortnight. Monday priorities: Hartmann quote out, Suryadeep decision, MPCB reply uploaded, Vajra NC closure plan. Enjoy Sunday.
