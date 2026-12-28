@@ -1,14 +1,16 @@
 # Aravali CEO Assistant — 5-minute demo script
 
-**Setup:** from `frontend/`: `npm run build` then `npx next start --port 4311` (or `npm run dev`). Open `http://localhost:4311/` in a desktop browser (1440 px recommended; also works at 768 px and 390 px). The demo date is fixed at **Mon 30 Nov 2026 IST**. Everything is sample data; approvals, replies, new tasks and status changes stay in browser memory and reset on refresh.
+**Setup:** start PostgreSQL (`docker compose up -d` in `backend/`), migrate and seed (`alembic upgrade head`, `python -m app.cli import-data`, `python -m app.cli seed-user`), then run FastAPI (`uvicorn app.main:app --port 8000`). In `frontend/`: `npm run build` then `npx next start -p 4311` (set `BACKEND_URL` before build if the API runs elsewhere). Open `http://localhost:4311/login` in a browser (1440 px recommended; also works at 768 px and 390 px). The demo date is fixed at **Mon 30 Nov 2026 IST** from `backend/.env`. Everything is sample data; saved replies, new tasks and status changes persist in the demo PostgreSQL database and survive refresh. To restore the seed before a repeat demo, run `python -m app.cli reset` from `backend/` and type `reset` (or `reset --yes`).
 
-## 0:00–0:45 — Dashboard
+## 0:00–0:45 — Login and Dashboard
 
-1. Open `/`.
+1. Open `/login` and sign in with `CEO_EMAIL` / `CEO_PASSWORD` from `backend/.env`.
+   - Opening any screen while logged out redirects to `/login`; check a wrong password shows **Invalid email or password.**
+2. Open `/` (Dashboard).
    - Point out **Needs you today** above the KPI row: **3 CEO decisions**, **5 deadlines today**, **2 overdue tasks**, and the **13:00 Vajra Motors commercial review** Sample tile.
    - KPIs: **Q2 FY27 revenue Rs 301 Cr**, **Q2 FY27 EBITDA 13.9%**, **H1 FY27 revenue Rs 588 Cr** (compact 3-column cards on mobile).
-2. Show **Plan vs actual** with clearly visible Plan/Actual bars and legend; switch plant **Rajkot** and **Production trend → Downtime**.
-3. Scroll to **Die life** (10 dies on desktop; mobile shows top 3 with **Show all 10 dies** / **Show top 3**) and **Projects in motion** (mobile cards collapsed with an expand chevron; ERP progress bar is labelled **Sample**).
+3. Show **Plan vs actual** with clearly visible Plan/Actual bars and legend; switch plant **Rajkot** and **Production trend → Downtime**.
+4. Scroll to **Die life** (10 dies on desktop; mobile shows top 3 with **Show all 10 dies** / **Show top 3**) and **Projects in motion** (mobile cards collapsed with an expand chevron; ERP progress bar is labelled **Sample**).
 
 ## 0:45–1:45 — Mail → Calendar briefings → TK003
 
@@ -20,7 +22,7 @@
    - `/calendar?event=C008` — no written briefing, so **Quick summary (from records)** shows open tasks with owner/due date, commitments, latest 3 mails and last meeting (C005); every line has a source; Linked sources excludes M2.
    - `/calendar?event=C019` — internal event quick summary from linked `M6` only + **No external client linked**.
    - `/calendar?event=C033` — **No records linked** + **No external client linked**.
-4. From C027, click the **TK003** source chip under **Open tasks** (or go directly to `/tasks?task=TK003`) to land in the new Tasks task drawer.
+4. Open `/tasks?task=TK003` (old task deep links still work) to land in the Tasks side drawer with details, sources, SOP warnings and Related links.
 
 ## 1:45–3:15 — Tasks: board, workload, due dates, drawer
 
@@ -43,13 +45,13 @@
    - Repeat with **TK005** (steel): Done → Dashboard **2 CEO decisions**; reopen to **In progress** → **3 CEO decisions**. Approving a steel reply does not clear it; only task status does.
 8. Create **TK101** from Mail:
    - Open `/mail?thread=T-WIFA&email=E024`, click **Create task**, then **Create task in demo** (starts **Not started**, owner Vikram, due 11 Dec, priority Low).
-   - Click sidebar **Tasks** (or click **Open TK101** and press Esc to reveal its board): My tasks count becomes 7, **TK101** appears in **Not started** with a **Created in demo** badge, and workload for Vikram becomes 7 open. Refresh resets all changes.
+   - Click sidebar **Tasks** (or click **Open TK101** and press Esc to reveal its board): My tasks count becomes 7, **TK101** appears in **Not started** with a **Created in demo** badge, and workload for Vikram becomes 7 open. Refresh the page: saved replies, `TK101`, and task statuses remain because they are stored in PostgreSQL (`backend/.env` database). Use `python -m app.cli reset` to restore the seed later.
 
 ## 3:15–4:00 — Hartmann approval and steel warning
 
 1. Open `/mail?thread=T-HARTMANN-PRICE` and click **Approve reply** under Suggested reply (`Sample AI suggested reply`, editable).
-   - Shows **Approved in demo. Demo only, nothing sent.** Mail badge goes 3 → 2 and Dashboard **3 CEO decisions** goes to 2.
-   - Edit any character in the reply → returns to Draft; Mail badge returns to 3 and Dashboard pending returns to 3.
+   - Shows **Approved in demo. Demo only, nothing sent.** Mail badge goes 3 → 2 and Dashboard **3 CEO decisions** goes to 2. Refresh: the approval and count persist in the demo database (an audit `reply.approve` row is appended).
+   - Edit any character in the reply → returns to Draft; Mail badge returns to 3 and Dashboard pending returns to 3. Refresh: the saved draft text persists.
 2. Open `/mail?thread=T-STEEL` and show the amber **Steel terms mismatch – 2,600 t vs 2,000 t** warning with `E033`/`E034`. Approving the steel reply does not clear its pending decision; only marking **TK005** Done clears it (and reopening restores it).
 
 ## 4:00–5:00 — Global search and evidence

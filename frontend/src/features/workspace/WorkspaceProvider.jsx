@@ -4,13 +4,32 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
-  useReducer,
+  useRef,
   useState,
 } from "react";
-import { getContactByKey, getMailThreads, getSourceById, getTasks } from "@/services";
+import { usePathname, useRouter } from "next/navigation";
+import {
+  approveReplyRequest,
+  cacheMailThread,
+  cacheTask,
+  createTaskRequest,
+  getMailThreads,
+  getSourceById,
+  getTasks,
+  hydrateWorkspaceData,
+  logoutSession,
+  resetWorkspaceCache,
+  saveReplyText,
+  setUnauthorizedHandler,
+  updateTaskStatusRequest,
+} from "@/services";
 import { SourceLinkProvider } from "@/components/ui/SourceLinkContext";
 import { EvidenceDrawer } from "@/components/ui/EvidenceDrawer";
+import { ErrorState } from "@/components/ui/ErrorState";
+import { LoadingState } from "@/components/ui/LoadingState";
+import { useToast } from "@/components/ui/Toast";
 import { resolveSourceTarget } from "@/lib/sourceTargets";
 import { DEMO_TODAY } from "@/lib/constants";
 
@@ -28,61 +47,80 @@ export function isHartmannThread(thread) {
   return Boolean(thread && thread.threadId === HARTMANN_THREAD_ID);
 }
 
-function createInitialState() {
+function emptyWorkspace() {
+  return { threads: [], tasks: [], replyStates: {} };
+}
+
+function hydrateState() {
   const threads = getMailThreads();
   const tasks = getTasks();
   const replyStates = {};
   for (const thread of threads) {
-    replyStates[thread.id] = {
-      status: "draft",
-      text: thread.suggestedReply ?? "",
-    };
+    replyStates[thread.id] = thread.replyState
+      ? { status: thread.replyState.status, text: thread.replyState.text }
+      : { status: "draft", text: thread.suggestedReply ?? "" };
   }
   return { threads, tasks, replyStates };
 }
 
-function reducer(state, action) {
-  switch (action.type) {
-    case "edit-reply": {
-      return {
-        ...state,
-        replyStates: {
-          ...state.replyStates,
-          [action.threadId]: { status: "draft", text: action.text },
-        },
-      };
-    }
-    case "approve-reply": {
-      const previous = state.replyStates[action.threadId] ?? { text: "" };
-      return {
-        ...state,
-        replyStates: {
-          ...state.replyStates,
-          [action.threadId]: { ...previous, status: "approved-demo" },
-        },
-      };
-    }
-    case "create-task": {
-      return { ...state, tasks: [...state.tasks, action.task] };
-    }
-    case "set-task-status": {
-      return {
-        ...state,
-        tasks: state.tasks.map((task) =>
-          task.task_id === action.taskId
-            ? { ...task, status: action.status }
-            : task,
-        ),
-      };
-    }
-    default:
-      return state;
-  }
-}
-
 export function WorkspaceProvider({ children }) {
-  const [state, dispatch] = useReducer(reducer, undefined, createInitialState);
+  const pathname = usePathname();
+  const router = useRouter();
+  const { toast } = useToast();
+  const isLogin = pathname === "/login" || pathname?.startsWith("/login/");
+  const [authStatus, setAuthStatus] = useState("loading");
+  const [authError, setAuthError] = useState(null);
+  const [reloadKey, setReloadKey] = useState(0);
+  const [state, setState] = useState(emptyWorkspace);
   const [evidenceSourceId, setEvidenceSourceId] = useState(null);
+  const stateRef = useRef(state);
+  const replyChainRef = useRef(Promise.resolve());
+
+  useEffect(() => {
+    stateRef.current = state;
+  }, [state]);
+
+  const queueReplyWrite = useCallback((work) => {
+    const next = replyChainRef.current.catch(() => {}).then(work);
+    replyChainRef.current = next.catch(() => {});
+    return next;
+  }, []);
+
+  useEffect(() => {
+    if (isLogin) return undefined;
+    let cancelled = false;
+    hydrateWorkspaceData()
+      .then(() => {
+        if (cancelled) return;
+        setState(hydrateState());
+        setAuthStatus("ready");
+      })
+      .catch((error) => {
+        if (cancelled) return;
+        if (error.status === 401) {
+          resetWorkspaceCache();
+          setState(emptyWorkspace());
+          setAuthStatus("login");
+          router.replace("/login");
+        } else {
+          setAuthError(error);
+          setAuthStatus("error");
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [isLogin, reloadKey, router]);
+
+  useEffect(() => {
+    setUnauthorizedHandler(() => {
+      resetWorkspaceCache();
+      setState(emptyWorkspace());
+      setAuthStatus("login");
+      if (!isLogin) router.replace("/login?expired=1");
+    });
+    return () => setUnauthorizedHandler(null);
+  }, [isLogin, router]);
 
   const openEvidence = useCallback((sourceId) => {
     if (sourceId) setEvidenceSourceId(sourceId);
@@ -92,76 +130,198 @@ export function WorkspaceProvider({ children }) {
     (sourceId) => {
       const target = resolveSourceTarget(sourceId, {
         lookup: getSourceById,
-        tasks: state.tasks,
+        tasks: stateRef.current.tasks,
       });
       if (!target || target.type === "missing") return null;
-      if (target.type === "href") {
-        return {
-          href: target.href,
-          onClick: null,
-        };
-      }
+      if (target.type === "href") return { href: target.href, onClick: null };
       if (target.type === "drawer") {
-        return {
-          onClick: () => setEvidenceSourceId(target.sourceId),
-        };
+        return { onClick: () => setEvidenceSourceId(target.sourceId) };
       }
       return null;
     },
-    [state.tasks],
+    [],
   );
 
-  const editReply = useCallback((threadId, text) => {
-    dispatch({ type: "edit-reply", threadId, text });
-  }, []);
+  const editReply = useCallback(
+    (threadId, text) => {
+      const previous = stateRef.current.replyStates[threadId] ?? {
+        status: "draft",
+        text: "",
+      };
+      setState((current) => ({
+        ...current,
+        replyStates: {
+          ...current.replyStates,
+          [threadId]: { status: "draft", text },
+        },
+      }));
+      queueReplyWrite(async () => {
+        try {
+          const response = await saveReplyText(threadId, text);
+          const thread = response.thread;
+          cacheMailThread(thread);
+          setState((current) => {
+            const local = current.replyStates[threadId];
+            if (!local || local.text !== text || local.status !== "draft") {
+              return current;
+            }
+            return {
+              ...current,
+              replyStates: {
+                ...current.replyStates,
+                [threadId]: thread.replyState ?? { status: "draft", text },
+              },
+            };
+          });
+        } catch (error) {
+          if (error.status !== 401) {
+            setState((current) => {
+              const local = current.replyStates[threadId];
+              if (!local || local.text !== text) return current;
+              return {
+                ...current,
+                replyStates: {
+                  ...current.replyStates,
+                  [threadId]: previous,
+                },
+              };
+            });
+            toast({
+              tone: "error",
+              title: "Reply not saved",
+              description: error.message,
+            });
+          }
+        }
+      });
+    },
+    [queueReplyWrite, toast],
+  );
 
-  const approveReply = useCallback((threadId) => {
-    dispatch({ type: "approve-reply", threadId });
-  }, []);
+  const approveReply = useCallback(
+    (threadId) =>
+      queueReplyWrite(async () => {
+        const current = stateRef.current.replyStates[threadId];
+        const text = current?.text ?? "";
+        try {
+          await saveReplyText(threadId, text);
+          const response = await approveReplyRequest(threadId);
+          const thread = response.thread;
+          cacheMailThread(thread);
+          setState((prev) => ({
+            ...prev,
+            replyStates: {
+              ...prev.replyStates,
+              [threadId]: thread.replyState ?? { status: "approved-demo", text },
+            },
+          }));
+          return true;
+        } catch (error) {
+          if (error.status !== 401) {
+            toast({
+              tone: "error",
+              title: "Reply not approved",
+              description: error.message,
+            });
+          }
+          return false;
+        }
+      }),
+    [queueReplyWrite, toast],
+  );
 
-  const setTaskStatus = useCallback((taskId, status) => {
-    dispatch({ type: "set-task-status", taskId, status });
-  }, []);
-
-  const nextTaskId = useCallback(() => {
-    const existing = new Set(state.tasks.map((task) => task.task_id));
-    let n = 101;
-    while (existing.has(`TK${n}`)) n += 1;
-    return `TK${n}`;
-  }, [state.tasks]);
+  const setTaskStatus = useCallback(
+    async (taskId, status) => {
+      const previous = stateRef.current.tasks.find((task) => task.task_id === taskId);
+      if (!previous) return false;
+      setState((current) => ({
+        ...current,
+        tasks: current.tasks.map((task) =>
+          task.task_id === taskId ? { ...task, status } : task,
+        ),
+      }));
+      try {
+        const response = await updateTaskStatusRequest(taskId, status);
+        cacheTask(response.task);
+        setState((current) => ({
+          ...current,
+          tasks: current.tasks.map((task) =>
+            task.task_id === taskId ? response.task : task,
+          ),
+        }));
+        return true;
+      } catch (error) {
+        setState((current) => ({
+          ...current,
+          tasks: current.tasks.map((task) =>
+            task.task_id === taskId ? previous : task,
+          ),
+        }));
+        if (error.status !== 401) {
+          toast({
+            tone: "error",
+            title: `${taskId} not updated`,
+            description: error.message,
+          });
+        }
+        return false;
+      }
+    },
+    [toast],
+  );
 
   const createTaskFromEmail = useCallback(
-    (thread, email, overrides = {}) => {
-      const taskId = nextTaskId();
-      const ownerKey = overrides.ownerKey ?? thread.ownerId ?? "vikram";
-      const owner = getContactByKey(ownerKey)?.name ?? overrides.owner ?? thread.ownerId;
-      const relatedIds = Array.from(
-        new Set([...(email.relatedIds ?? []), email.email_id]),
-      );
-      const task = {
-        task_id: taskId,
-        title: (overrides.title ?? email.subject ?? "Follow up email").trim(),
-        owner,
-        ownerKey,
-        dueDate: overrides.dueDate ?? thread.dueDate ?? DEMO_TODAY,
-        status: "not_started",
-        priority: overrides.priority ?? thread.priority ?? "medium",
-        category: "Mail follow-up",
-        summary: `Created from ${email.email_id}: ${email.subject}`,
-        sourceIds: [email.email_id],
-        relatedIds,
-        blockers: [],
-        dependsOn: [],
-        nextStep: "Follow up the action requested in the source email.",
-        createdFrom: { type: "email", id: email.email_id, threadId: thread.threadId },
-        demo: true,
-        access: "business",
+    async (thread, email, overrides = {}) => {
+      const payload = {
+        email_id: email.email_id,
+        thread_id: thread.threadId,
       };
-      dispatch({ type: "create-task", task });
-      return task;
+      if (overrides.title !== undefined) payload.title = overrides.title;
+      if (overrides.ownerKey !== undefined) payload.owner_key = overrides.ownerKey;
+      if (overrides.dueDate !== undefined) payload.due_date = overrides.dueDate;
+      if (overrides.priority !== undefined) payload.priority = overrides.priority;
+      try {
+        const response = await createTaskRequest(payload);
+        const task = response.task;
+        cacheTask(task);
+        setState((current) => ({
+          ...current,
+          tasks: [...current.tasks, task],
+        }));
+        return task;
+      } catch (error) {
+        if (error.status !== 401) {
+          toast({
+            tone: "error",
+            title: "Task not created",
+            description: error.message,
+          });
+        }
+        return null;
+      }
     },
-    [nextTaskId],
+    [toast],
   );
+
+  const logout = useCallback(async () => {
+    try {
+      await logoutSession();
+    } catch (error) {
+      if (error.status !== 401) {
+        toast({
+          tone: "error",
+          title: "Sign out failed",
+          description: error.message,
+        });
+        return false;
+      }
+    }
+    setState(emptyWorkspace());
+    setAuthStatus("login");
+    setEvidenceSourceId(null);
+    router.replace("/login");
+    return true;
+  }, [router, toast]);
 
   const value = useMemo(() => {
     const taskById = new Map(state.tasks.map((task) => [task.task_id, task]));
@@ -170,7 +330,10 @@ export function WorkspaceProvider({ children }) {
 
     const threads = state.threads.map((thread) => {
       const replyState =
-        state.replyStates[thread.id] ?? { status: "draft", text: "" };
+        state.replyStates[thread.id] ?? {
+          status: "draft",
+          text: thread.suggestedReply ?? "",
+        };
       const clearedByReply =
         isHartmannThread(thread) && replyState.status === "approved-demo";
       const clearedByTask =
@@ -219,8 +382,47 @@ export function WorkspaceProvider({ children }) {
       setTaskStatus,
       createTaskFromEmail,
       openEvidence,
+      logout,
     };
-  }, [state, editReply, approveReply, setTaskStatus, createTaskFromEmail, openEvidence]);
+  }, [
+    state,
+    editReply,
+    approveReply,
+    setTaskStatus,
+    createTaskFromEmail,
+    openEvidence,
+    logout,
+  ]);
+
+  if (isLogin) return <>{children}</>;
+
+  if (authStatus === "loading" || authStatus === "login") {
+    return (
+      <div className="grid min-h-screen place-items-center bg-canvas p-6">
+        <div className="w-full max-w-md rounded-panel border border-line bg-surface p-5">
+          <LoadingState variant="panel" rows={3} label="Loading workspace" />
+        </div>
+      </div>
+    );
+  }
+
+  if (authStatus === "error") {
+    return (
+      <div className="grid min-h-screen place-items-center bg-canvas p-6">
+        <div className="w-full max-w-md">
+          <ErrorState
+            title="Could not load workspace"
+            description={authError?.message || "The backend did not respond."}
+            onRetry={() => {
+              setAuthError(null);
+              setAuthStatus("loading");
+              setReloadKey((key) => key + 1);
+            }}
+          />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <WorkspaceContext.Provider value={value}>

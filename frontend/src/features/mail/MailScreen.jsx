@@ -402,13 +402,14 @@ export function MailScreen() {
     });
   }
 
-  function handleApproveReply() {
+  async function handleApproveReply() {
     if (!selectedThread) return;
-    approveReply(selectedThread.id);
+    const ok = await approveReply(selectedThread.id);
+    if (!ok) return;
     toast({
       tone: "success",
       title: "Approved in demo",
-      description: "Demo only, nothing sent.",
+      description: "Demo only, nothing sent. Saved to the demo database.",
     });
   }
 
@@ -874,7 +875,7 @@ export function MailScreen() {
         <PageHeader
           eyebrow="CEO desk · Mail"
           title="Mail"
-          description="Priority threads, evidence and decision-ready replies for the CEO desk. Sample data only; replies stay in browser memory."
+          description="Priority threads, evidence and decision-ready replies for the CEO desk. Sample data only; saved replies persist in the demo database."
         />
 
         <section
@@ -970,7 +971,7 @@ export function MailScreen() {
       >
         <p className="text-body text-ink">
           Creating another task will add a second open task to this thread in
-          browser memory. Nothing is sent and no task is auto-completed.
+          the demo database. Nothing is sent and no task is auto-completed.
         </p>
       </Dialog>
     </AppShell>
@@ -1005,18 +1006,19 @@ function CreateTaskDialog({ open, email, thread, onClose }) {
     label: PRIORITY_LABELS[value] ?? value,
   }));
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
-    const task = createTaskFromEmail(thread, email, {
+    const task = await createTaskFromEmail(thread, email, {
       title,
       ownerKey,
       dueDate,
       priority,
     });
+    if (!task) return;
     toast({
       tone: "success",
       title: `Task ${task.task_id} created in demo`,
-      description: "Saved in browser memory only; status is Not started. Nothing was sent.",
+      description: "Saved to the demo database; status is Not started. Nothing was sent.",
     });
     onClose();
   }
@@ -1026,7 +1028,7 @@ function CreateTaskDialog({ open, email, thread, onClose }) {
       open={open}
       onClose={onClose}
       title="Create task from email"
-      description={`Prefilled from ${email.email_id}. Saved in browser memory only; nothing is sent and the task is never auto-completed.`}
+      description={`Prefilled from ${email.email_id}. Saved to the demo database; nothing is sent and the task is never auto-completed.`}
       bodyClassName="p-4 md:p-5"
       footer={
         <>

@@ -813,28 +813,33 @@ export function TasksScreen() {
     });
   }
 
-  function handleStatusChange(task, nextStatus) {
+  async function handleStatusChange(task, nextStatus) {
     if (!task || nextStatus === task.status) return;
     if (nextStatus === "done") {
       setConfirmDoneTaskId(task.task_id);
       return;
     }
-    setTaskStatus(task.task_id, nextStatus);
+    const ok = await setTaskStatus(task.task_id, nextStatus);
+    if (!ok) return;
     toast({
       tone: "info",
       title: `${task.task_id} marked ${TASK_STATUS_LABELS[nextStatus]}`,
-      description: "Status updated in browser memory only. Nothing was sent.",
+      description: "Saved to the demo database. Nothing was sent.",
     });
   }
 
-  function confirmDone() {
+  async function confirmDone() {
     const task = tasks.find((item) => item.task_id === confirmDoneTaskId);
     if (task) {
-      setTaskStatus(task.task_id, "done");
+      const ok = await setTaskStatus(task.task_id, "done");
+      if (!ok) {
+        setConfirmDoneTaskId(null);
+        return;
+      }
       toast({
         tone: "success",
         title: `${task.task_id} marked Done`,
-        description: "Changed by you in browser memory only. Refresh resets it.",
+        description: "Saved in the demo database. Nothing was sent.",
       });
     }
     setConfirmDoneTaskId(null);
@@ -1171,15 +1176,17 @@ export function TasksScreen() {
         open={Boolean(taskParam)}
         onClose={clearTaskSelection}
         variant="drawer-tasks"
-        title={selectedTask ? selectedTask.title : "Task not found"}
+        title={selectedTask ? selectedTask.title : taskParam ? "Task not found" : ""}
         description={
           selectedTask
             ? `Task ${selectedTask.task_id} · ${selectedTask.owner}`
-            : `No curated task matches "${taskParam}".`
+            : taskParam
+              ? `No curated task matches "${taskParam}".`
+              : undefined
         }
         bodyClassName="p-4 md:p-5"
       >
-        {selectedTask ? (
+        {!taskParam ? null : selectedTask ? (
           <TaskDetailContent
             task={selectedTask}
             tasks={tasks}
@@ -1218,8 +1225,8 @@ export function TasksScreen() {
         }
       >
         <p className="text-body text-ink">
-          This changes the status to Done in browser memory only. Nothing is
-          sent, and refreshing resets all changes. No task is auto-completed.
+          This saves the status as Done in the demo database. Nothing is sent,
+          and no task is auto-completed.
         </p>
         {confirmDoneTaskId === "TK002" || confirmDoneTaskId === "TK005" ? (
           <p className="mt-2 text-secondary text-ink-muted">

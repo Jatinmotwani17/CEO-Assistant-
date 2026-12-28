@@ -1,11 +1,21 @@
 export const APP_NAME = "Aravali CEO Assistant";
 
 /**
- * Demo "today" is fixed. Nothing in the app reads the system clock.
- * All relative labels (today, overdue, this week) compare against this date.
+ * Demo "today" is fixed. The backend config (.env DEMO_TODAY) is the runtime
+ * source; this fallback keeps Node self-checks working without a server.
+ * Nothing in the app reads the system clock.
  */
-export const DEMO_TODAY = "2026-11-30";
-export const TIMEZONE = "Asia/Kolkata";
+export let DEMO_TODAY = "2026-11-30";
+export let TIMEZONE = "Asia/Kolkata";
+
+export function configureRuntime({ demoToday, timezone } = {}) {
+  if (typeof demoToday === "string" && /^\d{4}-\d{2}-\d{2}$/.test(demoToday)) {
+    DEMO_TODAY = demoToday;
+  }
+  if (typeof timezone === "string" && timezone) {
+    TIMEZONE = timezone;
+  }
+}
 
 export const COMPANY = {
   name: "Aravali Forge & Precision Ltd.",

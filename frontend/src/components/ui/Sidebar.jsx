@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -11,6 +12,7 @@ import {
   X,
 } from "lucide-react";
 import { IconButton } from "./IconButton";
+import { useWorkspace } from "@/features/workspace/WorkspaceProvider";
 import { NAV_ITEMS, USER } from "@/lib/constants";
 import { formatDemoToday } from "@/lib/dates";
 import { cn } from "@/lib/cn";
@@ -35,6 +37,14 @@ function isActivePath(pathname, href) {
  */
 export function Sidebar({ badges = {}, onNavigate, onClose, className }) {
   const pathname = usePathname() || "/";
+  const { logout } = useWorkspace();
+  const [signingOut, setSigningOut] = useState(false);
+
+  async function handleLogout() {
+    setSigningOut(true);
+    const ok = await logout();
+    if (!ok) setSigningOut(false);
+  }
 
   return (
     <div
@@ -165,6 +175,15 @@ export function Sidebar({ badges = {}, onNavigate, onClose, className }) {
             <p className="truncate text-meta text-sidebar-muted">{USER.role}</p>
           </div>
         </div>
+
+        <button
+          type="button"
+          onClick={handleLogout}
+          disabled={signingOut}
+          className="mt-3 inline-flex h-11 w-full items-center justify-center rounded-control border border-white/10 px-3 text-meta font-medium text-sidebar-muted transition-colors duration-150 hover:bg-white/[0.04] hover:text-sidebar-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright focus-visible:ring-offset-2 focus-visible:ring-offset-sidebar disabled:opacity-55 lg:h-9"
+        >
+          {signingOut ? "Signing out…" : "Sign out"}
+        </button>
       </div>
     </div>
   );

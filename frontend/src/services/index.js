@@ -1,8 +1,20 @@
 /**
- * Screens import read-only data access from "@/services".
- * Data files under src/data are curated at build time; UI interactions stay in memory.
+ * Screens import data access from "@/services".
+ * Reads are hydrated from the backend bootstrap API; writes call /api/v1.
  */
 export {
+  hydrateWorkspaceData,
+  loginWithPassword,
+  getCurrentSession,
+  logoutSession,
+  resetWorkspaceCache,
+  saveReplyText,
+  approveReplyRequest,
+  createTaskRequest,
+  updateTaskStatusRequest,
+  cacheTask,
+  cacheMailThread,
+  setUnauthorizedHandler,
   getCompany,
   getContacts,
   getContactByKey,
